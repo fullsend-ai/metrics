@@ -2802,3 +2802,6 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-11-27,fullsend,9877,chore(deps): update experiments digest to 8dced36,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9877
 2026-11-27,agents,2190,feat(#2188): resolve review threads of findings a change fixed,feat,,,,https://github.com/fullsend-ai/agents/pull/2190
 2026-11-27,agents,2059,fix(#2058): print ::add-mask:: only on GitHub Actions,fix,core,2058,ascerra,https://github.com/fullsend-ai/agents/pull/2059
+2026-11-28,fullsend,9916,chore(deps): update renovatebot/github-action action to v46.3.15,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9916
+2026-11-28,agents,2201,fix(#2195): compare finding threads with the commit the fix run pushed,fix,core,2195,ifireball,https://github.com/fullsend-ai/agents/pull/2201
+2026-11-28,agents,2200,fix(#2196): attempt thread mutations instead of preflighting permissions,fix,core,2196,ifireball,https://github.com/fullsend-ai/agents/pull/2200

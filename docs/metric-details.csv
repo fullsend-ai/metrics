@@ -21038,3 +21038,31 @@ date,repo,type,event,number,title,url
 2026-11-27,orgpulse,pr,closed,9,"docs(e2e): add fullsend smoke-test comment",https://github.com/fullsend-ai/orgpulse/pull/9
 2026-11-27,orgpulse,issue,opened,8,"Simple fullsend test",https://github.com/fullsend-ai/orgpulse/issues/8
 2026-11-27,orgpulse,issue,closed,8,"Simple fullsend test",https://github.com/fullsend-ai/orgpulse/issues/8
+2026-11-28,fullsend,pr,opened,9921,"chore(deps): update sigstore/cosign-installer action to v4.1.4",https://github.com/fullsend-ai/fullsend/pull/9921
+2026-11-28,fullsend,pr,opened,9920,"fix(sticky): truncate oversized bodies when creating a comment",https://github.com/fullsend-ai/fullsend/pull/9920
+2026-11-28,fullsend,pr,opened,9919,"test: make permission tests pass as root and stop using host paths",https://github.com/fullsend-ai/fullsend/pull/9919
+2026-11-28,fullsend,pr,opened,9918,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-11-28,fullsend,pr,opened,9917,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-11-28,fullsend,pr,opened,9916,"chore(deps): update renovatebot/github-action action to v46.3.15",https://github.com/fullsend-ai/fullsend/pull/9916
+2026-11-28,fullsend,pr,merged,9916,"chore(deps): update renovatebot/github-action action to v46.3.15",https://github.com/fullsend-ai/fullsend/pull/9916
+2026-11-28,fullsend,pr,closed,7568,"fix(#7564): skip bot-triggered fix after recent human pushes",https://github.com/fullsend-ai/fullsend/pull/7568
+2026-11-28,fullsend,pr,closed,7532,"docs(#1130): update GCF Provision() flow diagram",https://github.com/fullsend-ai/fullsend/pull/7532
+2026-11-28,fullsend,pr,closed,7466,"test(#7458): auto-populate Repos in CreateForkInOrg",https://github.com/fullsend-ai/fullsend/pull/7466
+2026-11-28,fullsend,pr,closed,7423,"fix(#7422): bump Tirith pin from 0.4.1 to 0.4.2",https://github.com/fullsend-ai/fullsend/pull/7423
+2026-11-28,fullsend,issue,opened,9923,"Skip re-review dispatch when diff delta after approval is docs-only",https://github.com/fullsend-ai/fullsend/issues/9923
+2026-11-28,fullsend,issue,opened,9922,"A harness built on a stock agent can replace its pre-script but can't add a step before it",https://github.com/fullsend-ai/fullsend/issues/9922
+2026-11-28,agents,pr,opened,2204,"fix(#2197): reconcile duplicate finding threads across review runs",https://github.com/fullsend-ai/agents/pull/2204
+2026-11-28,agents,pr,opened,2203,"docs(#2198): document GitHub thread-mutation permission caveat",https://github.com/fullsend-ai/agents/pull/2203
+2026-11-28,agents,pr,opened,2201,"fix(#2195): compare finding threads with the commit the fix run pushed",https://github.com/fullsend-ai/agents/pull/2201
+2026-11-28,agents,pr,opened,2200,"fix(#2196): attempt thread mutations instead of preflighting permissions",https://github.com/fullsend-ai/agents/pull/2200
+2026-11-28,agents,pr,opened,2199,"docs(#2198): document bot-token GitHub permission lookup limits",https://github.com/fullsend-ai/agents/pull/2199
+2026-11-28,agents,pr,merged,2201,"fix(#2195): compare finding threads with the commit the fix run pushed",https://github.com/fullsend-ai/agents/pull/2201
+2026-11-28,agents,pr,merged,2200,"fix(#2196): attempt thread mutations instead of preflighting permissions",https://github.com/fullsend-ai/agents/pull/2200
+2026-11-28,agents,pr,closed,2199,"docs(#2198): document bot-token GitHub permission lookup limits",https://github.com/fullsend-ai/agents/pull/2199
+2026-11-28,agents,issue,opened,2202,"cve agent: a verdict from source alone can be wrong for what a release's images ship",https://github.com/fullsend-ai/agents/issues/2202
+2026-11-28,agents,issue,opened,2198,"Document bot-token permission lookup limits in agent guidance",https://github.com/fullsend-ai/agents/issues/2198
+2026-11-28,agents,issue,opened,2197,"Review agent should reconcile duplicate finding threads across runs",https://github.com/fullsend-ai/agents/issues/2197
+2026-11-28,agents,issue,opened,2196,"Attempt GitHub thread mutations instead of preflighting bot permissions",https://github.com/fullsend-ai/agents/issues/2196
+2026-11-28,agents,issue,opened,2195,"Fix agent should compare the published PR head when reconciling threads",https://github.com/fullsend-ai/agents/issues/2195
+2026-11-28,agents,issue,closed,2196,"Attempt GitHub thread mutations instead of preflighting bot permissions",https://github.com/fullsend-ai/agents/issues/2196
+2026-11-28,agents,issue,closed,2195,"Fix agent should compare the published PR head when reconciling threads",https://github.com/fullsend-ai/agents/issues/2195
