@@ -4316,3 +4316,15 @@ date,repo,type,event,number,actor,title,url
 2026-11-28,agents,pr,reviewed_external,2186,Benkapner,"fix(#2105): set GIT_SSL_CAINFO as data the env reader keeps",https://github.com/fullsend-ai/agents/pull/2186
 2026-11-28,agents,pr,reviewed_external,2186,Benkapner,"fix(#2105): set GIT_SSL_CAINFO as data the env reader keeps",https://github.com/fullsend-ai/agents/pull/2186
 2026-11-28,agents,pr,reviewed_external,2178,Benkapner,"chore(code): record Jira origin in PR metadata",https://github.com/fullsend-ai/agents/pull/2178
+2026-11-29,fullsend,issue,opened_external,9930,ianw,"jira poller: duplicate triage pipelines started",https://github.com/fullsend-ai/fullsend/issues/9930
+2026-11-29,fullsend,pr,reviewed_external,9926,Benkapner,"chore(deps): update astral-sh/setup-uv action to v6.8.0",https://github.com/fullsend-ai/fullsend/pull/9926
+2026-11-29,fullsend,pr,reviewed_external,9925,Benkapner,"feat(#9536)!: resolve Jira started and closed states from status categories",https://github.com/fullsend-ai/fullsend/pull/9925
+2026-11-29,fullsend,pr,reviewed_external,9925,Aliciapet11,"feat(#9536)!: resolve Jira started and closed states from status categories",https://github.com/fullsend-ai/fullsend/pull/9925
+2026-11-29,fullsend,pr,reviewed_external,9925,Aliciapet11,"feat(#9536)!: resolve Jira started and closed states from status categories",https://github.com/fullsend-ai/fullsend/pull/9925
+2026-11-29,fullsend,pr,reviewed_external,9893,Benkapner,"feat(#9884): resolve entity-source config into a canonical model",https://github.com/fullsend-ai/fullsend/pull/9893
+2026-11-29,fullsend,pr,reviewed_external,9862,nellyc,"fix(#9850): keep the tail of over-long validation feedback",https://github.com/fullsend-ai/fullsend/pull/9862
+2026-11-29,agent-eval-harness,pr,reviewed_external,349,Aliciapet11,"feat(eval-run): prepare Fullsend before cases",https://github.com/fullsend-ai/agent-eval-harness/pull/349
+2026-11-29,agent-eval-harness,pr,reviewed_external,349,Aliciapet11,"feat(eval-run): prepare Fullsend before cases",https://github.com/fullsend-ai/agent-eval-harness/pull/349
+2026-11-29,agent-eval-harness,pr,reviewed_external,349,Aliciapet11,"feat(eval-run): prepare Fullsend before cases",https://github.com/fullsend-ai/agent-eval-harness/pull/349
+2026-11-29,agent-eval-harness,pr,reviewed_external,349,Aliciapet11,"feat(eval-run): prepare Fullsend before cases",https://github.com/fullsend-ai/agent-eval-harness/pull/349
+2026-11-29,agents,pr,reviewed_external,2178,Benkapner,"chore(code): record Jira origin in PR metadata",https://github.com/fullsend-ai/agents/pull/2178

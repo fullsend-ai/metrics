@@ -21066,3 +21066,15 @@ date,repo,type,event,number,title,url
 2026-11-28,agents,issue,opened,2195,"Fix agent should compare the published PR head when reconciling threads",https://github.com/fullsend-ai/agents/issues/2195
 2026-11-28,agents,issue,closed,2196,"Attempt GitHub thread mutations instead of preflighting bot permissions",https://github.com/fullsend-ai/agents/issues/2196
 2026-11-28,agents,issue,closed,2195,"Fix agent should compare the published PR head when reconciling threads",https://github.com/fullsend-ai/agents/issues/2195
+2026-11-29,fullsend,pr,opened,9926,"chore(deps): update astral-sh/setup-uv action to v6.8.0",https://github.com/fullsend-ai/fullsend/pull/9926
+2026-11-29,fullsend,pr,opened,9925,"feat(#9536)!: resolve Jira started and closed states from status categories",https://github.com/fullsend-ai/fullsend/pull/9925
+2026-11-29,fullsend,pr,opened,9924,"chore(deps): update actions/create-github-app-token action to v3.4.0",https://github.com/fullsend-ai/fullsend/pull/9924
+2026-11-29,fullsend,pr,merged,9921,"chore(deps): update sigstore/cosign-installer action to v4.1.4",https://github.com/fullsend-ai/fullsend/pull/9921
+2026-11-29,fullsend,pr,closed,7404,"docs(#7402): document silent-fallback error swallowing",https://github.com/fullsend-ai/fullsend/pull/7404
+2026-11-29,fullsend,pr,closed,7403,"fix(#7384): skip automatic review-handoff label dispatch",https://github.com/fullsend-ai/fullsend/pull/7403
+2026-11-29,fullsend,pr,closed,7388,"fix(#7387): surface silent risk-assessment omissions",https://github.com/fullsend-ai/fullsend/pull/7388
+2026-11-29,fullsend,pr,closed,7349,"fix(#7346): post file-level review comments via comments API",https://github.com/fullsend-ai/fullsend/pull/7349
+2026-11-29,fullsend,issue,opened,9930,"jira poller: duplicate triage pipelines started",https://github.com/fullsend-ai/fullsend/issues/9930
+2026-11-29,fullsend,issue,opened,9928,"Context scan on base branch creates unrecoverable deadlock when main has critical findings",https://github.com/fullsend-ai/fullsend/issues/9928
+2026-11-29,fullsend,issue,opened,9927,"Context scan should support path exclusions to unblock repos with intentional attack examples",https://github.com/fullsend-ai/fullsend/issues/9927
+2026-11-29,.fullsend,pr,opened,231,"chore(repos): hide low-severity review findings for fullsend-ai/fullsend",https://github.com/fullsend-ai/.fullsend/pull/231

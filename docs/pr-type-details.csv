@@ -2805,3 +2805,4 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-11-28,fullsend,9916,chore(deps): update renovatebot/github-action action to v46.3.15,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9916
 2026-11-28,agents,2201,fix(#2195): compare finding threads with the commit the fix run pushed,fix,core,2195,ifireball,https://github.com/fullsend-ai/agents/pull/2201
 2026-11-28,agents,2200,fix(#2196): attempt thread mutations instead of preflighting permissions,fix,core,2196,ifireball,https://github.com/fullsend-ai/agents/pull/2200
+2026-11-29,fullsend,9921,chore(deps): update sigstore/cosign-installer action to v4.1.4,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9921
