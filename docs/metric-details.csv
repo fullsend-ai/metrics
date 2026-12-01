@@ -21078,3 +21078,128 @@ date,repo,type,event,number,title,url
 2026-11-29,fullsend,issue,opened,9928,"Context scan on base branch creates unrecoverable deadlock when main has critical findings",https://github.com/fullsend-ai/fullsend/issues/9928
 2026-11-29,fullsend,issue,opened,9927,"Context scan should support path exclusions to unblock repos with intentional attack examples",https://github.com/fullsend-ai/fullsend/issues/9927
 2026-11-29,.fullsend,pr,opened,231,"chore(repos): hide low-severity review findings for fullsend-ai/fullsend",https://github.com/fullsend-ai/.fullsend/pull/231
+2026-11-30,coverport,pr,opened,196,"chore(deps): bump k8s.io/apimachinery from 0.34.1 to 0.37.3 in /cli",https://github.com/fullsend-ai/coverport/pull/196
+2026-11-30,coverport,pr,opened,195,"chore(deps): bump k8s.io/client-go from 0.34.1 to 0.37.3 in /cli",https://github.com/fullsend-ai/coverport/pull/195
+2026-11-30,coverport,pr,closed,189,"chore(deps): bump k8s.io/client-go from 0.34.1 to 0.37.2 in /cli",https://github.com/fullsend-ai/coverport/pull/189
+2026-11-30,coverport,pr,closed,187,"chore(deps): bump k8s.io/apimachinery from 0.34.1 to 0.37.2 in /cli",https://github.com/fullsend-ai/coverport/pull/187
+2026-11-30,fullsend,pr,opened,9965,"docs(ADR-0166): resolve planning workloads through validated descriptors",https://github.com/fullsend-ai/fullsend/pull/9965
+2026-11-30,fullsend,pr,opened,9963,"chore(#9516): describe the <details> layout, not its producer",https://github.com/fullsend-ai/fullsend/pull/9963
+2026-11-30,fullsend,pr,opened,9961,"build(#9960): bump pi-inference-gateway to v0.3.0 in the sandbox image",https://github.com/fullsend-ai/fullsend/pull/9961
+2026-11-30,fullsend,pr,opened,9953,"chore(deps): update ubi10 base images",https://github.com/fullsend-ai/fullsend/pull/9953
+2026-11-30,fullsend,pr,opened,9951,"fix(#9944): keep author values in json_field redaction",https://github.com/fullsend-ai/fullsend/pull/9951
+2026-11-30,fullsend,pr,opened,9950,"fix(#9943): call fullsend-check-output by absolute path in agent new",https://github.com/fullsend-ai/fullsend/pull/9950
+2026-11-30,fullsend,pr,opened,9949,"docs(#9942): correct codex exec exit code on failed turns",https://github.com/fullsend-ai/fullsend/pull/9949
+2026-11-30,fullsend,pr,opened,9948,"refactor(#9587): add combined entity-source discovery coordinator",https://github.com/fullsend-ai/fullsend/pull/9948
+2026-11-30,fullsend,pr,opened,9946,"feat(#9905): wire entity_kinds and entity_filters into harnesses",https://github.com/fullsend-ai/fullsend/pull/9946
+2026-11-30,fullsend,pr,opened,9945,"feat(#9904)!: define connection-scoped Jira credential secret names",https://github.com/fullsend-ai/fullsend/pull/9945
+2026-11-30,fullsend,pr,opened,9941,"fix(#9722): bound entity CEL input and evaluation work",https://github.com/fullsend-ai/fullsend/pull/9941
+2026-11-30,fullsend,pr,opened,9940,"refactor(#9902): port runtime and CLI tracker consumers to canonical connections",https://github.com/fullsend-ai/fullsend/pull/9940
+2026-11-30,fullsend,pr,opened,9939,"feat(#9903)!: drive repos Jira polling and safety from canonical connections",https://github.com/fullsend-ai/fullsend/pull/9939
+2026-11-30,fullsend,pr,opened,9938,"ci(#9937): retry the OpenBao cloudflared quick tunnel startup",https://github.com/fullsend-ai/fullsend/pull/9938
+2026-11-30,fullsend,pr,opened,9936,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,opened,9934,"refactor(#9909): resolve the GitHub pull request approval gate",https://github.com/fullsend-ai/fullsend/pull/9934
+2026-11-30,fullsend,pr,opened,9933,"feat(#9907)!: normalize legacy tracker to provider-named connections",https://github.com/fullsend-ai/fullsend/pull/9933
+2026-11-30,fullsend,pr,opened,9932,"refactor(#9908): expose filtered GitHub entity text facts",https://github.com/fullsend-ai/fullsend/pull/9932
+2026-11-30,fullsend,pr,merged,9961,"build(#9960): bump pi-inference-gateway to v0.3.0 in the sandbox image",https://github.com/fullsend-ai/fullsend/pull/9961
+2026-11-30,fullsend,pr,merged,9950,"fix(#9943): call fullsend-check-output by absolute path in agent new",https://github.com/fullsend-ai/fullsend/pull/9950
+2026-11-30,fullsend,pr,merged,9949,"docs(#9942): correct codex exec exit code on failed turns",https://github.com/fullsend-ai/fullsend/pull/9949
+2026-11-30,fullsend,pr,merged,9938,"ci(#9937): retry the OpenBao cloudflared quick tunnel startup",https://github.com/fullsend-ai/fullsend/pull/9938
+2026-11-30,fullsend,pr,merged,9934,"refactor(#9909): resolve the GitHub pull request approval gate",https://github.com/fullsend-ai/fullsend/pull/9934
+2026-11-30,fullsend,pr,merged,9933,"feat(#9907)!: normalize legacy tracker to provider-named connections",https://github.com/fullsend-ai/fullsend/pull/9933
+2026-11-30,fullsend,pr,merged,9932,"refactor(#9908): expose filtered GitHub entity text facts",https://github.com/fullsend-ai/fullsend/pull/9932
+2026-11-30,fullsend,pr,merged,9926,"chore(deps): update astral-sh/setup-uv action to v6.8.0",https://github.com/fullsend-ai/fullsend/pull/9926
+2026-11-30,fullsend,pr,merged,9899,"chore(jirapoll): merge main into feat/jirapoll-skip-idle",https://github.com/fullsend-ai/fullsend/pull/9899
+2026-11-30,fullsend,pr,merged,9893,"feat(#9884): resolve entity-source config into a canonical model",https://github.com/fullsend-ai/fullsend/pull/9893
+2026-11-30,fullsend,pr,merged,9859,"chore(deps): update dependency @earendil-works/pi-coding-agent to v1.7.0",https://github.com/fullsend-ai/fullsend/pull/9859
+2026-11-30,fullsend,pr,merged,9847,"docs(adr): add ADR 0096, request agents on Jira by label only",https://github.com/fullsend-ai/fullsend/pull/9847
+2026-11-30,fullsend,pr,merged,9835,"docs(ADR-0176): repository-driven epic creation",https://github.com/fullsend-ai/fullsend/pull/9835
+2026-11-30,fullsend,pr,merged,9661,"feat(#9602): add fullsend bot-role for harness scripts",https://github.com/fullsend-ai/fullsend/pull/9661
+2026-11-30,fullsend,pr,merged,9399,"fix(#9334)!: post every agent result as a new comment",https://github.com/fullsend-ai/fullsend/pull/9399
+2026-11-30,fullsend,pr,merged,9324,"fix(harness): name the harness in lock --update advice",https://github.com/fullsend-ai/fullsend/pull/9324
+2026-11-30,fullsend,pr,merged,9080,"fix(#9073): print codex spawn denials and name the closest registered role",https://github.com/fullsend-ai/fullsend/pull/9080
+2026-11-30,fullsend,pr,closed,9629,"docs(#9597): add spike plan for GitLab projects without no_one_allowed",https://github.com/fullsend-ai/fullsend/pull/9629
+2026-11-30,fullsend,pr,closed,7311,"docs(#7307): record PR 6935 as runtime-comparison review evidence",https://github.com/fullsend-ai/fullsend/pull/7311
+2026-11-30,fullsend,pr,closed,7300,"ci(#7299): validate docs anchors with VitePress slugify",https://github.com/fullsend-ai/fullsend/pull/7300
+2026-11-30,fullsend,pr,closed,7277,"docs(#7276): document hyphen mapping for role-prefixed vars",https://github.com/fullsend-ai/fullsend/pull/7277
+2026-11-30,fullsend,pr,closed,7241,"fix(#7240): detect caller deadlines via ctx.Err() helper",https://github.com/fullsend-ai/fullsend/pull/7241
+2026-11-30,fullsend,issue,opened,9964,"An agent that depends on a plugin still runs on a runtime that skips it",https://github.com/fullsend-ai/fullsend/issues/9964
+2026-11-30,fullsend,issue,opened,9962,"Host-side agent scripts fail on default macOS Bash (3.2) because precommit_run_gate uses Bash 4.3+ namerefs",https://github.com/fullsend-ai/fullsend/issues/9962
+2026-11-30,fullsend,issue,opened,9960,"sandbox: bump pi-inference-gateway to v0.3.0",https://github.com/fullsend-ai/fullsend/issues/9960
+2026-11-30,fullsend,issue,opened,9959,"Support organization-level inference secrets in repos install and repos status",https://github.com/fullsend-ai/fullsend/issues/9959
+2026-11-30,fullsend,issue,opened,9958,"Retried agent runs post duplicate result comments after sticky removal",https://github.com/fullsend-ai/fullsend/issues/9958
+2026-11-30,fullsend,issue,opened,9957,"Minimize superseded agent result comments now that every run appends",https://github.com/fullsend-ai/fullsend/issues/9957
+2026-11-30,fullsend,issue,opened,9956,"ADR 0160: correct item 3's examples and the floored-checkpoint wording",https://github.com/fullsend-ai/fullsend/issues/9956
+2026-11-30,fullsend,issue,opened,9955,"Publish a JSON Schema for each harness schema_version so other repos can validate harness YAML",https://github.com/fullsend-ai/fullsend/issues/9955
+2026-11-30,fullsend,issue,opened,9954,"Post-agent 'Extracting target repo' takes 2–4 min after uv sync; exclude gitignored env dirs (.venv, node_modules) from extraction",https://github.com/fullsend-ai/fullsend/issues/9954
+2026-11-30,fullsend,issue,opened,9944,"Post-agent json_field sanitizer masks `author` fields, so codex child results lose their sender field in transcripts",https://github.com/fullsend-ai/fullsend/issues/9944
+2026-11-30,fullsend,issue,opened,9943,"codex agents cannot run fullsend-check-output by name",https://github.com/fullsend-ai/fullsend/issues/9943
+2026-11-30,fullsend,issue,opened,9942,"codex: docs and comments say `codex exec` exits 0 on a failed or interrupted turn; it exits 1",https://github.com/fullsend-ai/fullsend/issues/9942
+2026-11-30,fullsend,issue,opened,9937,"OpenBao BT startup intermittently times out waiting for the Cloudflare tunnel",https://github.com/fullsend-ai/fullsend/issues/9937
+2026-11-30,fullsend,issue,opened,9931,"Harness should try fallback model when primary model exhausts validation retries",https://github.com/fullsend-ai/fullsend/issues/9931
+2026-11-30,fullsend,issue,closed,9962,"Host-side agent scripts fail on default macOS Bash (3.2) because precommit_run_gate uses Bash 4.3+ namerefs",https://github.com/fullsend-ai/fullsend/issues/9962
+2026-11-30,fullsend,issue,closed,9960,"sandbox: bump pi-inference-gateway to v0.3.0",https://github.com/fullsend-ai/fullsend/issues/9960
+2026-11-30,fullsend,issue,closed,9942,"codex: docs and comments say `codex exec` exits 0 on a failed or interrupted turn; it exits 1",https://github.com/fullsend-ai/fullsend/issues/9942
+2026-11-30,fullsend,issue,closed,9937,"OpenBao BT startup intermittently times out waiting for the Cloudflare tunnel",https://github.com/fullsend-ai/fullsend/issues/9937
+2026-11-30,fullsend,issue,closed,9909,"Resolve change_proposal.approval.gate for GitHub pull requests in the entity adapter",https://github.com/fullsend-ai/fullsend/issues/9909
+2026-11-30,fullsend,issue,closed,9908,"Expose GitHub entity text facts (title, body, comment and review text, commands) through the content-safety pipeline",https://github.com/fullsend-ai/fullsend/issues/9908
+2026-11-30,fullsend,issue,closed,9907,"Normalize legacy tracker config in memory to provider-named connections",https://github.com/fullsend-ai/fullsend/issues/9907
+2026-11-30,fullsend,issue,closed,9884,"Implement entity-source configuration v1 as the canonical config model",https://github.com/fullsend-ai/fullsend/issues/9884
+2026-11-30,fullsend,issue,closed,9602,"Let harness scripts resolve a bot's registered role (ADR 0107)",https://github.com/fullsend-ai/fullsend/issues/9602
+2026-11-30,fullsend,issue,closed,9583,"Acquire CEL-relevant entity data through the selected provider adapter (ADR 0147)",https://github.com/fullsend-ai/fullsend/issues/9583
+2026-11-30,fullsend,issue,closed,9334,"Remove sticky comments: post every agent result as a new comment",https://github.com/fullsend-ai/fullsend/issues/9334
+2026-11-30,fullsend,issue,closed,9073,"codex: a spawn denied for a mistyped role name drops the sub-agent silently",https://github.com/fullsend-ai/fullsend/issues/9073
+2026-11-30,fullsend,issue,closed,7600,"Harness Lint() should flag preflight_check values that look like unresolved script paths, not literal commands",https://github.com/fullsend-ai/fullsend/issues/7600
+2026-11-30,rfe-creator,issue,opened,329,"RFE review defaults to RHOAI architecture for non-RHOAI Jira bindings",https://github.com/fullsend-ai/rfe-creator/issues/329
+2026-11-30,strat-creator,pr,opened,137,"fix(#136): treat a closed-but-linked STRAT as invalidated in batching",https://github.com/fullsend-ai/strat-creator/pull/137
+2026-11-30,strat-creator,pr,opened,135,"Find Fullsend's run directory in the post-script; date Fullsend runs (AISDLC-781)",https://github.com/fullsend-ai/strat-creator/pull/135
+2026-11-30,strat-creator,pr,opened,134,"fix(#133): do not adopt a human-closed clone in create_clone",https://github.com/fullsend-ai/strat-creator/pull/134
+2026-11-30,strat-creator,pr,merged,135,"Find Fullsend's run directory in the post-script; date Fullsend runs (AISDLC-781)",https://github.com/fullsend-ai/strat-creator/pull/135
+2026-11-30,strat-creator,pr,merged,134,"fix(#133): do not adopt a human-closed clone in create_clone",https://github.com/fullsend-ai/strat-creator/pull/134
+2026-11-30,strat-creator,pr,merged,106,"fix(#105): capture forked reviewer reports at delivery",https://github.com/fullsend-ai/strat-creator/pull/106
+2026-11-30,strat-creator,issue,opened,136,"find_processed_rfe_ids() has no notion of invalidation: closing a STRAT without delinking still deadlocks its RFE",https://github.com/fullsend-ai/strat-creator/issues/136
+2026-11-30,strat-creator,issue,opened,133,"strat-creator re-links a human-closed (Obsolete) STRAT to its RFE and deadlocks the RFE out of new strategy creation",https://github.com/fullsend-ai/strat-creator/issues/133
+2026-11-30,strat-creator,issue,closed,133,"strat-creator re-links a human-closed (Obsolete) STRAT to its RFE and deadlocks the RFE out of new strategy creation",https://github.com/fullsend-ai/strat-creator/issues/133
+2026-11-30,strat-creator,issue,closed,105,"review-composition capture hook never sees forked Skill results in interactive sessions — /strategy-review composition always fails in local mode",https://github.com/fullsend-ai/strat-creator/issues/105
+2026-11-30,epic-creator,pr,opened,67,"AISDLC-61: Add ADR 0001 — descriptor-driven planning workloads",https://github.com/fullsend-ai/epic-creator/pull/67
+2026-11-30,epic-creator,pr,closed,67,"AISDLC-61: Add ADR 0001 — descriptor-driven planning workloads",https://github.com/fullsend-ai/epic-creator/pull/67
+2026-11-30,test-creator,pr,merged,102,"fix: preserve dots in repository URLs",https://github.com/fullsend-ai/test-creator/pull/102
+2026-11-30,metrics,pr,merged,45,"feat(quality): band merged PRs by fix likelihood, checked per repository",https://github.com/fullsend-ai/metrics/pull/45
+2026-11-30,metrics,issue,closed,44,"feat(quality): track PR fix likelihood by band, checked per repository",https://github.com/fullsend-ai/metrics/issues/44
+2026-11-30,agents,pr,opened,2222,"chore(harness): pin fleet images to the v0.58.0-rc.1 release builds",https://github.com/fullsend-ai/agents/pull/2222
+2026-11-30,agents,pr,opened,2213,"fix(#2209): attempt outdated-thread resolves without viewerCanResolve",https://github.com/fullsend-ai/agents/pull/2213
+2026-11-30,agents,pr,opened,2212,"fix(#2210): reconcile duplicate finding threads in the fix post-script",https://github.com/fullsend-ai/agents/pull/2212
+2026-11-30,agents,pr,opened,2211,"fix(#2208): report why a GitHub review-thread resolve failed",https://github.com/fullsend-ai/agents/pull/2211
+2026-11-30,agents,pr,opened,2207,"feat(agents): add CVE agent definitions and base harnesses",https://github.com/fullsend-ai/agents/pull/2207
+2026-11-30,agents,pr,merged,2213,"fix(#2209): attempt outdated-thread resolves without viewerCanResolve",https://github.com/fullsend-ai/agents/pull/2213
+2026-11-30,agents,pr,merged,2211,"fix(#2208): report why a GitHub review-thread resolve failed",https://github.com/fullsend-ai/agents/pull/2211
+2026-11-30,agents,pr,merged,2204,"fix(#2197): reconcile duplicate finding threads across review runs",https://github.com/fullsend-ai/agents/pull/2204
+2026-11-30,agents,pr,merged,2203,"docs(#2198): document unreliable GitHub bot-token permission lookups",https://github.com/fullsend-ai/agents/pull/2203
+2026-11-30,agents,issue,opened,2221,"chore(harness): pin fleet images to the v0.58.0-rc.1 release builds",https://github.com/fullsend-ai/agents/issues/2221
+2026-11-30,agents,issue,opened,2220,"Instruct review agent to audit test runner exit semantics and avoid guessing third-party options",https://github.com/fullsend-ai/agents/issues/2220
+2026-11-30,agents,issue,opened,2219,"Host-side Fullsend scripts fail on default macOS Bash (3.2) because `precommit_run_gate` uses Bash 4.3+ namerefs",https://github.com/fullsend-ai/agents/issues/2219
+2026-11-30,agents,issue,opened,2218,"review: checkpoint synthesized findings before challenger pass to prevent premature-stop tool-failures (regression of #1169)",https://github.com/fullsend-ai/agents/issues/2218
+2026-11-30,agents,issue,opened,2217,"Move the harness env contract check from review to a linter",https://github.com/fullsend-ai/agents/issues/2217
+2026-11-30,agents,issue,opened,2216,"Deterministic CI gates: catch harness and script mistakes before review (umbrella)",https://github.com/fullsend-ai/agents/issues/2216
+2026-11-30,agents,issue,opened,2215,"Fix agent should apply pattern-inconsistency remediations file-wide, not just at flagged locations",https://github.com/fullsend-ai/agents/issues/2215
+2026-11-30,agents,issue,opened,2214,"Challenger-failure (sub-agent-failure) findings have no backup disposition-tracking across review rounds — silently dropped a second time (PR #2124, now PR #2392)",https://github.com/fullsend-ai/agents/issues/2214
+2026-11-30,agents,issue,opened,2210,"Fix agent should reconcile duplicate finding threads across runs",https://github.com/fullsend-ai/agents/issues/2210
+2026-11-30,agents,issue,opened,2209,"Drop the permission preflight from the GitHub outdated-thread sweep",https://github.com/fullsend-ai/agents/issues/2209
+2026-11-30,agents,issue,opened,2208,"Report useful errors when GitHub review-thread resolution fails",https://github.com/fullsend-ai/agents/issues/2208
+2026-11-30,agents,issue,opened,2206,"Review agent should not flag UI text that matches explicit issue requirements",https://github.com/fullsend-ai/agents/issues/2206
+2026-11-30,agents,issue,opened,2205,"triage: jira: slash-command as next steps in footer can be wrong; make configurable",https://github.com/fullsend-ai/agents/issues/2205
+2026-11-30,agents,issue,closed,2209,"Drop the permission preflight from the GitHub outdated-thread sweep",https://github.com/fullsend-ai/agents/issues/2209
+2026-11-30,agents,issue,closed,2208,"Report useful errors when GitHub review-thread resolution fails",https://github.com/fullsend-ai/agents/issues/2208
+2026-11-30,agents,issue,closed,2198,"Document bot-token permission lookup limits in agent guidance",https://github.com/fullsend-ai/agents/issues/2198
+2026-11-30,agents,issue,closed,2197,"Review agent should reconcile duplicate finding threads across runs",https://github.com/fullsend-ai/agents/issues/2197
+2026-11-30,org,pr,opened,95,"chore(#92): grant tpouyer write access",https://github.com/fullsend-ai/org/pull/95
+2026-11-30,org,pr,opened,94,"chore(#93): add ciaramulligan to fullsend-triagers team",https://github.com/fullsend-ai/org/pull/94
+2026-11-30,org,pr,opened,90,"chore(#89): downgrade rh-hemartin from admin to writer",https://github.com/fullsend-ai/org/pull/90
+2026-11-30,org,pr,merged,95,"chore(#92): grant tpouyer write access",https://github.com/fullsend-ai/org/pull/95
+2026-11-30,org,pr,merged,94,"chore(#93): add ciaramulligan to fullsend-triagers team",https://github.com/fullsend-ai/org/pull/94
+2026-11-30,org,issue,opened,96,"Maintainer nomination: [your GitHub username]",https://github.com/fullsend-ai/org/issues/96
+2026-11-30,org,issue,opened,93,"Triage request: ciaramulligan",https://github.com/fullsend-ai/org/issues/93
+2026-11-30,org,issue,opened,92,"Write request: tpouyer",https://github.com/fullsend-ai/org/issues/92
+2026-11-30,org,issue,opened,91,"Write request: MichaelYochpaz",https://github.com/fullsend-ai/org/issues/91
+2026-11-30,org,issue,opened,89,"Downgrade rh-hemartin to writer",https://github.com/fullsend-ai/org/issues/89
+2026-11-30,org,issue,closed,93,"Triage request: ciaramulligan",https://github.com/fullsend-ai/org/issues/93
+2026-11-30,org,issue,closed,92,"Write request: tpouyer",https://github.com/fullsend-ai/org/issues/92

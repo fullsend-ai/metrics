@@ -4328,3 +4328,102 @@ date,repo,type,event,number,actor,title,url
 2026-11-29,agent-eval-harness,pr,reviewed_external,349,Aliciapet11,"feat(eval-run): prepare Fullsend before cases",https://github.com/fullsend-ai/agent-eval-harness/pull/349
 2026-11-29,agent-eval-harness,pr,reviewed_external,349,Aliciapet11,"feat(eval-run): prepare Fullsend before cases",https://github.com/fullsend-ai/agent-eval-harness/pull/349
 2026-11-29,agents,pr,reviewed_external,2178,Benkapner,"chore(code): record Jira origin in PR metadata",https://github.com/fullsend-ai/agents/pull/2178
+2026-11-30,fullsend,issue,opened_external,9962,fontivan,"Host-side agent scripts fail on default macOS Bash (3.2) because precommit_run_gate uses Bash 4.3+ namerefs",https://github.com/fullsend-ai/fullsend/issues/9962
+2026-11-30,fullsend,issue,opened_external,9959,yvonnedevlinrh,"Support organization-level inference secrets in repos install and repos status",https://github.com/fullsend-ai/fullsend/issues/9959
+2026-11-30,fullsend,issue,opened_external,9956,dhshah13,"ADR 0160: correct item 3's examples and the floored-checkpoint wording",https://github.com/fullsend-ai/fullsend/issues/9956
+2026-11-30,fullsend,issue,opened_external,9955,jflowers,"Publish a JSON Schema for each harness schema_version so other repos can validate harness YAML",https://github.com/fullsend-ai/fullsend/issues/9955
+2026-11-30,fullsend,issue,opened_external,9944,dhshah13,"Post-agent json_field sanitizer masks `author` fields, so codex child results lose their sender field in transcripts",https://github.com/fullsend-ai/fullsend/issues/9944
+2026-11-30,fullsend,issue,opened_external,9943,dhshah13,"codex agents cannot run fullsend-check-output by name",https://github.com/fullsend-ai/fullsend/issues/9943
+2026-11-30,fullsend,issue,opened_external,9942,dhshah13,"codex: docs and comments say `codex exec` exits 0 on a failed or interrupted turn; it exits 1",https://github.com/fullsend-ai/fullsend/issues/9942
+2026-11-30,fullsend,issue,closed_other_external,9962,fontivan,"Host-side agent scripts fail on default macOS Bash (3.2) because precommit_run_gate uses Bash 4.3+ namerefs",https://github.com/fullsend-ai/fullsend/issues/9962
+2026-11-30,fullsend,issue,closed_via_pr_external,9942,dhshah13,"codex: docs and comments say `codex exec` exits 0 on a failed or interrupted turn; it exits 1",https://github.com/fullsend-ai/fullsend/issues/9942
+2026-11-30,fullsend,issue,closed_via_pr_external,9602,tpouyer,"Let harness scripts resolve a bot's registered role (ADR 0107)",https://github.com/fullsend-ai/fullsend/issues/9602
+2026-11-30,fullsend,issue,closed_via_pr_external,9073,dhshah13,"codex: a spawn denied for a mistyped role name drops the sub-agent silently",https://github.com/fullsend-ai/fullsend/issues/9073
+2026-11-30,fullsend,pr,reviewed_external,9965,jflowers,"docs(ADR-0166): resolve planning workloads through validated descriptors",https://github.com/fullsend-ai/fullsend/pull/9965
+2026-11-30,fullsend,pr,reviewed_external,9951,dhshah13,"fix(#9944): keep author values in json_field redaction",https://github.com/fullsend-ai/fullsend/pull/9951
+2026-11-30,fullsend,pr,reviewed_external,9951,dhshah13,"fix(#9944): keep author values in json_field redaction",https://github.com/fullsend-ai/fullsend/pull/9951
+2026-11-30,fullsend,pr,reviewed_external,9950,dhshah13,"fix(#9943): call fullsend-check-output by absolute path in agent new",https://github.com/fullsend-ai/fullsend/pull/9950
+2026-11-30,fullsend,pr,reviewed_external,9949,dhshah13,"docs(#9942): correct codex exec exit code on failed turns",https://github.com/fullsend-ai/fullsend/pull/9949
+2026-11-30,fullsend,pr,reviewed_external,9949,dhshah13,"docs(#9942): correct codex exec exit code on failed turns",https://github.com/fullsend-ai/fullsend/pull/9949
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-11-30,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-11-30,fullsend,pr,reviewed_external,9847,jflowers,"docs(adr): add ADR 0096, request agents on Jira by label only",https://github.com/fullsend-ai/fullsend/pull/9847
+2026-11-30,fullsend,pr,reviewed_external,9847,jflowers,"docs(adr): add ADR 0096, request agents on Jira by label only",https://github.com/fullsend-ai/fullsend/pull/9847
+2026-11-30,fullsend,pr,reviewed_external,9847,jflowers,"docs(adr): add ADR 0096, request agents on Jira by label only",https://github.com/fullsend-ai/fullsend/pull/9847
+2026-11-30,fullsend,pr,reviewed_external,9847,jflowers,"docs(adr): add ADR 0096, request agents on Jira by label only",https://github.com/fullsend-ai/fullsend/pull/9847
+2026-11-30,fullsend,pr,reviewed_external,9835,ederign,"docs(ADR-0176): repository-driven epic creation",https://github.com/fullsend-ai/fullsend/pull/9835
+2026-11-30,fullsend,pr,reviewed_external,9831,jwm4,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-11-30,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-11-30,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-11-30,fullsend,pr,reviewed_external,9814,jflowers,"fix(#9228): sum Claude turns across result events",https://github.com/fullsend-ai/fullsend/pull/9814
+2026-11-30,fullsend,pr,reviewed_external,9814,jflowers,"fix(#9228): sum Claude turns across result events",https://github.com/fullsend-ai/fullsend/pull/9814
+2026-11-30,fullsend,pr,reviewed_external,9814,jflowers,"fix(#9228): sum Claude turns across result events",https://github.com/fullsend-ai/fullsend/pull/9814
+2026-11-30,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-11-30,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-11-30,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-11-30,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-11-30,fullsend,pr,reviewed_external,9567,jflowers,"feat(#7414): pass codex tool call ids, arguments and results through",https://github.com/fullsend-ai/fullsend/pull/9567
+2026-11-30,fullsend,pr,reviewed_external,9560,jflowers,"docs(adr): scope ADR 0139 coverage to agents with an eval suite",https://github.com/fullsend-ai/fullsend/pull/9560
+2026-11-30,fullsend,pr,reviewed_external,9560,jflowers,"docs(adr): scope ADR 0139 coverage to agents with an eval suite",https://github.com/fullsend-ai/fullsend/pull/9560
+2026-11-30,fullsend,pr,reviewed_external,9560,jflowers,"docs(adr): scope ADR 0139 coverage to agents with an eval suite",https://github.com/fullsend-ai/fullsend/pull/9560
+2026-11-30,fullsend,pr,reviewed_external,9400,ciaramulligan,"docs(#9398): align tracing guides and comments with the code",https://github.com/fullsend-ai/fullsend/pull/9400
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-11-30,fullsend,pr,reviewed_external,9080,dhshah13,"fix(#9073): print codex spawn denials and name the closest registered role",https://github.com/fullsend-ai/fullsend/pull/9080
+2026-11-30,fullsend,pr,reviewed_external,9080,dhshah13,"fix(#9073): print codex spawn denials and name the closest registered role",https://github.com/fullsend-ai/fullsend/pull/9080
+2026-11-30,fullsend,pr,reviewed_external,9080,dhshah13,"fix(#9073): print codex spawn denials and name the closest registered role",https://github.com/fullsend-ai/fullsend/pull/9080
+2026-11-30,fullsend,pr,reviewed_external,7553,ciaramulligan,"fix(#7550)!: export per-model usage as trace components",https://github.com/fullsend-ai/fullsend/pull/7553
+2026-11-30,fullsend,pr,reviewed_external,7553,ciaramulligan,"fix(#7550)!: export per-model usage as trace components",https://github.com/fullsend-ai/fullsend/pull/7553
+2026-11-30,fullsend,pr,reviewed_external,7553,ciaramulligan,"fix(#7550)!: export per-model usage as trace components",https://github.com/fullsend-ai/fullsend/pull/7553
+2026-11-30,fullsend,pr,reviewed_external,7553,ciaramulligan,"fix(#7550)!: export per-model usage as trace components",https://github.com/fullsend-ai/fullsend/pull/7553
+2026-11-30,rfe-creator,pr,reviewed_external,306,nellyc,"Add the react-shopping-cart work item type (Shop RFE → TSTAPP Story)",https://github.com/fullsend-ai/rfe-creator/pull/306
+2026-11-30,strat-creator,issue,opened_external,136,jctanner,"find_processed_rfe_ids() has no notion of invalidation: closing a STRAT without delinking still deadlocks its RFE",https://github.com/fullsend-ai/strat-creator/issues/136
+2026-11-30,strat-creator,issue,opened_external,133,jctanner,"strat-creator re-links a human-closed (Obsolete) STRAT to its RFE and deadlocks the RFE out of new strategy creation",https://github.com/fullsend-ai/strat-creator/issues/133
+2026-11-30,strat-creator,issue,closed_other_external,133,jctanner,"strat-creator re-links a human-closed (Obsolete) STRAT to its RFE and deadlocks the RFE out of new strategy creation",https://github.com/fullsend-ai/strat-creator/issues/133
+2026-11-30,strat-creator,issue,closed_other_external,105,jctanner,"review-composition capture hook never sees forked Skill results in interactive sessions — /strategy-review composition always fails in local mode",https://github.com/fullsend-ai/strat-creator/issues/105
+2026-11-30,strat-creator,pr,reviewed_external,135,jctanner,"Find Fullsend's run directory in the post-script; date Fullsend runs (AISDLC-781)",https://github.com/fullsend-ai/strat-creator/pull/135
+2026-11-30,strat-creator,pr,reviewed_external,134,jctanner,"fix(#133): do not adopt a human-closed clone in create_clone",https://github.com/fullsend-ai/strat-creator/pull/134
+2026-11-30,strat-creator,pr,reviewed_external,130,fege,"feat(#128): accept any RFE with a Target Version set at intake",https://github.com/fullsend-ai/strat-creator/pull/130
+2026-11-30,strat-creator,pr,reviewed_external,130,jctanner,"feat(#128): accept any RFE with a Target Version set at intake",https://github.com/fullsend-ai/strat-creator/pull/130
+2026-11-30,strat-creator,pr,reviewed_external,130,jctanner,"feat(#128): accept any RFE with a Target Version set at intake",https://github.com/fullsend-ai/strat-creator/pull/130
+2026-11-30,strat-creator,pr,reviewed_external,130,jctanner,"feat(#128): accept any RFE with a Target Version set at intake",https://github.com/fullsend-ai/strat-creator/pull/130
+2026-11-30,epic-creator,pr,reviewed_external,64,jctanner,"fix(#63): check epic components before submission",https://github.com/fullsend-ai/epic-creator/pull/64
+2026-11-30,epic-creator,pr,reviewed_external,64,ravelley,"fix(#63): check epic components before submission",https://github.com/fullsend-ai/epic-creator/pull/64
+2026-11-30,test-creator,pr,reviewed_external,102,fege,"fix: preserve dots in repository URLs",https://github.com/fullsend-ai/test-creator/pull/102
+2026-11-30,metrics,issue,closed_via_pr_external,44,guyoron1,"feat(quality): track PR fix likelihood by band, checked per repository",https://github.com/fullsend-ai/metrics/issues/44
+2026-11-30,agents,issue,opened_external,2219,fontivan,"Host-side Fullsend scripts fail on default macOS Bash (3.2) because `precommit_run_gate` uses Bash 4.3+ namerefs",https://github.com/fullsend-ai/agents/issues/2219
+2026-11-30,agents,issue,opened_external,2217,jflowers,"Move the harness env contract check from review to a linter",https://github.com/fullsend-ai/agents/issues/2217
+2026-11-30,agents,issue,opened_external,2216,jflowers,"Deterministic CI gates: catch harness and script mistakes before review (umbrella)",https://github.com/fullsend-ai/agents/issues/2216
+2026-11-30,agents,issue,opened_external,2205,ianw,"triage: jira: slash-command as next steps in footer can be wrong; make configurable",https://github.com/fullsend-ai/agents/issues/2205
+2026-11-30,org,issue,opened_external,96,jflowers,"Maintainer nomination: [your GitHub username]",https://github.com/fullsend-ai/org/issues/96
+2026-11-30,org,issue,opened_external,93,ciaramulligan,"Triage request: ciaramulligan",https://github.com/fullsend-ai/org/issues/93
+2026-11-30,org,issue,opened_external,92,tpouyer,"Write request: tpouyer",https://github.com/fullsend-ai/org/issues/92
+2026-11-30,org,issue,opened_external,91,MichaelYochpaz,"Write request: MichaelYochpaz",https://github.com/fullsend-ai/org/issues/91
+2026-11-30,org,issue,closed_other_external,93,ciaramulligan,"Triage request: ciaramulligan",https://github.com/fullsend-ai/org/issues/93
+2026-11-30,org,issue,closed_other_external,92,tpouyer,"Write request: tpouyer",https://github.com/fullsend-ai/org/issues/92
+2026-11-30,org,pr,reviewed_external,94,jwm4,"chore(#93): add ciaramulligan to fullsend-triagers team",https://github.com/fullsend-ai/org/pull/94

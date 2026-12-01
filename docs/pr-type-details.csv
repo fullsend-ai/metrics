@@ -2806,3 +2806,24 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-11-28,agents,2201,fix(#2195): compare finding threads with the commit the fix run pushed,fix,core,2195,ifireball,https://github.com/fullsend-ai/agents/pull/2201
 2026-11-28,agents,2200,fix(#2196): attempt thread mutations instead of preflighting permissions,fix,core,2196,ifireball,https://github.com/fullsend-ai/agents/pull/2200
 2026-11-29,fullsend,9921,chore(deps): update sigstore/cosign-installer action to v4.1.4,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9921
+2026-11-30,fullsend,9961,build(#9960): bump pi-inference-gateway to v0.3.0 in the sandbox image,other,,,,https://github.com/fullsend-ai/fullsend/pull/9961
+2026-11-30,fullsend,9950,fix(#9943): call fullsend-check-output by absolute path in agent new,fix,external,9943,dhshah13,https://github.com/fullsend-ai/fullsend/pull/9950
+2026-11-30,fullsend,9949,docs(#9942): correct codex exec exit code on failed turns,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9949
+2026-11-30,fullsend,9938,ci(#9937): retry the OpenBao cloudflared quick tunnel startup,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9938
+2026-11-30,fullsend,9934,refactor(#9909): resolve the GitHub pull request approval gate,other,,,,https://github.com/fullsend-ai/fullsend/pull/9934
+2026-11-30,fullsend,9933,feat(#9907)!: normalize legacy tracker to provider-named connections,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9933
+2026-11-30,fullsend,9932,refactor(#9908): expose filtered GitHub entity text facts,other,,,,https://github.com/fullsend-ai/fullsend/pull/9932
+2026-11-30,fullsend,9926,chore(deps): update astral-sh/setup-uv action to v6.8.0,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9926
+2026-11-30,fullsend,9899,chore(jirapoll): merge main into feat/jirapoll-skip-idle,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9899
+2026-11-30,fullsend,9893,feat(#9884): resolve entity-source config into a canonical model,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9893
+2026-11-30,fullsend,9859,chore(deps): update dependency @earendil-works/pi-coding-agent to v1.7.0,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9859
+2026-11-30,fullsend,9847,"docs(adr): add ADR 0096, request agents on Jira by label only",docs,,,,https://github.com/fullsend-ai/fullsend/pull/9847
+2026-11-30,fullsend,9835,docs(ADR-0176): repository-driven epic creation,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9835
+2026-11-30,fullsend,9661,feat(#9602): add fullsend bot-role for harness scripts,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9661
+2026-11-30,fullsend,9399,fix(#9334)!: post every agent result as a new comment,fix,core,9334,ascerra,https://github.com/fullsend-ai/fullsend/pull/9399
+2026-11-30,fullsend,9324,fix(harness): name the harness in lock --update advice,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9324
+2026-11-30,fullsend,9080,fix(#9073): print codex spawn denials and name the closest registered role,fix,external,9073,dhshah13,https://github.com/fullsend-ai/fullsend/pull/9080
+2026-11-30,agents,2213,fix(#2209): attempt outdated-thread resolves without viewerCanResolve,fix,core,2209,ifireball,https://github.com/fullsend-ai/agents/pull/2213
+2026-11-30,agents,2211,fix(#2208): report why a GitHub review-thread resolve failed,fix,core,2208,ifireball,https://github.com/fullsend-ai/agents/pull/2211
+2026-11-30,agents,2204,fix(#2197): reconcile duplicate finding threads across review runs,fix,core,2197,ifireball,https://github.com/fullsend-ai/agents/pull/2204
+2026-11-30,agents,2203,docs(#2198): document unreliable GitHub bot-token permission lookups,docs,,,,https://github.com/fullsend-ai/agents/pull/2203
