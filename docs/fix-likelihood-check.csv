@@ -1,5 +1,5 @@
 repo,period,checked_prs,fixed_prs,left_out_open,auc,fixed_in_riskiest_30pct
-fullsend,all_weeks,1922,80,0,0.722,0.613
-fullsend,since_2026-10-01,386,17,0,too_few_fixes,too_few_fixes
-agents,all_weeks,267,14,0,too_few_fixes,too_few_fixes
-agents,since_2026-10-01,79,4,0,too_few_fixes,too_few_fixes
+fullsend,all_weeks,2002,81,1,0.727,0.617
+fullsend,since_2026-10-01,466,18,1,too_few_fixes,too_few_fixes
+agents,all_weeks,291,16,6,too_few_fixes,too_few_fixes
+agents,since_2026-10-01,103,6,6,too_few_fixes,too_few_fixes

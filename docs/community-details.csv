@@ -4427,3 +4427,120 @@ date,repo,type,event,number,actor,title,url
 2026-11-30,org,issue,closed_other_external,93,ciaramulligan,"Triage request: ciaramulligan",https://github.com/fullsend-ai/org/issues/93
 2026-11-30,org,issue,closed_other_external,92,tpouyer,"Write request: tpouyer",https://github.com/fullsend-ai/org/issues/92
 2026-11-30,org,pr,reviewed_external,94,jwm4,"chore(#93): add ciaramulligan to fullsend-triagers team",https://github.com/fullsend-ai/org/pull/94
+2026-12-01,coverport,issue,opened_external,198,psturc,"Retire the in-repo Konflux PipelineRuns",https://github.com/fullsend-ai/coverport/issues/198
+2026-12-01,coverport,pr,reviewed_external,194,psturc,"chore: update fullsend per-repo installation",https://github.com/fullsend-ai/coverport/pull/194
+2026-12-01,fullsend,issue,opened_external,9992,ravelley,"Review-role installation token gets FORBIDDEN on resolveReviewThread despite pull_requests: write",https://github.com/fullsend-ai/fullsend/issues/9992
+2026-12-01,fullsend,issue,opened_external,9989,christianvogt,"dispatch/Fix: policy skips from check-fix-eligibility fail the check with a red X",https://github.com/fullsend-ai/fullsend/issues/9989
+2026-12-01,fullsend,issue,opened_external,9988,csoceanu,"Jira poll should honor the configured Forgejo agent-definition source",https://github.com/fullsend-ai/fullsend/issues/9988
+2026-12-01,fullsend,issue,opened_external,9987,dhshah13,"jiramock and activity-filter tests: sleep in the writer loop, pin the 1 s gap boundary",https://github.com/fullsend-ai/fullsend/issues/9987
+2026-12-01,fullsend,issue,opened_external,9968,ianw,"gitlab: /fs-fix-stop didn't stop",https://github.com/fullsend-ai/fullsend/issues/9968
+2026-12-01,fullsend,issue,opened_external,9966,amastbau,"Implement descriptor-driven planning workloads in epic-creator (ADR 0166)",https://github.com/fullsend-ai/fullsend/issues/9966
+2026-12-01,fullsend,issue,closed_via_pr_external,9944,dhshah13,"Post-agent json_field sanitizer masks `author` fields, so codex child results lose their sender field in transcripts",https://github.com/fullsend-ai/fullsend/issues/9944
+2026-12-01,fullsend,issue,closed_other_external,9874,ianw,"Add a schema checking lint for `repos.yaml`",https://github.com/fullsend-ai/fullsend/issues/9874
+2026-12-01,fullsend,issue,closed_via_pr_external,9503,shairevivo,"jira-poll: dispatches nothing unless agents are registered in config, and the installer registers none",https://github.com/fullsend-ai/fullsend/issues/9503
+2026-12-01,fullsend,pr,reviewed_external,9998,ravelley,"fix(#9992): grant review role contents:write to resolve threads",https://github.com/fullsend-ai/fullsend/pull/9998
+2026-12-01,fullsend,pr,reviewed_external,9995,shairevivo,"fix(#1356): skip unchanged re-review after a stale-dismissed approval",https://github.com/fullsend-ai/fullsend/pull/9995
+2026-12-01,fullsend,pr,reviewed_external,9995,shairevivo,"fix(#1356): skip unchanged re-review after a stale-dismissed approval",https://github.com/fullsend-ai/fullsend/pull/9995
+2026-12-01,fullsend,pr,reviewed_external,9974,jflowers,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-01,fullsend,pr,reviewed_external,9974,jflowers,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-01,fullsend,pr,reviewed_external,9974,jflowers,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-01,fullsend,pr,reviewed_external,9974,jflowers,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-01,fullsend,pr,reviewed_external,9974,jflowers,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-01,fullsend,pr,reviewed_external,9974,jflowers,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-01,fullsend,pr,reviewed_external,9974,jflowers,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-01,fullsend,pr,reviewed_external,9974,jflowers,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-01,fullsend,pr,reviewed_external,9965,jflowers,"docs(ADR-0166): resolve planning workloads through validated descriptors",https://github.com/fullsend-ai/fullsend/pull/9965
+2026-12-01,fullsend,pr,reviewed_external,9965,jflowers,"docs(ADR-0166): resolve planning workloads through validated descriptors",https://github.com/fullsend-ai/fullsend/pull/9965
+2026-12-01,fullsend,pr,reviewed_external,9951,dhshah13,"fix(#9944): keep author values in json_field redaction",https://github.com/fullsend-ai/fullsend/pull/9951
+2026-12-01,fullsend,pr,reviewed_external,9951,dhshah13,"fix(#9944): keep author values in json_field redaction",https://github.com/fullsend-ai/fullsend/pull/9951
+2026-12-01,fullsend,pr,reviewed_external,9951,dhshah13,"fix(#9944): keep author values in json_field redaction",https://github.com/fullsend-ai/fullsend/pull/9951
+2026-12-01,fullsend,pr,reviewed_external,9951,dhshah13,"fix(#9944): keep author values in json_field redaction",https://github.com/fullsend-ai/fullsend/pull/9951
+2026-12-01,fullsend,pr,reviewed_external,9951,dhshah13,"fix(#9944): keep author values in json_field redaction",https://github.com/fullsend-ai/fullsend/pull/9951
+2026-12-01,fullsend,pr,reviewed_external,9831,jwm4,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9831,csoceanu,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-12-01,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-12-01,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-12-01,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-12-01,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-12-01,fullsend,pr,reviewed_external,9758,jflowers,"feat(jirapoll): skip Jira poll candidates with no new activity",https://github.com/fullsend-ai/fullsend/pull/9758
+2026-12-01,fullsend,pr,reviewed_external,9753,jflowers,"docs: update review etiquette",https://github.com/fullsend-ai/fullsend/pull/9753
+2026-12-01,fullsend,pr,reviewed_external,9753,jflowers,"docs: update review etiquette",https://github.com/fullsend-ai/fullsend/pull/9753
+2026-12-01,fullsend,pr,reviewed_external,9753,jflowers,"docs: update review etiquette",https://github.com/fullsend-ai/fullsend/pull/9753
+2026-12-01,fullsend,pr,reviewed_external,9753,jflowers,"docs: update review etiquette",https://github.com/fullsend-ai/fullsend/pull/9753
+2026-12-01,fullsend,pr,reviewed_external,9753,jflowers,"docs: update review etiquette",https://github.com/fullsend-ai/fullsend/pull/9753
+2026-12-01,fullsend,pr,reviewed_external,7553,ciaramulligan,"fix(#7550)!: export per-model usage as trace components",https://github.com/fullsend-ai/fullsend/pull/7553
+2026-12-01,fullsend,pr,reviewed_external,7553,ciaramulligan,"fix(#7550)!: export per-model usage as trace components",https://github.com/fullsend-ai/fullsend/pull/7553
+2026-12-01,fullsend,pr,reviewed_external,7344,jflowers,"fix(#7298): pre-provision pre-commit hook envs and add golangci-lint to code sandbox",https://github.com/fullsend-ai/fullsend/pull/7344
+2026-12-01,fullsend,pr,reviewed_external,7344,jflowers,"fix(#7298): pre-provision pre-commit hook envs and add golangci-lint to code sandbox",https://github.com/fullsend-ai/fullsend/pull/7344
+2026-12-01,fullsend,pr,reviewed_external,7344,jflowers,"fix(#7298): pre-provision pre-commit hook envs and add golangci-lint to code sandbox",https://github.com/fullsend-ai/fullsend/pull/7344
+2026-12-01,fullsend,pr,reviewed_external,7344,jflowers,"fix(#7298): pre-provision pre-commit hook envs and add golangci-lint to code sandbox",https://github.com/fullsend-ai/fullsend/pull/7344
+2026-12-01,fullsend,pr,reviewed_external,7344,jflowers,"fix(#7298): pre-provision pre-commit hook envs and add golangci-lint to code sandbox",https://github.com/fullsend-ai/fullsend/pull/7344
+2026-12-01,fullsend,pr,reviewed_external,7344,jflowers,"fix(#7298): pre-provision pre-commit hook envs and add golangci-lint to code sandbox",https://github.com/fullsend-ai/fullsend/pull/7344
+2026-12-01,rfe-creator,issue,closed_other_external,327,astefanutti,"Retire the stored `initiative` artifact alias: compare a stored type as written (AISDLC-856)",https://github.com/fullsend-ai/rfe-creator/issues/327
+2026-12-01,agent-eval-harness,issue,closed_via_pr_external,348,ravelley,"Prepare Fullsend sandbox images before parallel case execution",https://github.com/fullsend-ai/agent-eval-harness/issues/348
+2026-12-01,agent-eval-harness,pr,reviewed_external,349,astefanutti,"feat(eval-run): prepare Fullsend before cases",https://github.com/fullsend-ai/agent-eval-harness/pull/349
+2026-12-01,agent-eval-harness,pr,reviewed_external,349,astefanutti,"feat(eval-run): prepare Fullsend before cases",https://github.com/fullsend-ai/agent-eval-harness/pull/349
+2026-12-01,strat-creator,issue,opened_external,138,jctanner,"CI sandbox Containerfile: switch back to USER sandbox after the root install step",https://github.com/fullsend-ai/strat-creator/issues/138
+2026-12-01,strat-creator,issue,closed_other_external,138,jctanner,"CI sandbox Containerfile: switch back to USER sandbox after the root install step",https://github.com/fullsend-ai/strat-creator/issues/138
+2026-12-01,strat-creator,pr,reviewed_external,137,jctanner,"fix(#136): treat a closed-but-linked STRAT as invalidated in batching",https://github.com/fullsend-ai/strat-creator/pull/137
+2026-12-01,strat-creator,pr,reviewed_external,137,jctanner,"fix(#136): treat a closed-but-linked STRAT as invalidated in batching",https://github.com/fullsend-ai/strat-creator/pull/137
+2026-12-01,strat-creator,pr,reviewed_external,137,jctanner,"fix(#136): treat a closed-but-linked STRAT as invalidated in batching",https://github.com/fullsend-ai/strat-creator/pull/137
+2026-12-01,strat-creator,pr,reviewed_external,137,jctanner,"fix(#136): treat a closed-but-linked STRAT as invalidated in batching",https://github.com/fullsend-ai/strat-creator/pull/137
+2026-12-01,strat-creator,pr,reviewed_external,118,danmacpherson,"Draft: Add an informational UX research review dimension",https://github.com/fullsend-ai/strat-creator/pull/118
+2026-12-01,strat-creator,pr,reviewed_external,118,danmacpherson,"Draft: Add an informational UX research review dimension",https://github.com/fullsend-ai/strat-creator/pull/118
+2026-12-01,strat-creator,pr,reviewed_external,118,danmacpherson,"Draft: Add an informational UX research review dimension",https://github.com/fullsend-ai/strat-creator/pull/118
+2026-12-01,strat-creator,pr,reviewed_external,118,danmacpherson,"Draft: Add an informational UX research review dimension",https://github.com/fullsend-ai/strat-creator/pull/118
+2026-12-01,strat-creator,pr,reviewed_external,118,danmacpherson,"Draft: Add an informational UX research review dimension",https://github.com/fullsend-ai/strat-creator/pull/118
+2026-12-01,strat-creator,pr,reviewed_external,118,danmacpherson,"Draft: Add an informational UX research review dimension",https://github.com/fullsend-ai/strat-creator/pull/118
+2026-12-01,strat-creator,pr,reviewed_external,118,danmacpherson,"Draft: Add an informational UX research review dimension",https://github.com/fullsend-ai/strat-creator/pull/118
+2026-12-01,strat-creator,pr,reviewed_external,118,danmacpherson,"Draft: Add an informational UX research review dimension",https://github.com/fullsend-ai/strat-creator/pull/118
+2026-12-01,epic-creator,issue,closed_via_pr_external,63,ravelley,"Handle non-canonical epic components before submission",https://github.com/fullsend-ai/epic-creator/issues/63
+2026-12-01,epic-creator,pr,reviewed_external,69,jctanner,"fix(eval): keep judge-gating annotations when rebuilding real cases",https://github.com/fullsend-ai/epic-creator/pull/69
+2026-12-01,epic-creator,pr,reviewed_external,64,ravelley,"fix(#63): check epic components before submission",https://github.com/fullsend-ai/epic-creator/pull/64
+2026-12-01,epic-creator,pr,reviewed_external,64,ravelley,"fix(#63): check epic components before submission",https://github.com/fullsend-ai/epic-creator/pull/64
+2026-12-01,epic-creator,pr,reviewed_external,64,jctanner,"fix(#63): check epic components before submission",https://github.com/fullsend-ai/epic-creator/pull/64
+2026-12-01,test-creator,issue,opened_external,112,fege,"Fullsend 0.58: harness ships a reserved `jira` provider and reads a credential name consumers do not set",https://github.com/fullsend-ai/test-creator/issues/112
+2026-12-01,test-creator,issue,closed_other_external,112,fege,"Fullsend 0.58: harness ships a reserved `jira` provider and reads a credential name consumers do not set",https://github.com/fullsend-ai/test-creator/issues/112
+2026-12-01,test-creator,issue,closed_via_pr_external,103,fege,"Enable the GitLab test-plan producer on Fullsend v0.57.0",https://github.com/fullsend-ai/test-creator/issues/103
+2026-12-01,test-creator,pr,reviewed_external,113,fege,"fix(test-plan): use fullsend's built-in jira provider",https://github.com/fullsend-ai/test-creator/pull/113
+2026-12-01,test-creator,pr,reviewed_external,110,jflowers,"fix: allow the durable Vertex key mount on fullsend 0.57+",https://github.com/fullsend-ai/test-creator/pull/110
+2026-12-01,test-creator,pr,reviewed_external,110,jflowers,"fix: allow the durable Vertex key mount on fullsend 0.57+",https://github.com/fullsend-ai/test-creator/pull/110
+2026-12-01,agents,issue,opened_external,2232,shairevivo,"Skip re-review when PR diff is unchanged after rebase/reopen",https://github.com/fullsend-ai/agents/issues/2232
+2026-12-01,agents,issue,opened_external,2231,shairevivo,"Deduplicate review runs when PR is rebased multiple times in quick succession",https://github.com/fullsend-ai/agents/issues/2231
+2026-12-01,agents,issue,opened_external,2230,ravelley,"resolveReviewThread fails with FORBIDDEN despite pull_requests write on the minted token",https://github.com/fullsend-ai/agents/issues/2230
+2026-12-01,agents,issue,opened_external,2226,Aliciapet11,"Code agent: support configurable Jira parent-context depth",https://github.com/fullsend-ai/agents/issues/2226
+2026-12-01,agents,issue,closed_other_external,2232,shairevivo,"Skip re-review when PR diff is unchanged after rebase/reopen",https://github.com/fullsend-ai/agents/issues/2232
+2026-12-01,agents,issue,closed_other_external,2231,shairevivo,"Deduplicate review runs when PR is rebased multiple times in quick succession",https://github.com/fullsend-ai/agents/issues/2231
+2026-12-01,agents,pr,reviewed_external,2233,shairevivo,"feat(#2102): skip push re-review of a clean approval with same files",https://github.com/fullsend-ai/agents/pull/2233
+2026-12-01,pi-inference-gateway,pr,opened_core,55,waynesun09,"chore: release v0.3.1",https://github.com/fullsend-ai/pi-inference-gateway/pull/55
+2026-12-01,org,issue,opened_external,106,jctanner,"Maintainer nomination: jctanner",https://github.com/fullsend-ai/org/issues/106
+2026-12-01,org,issue,opened_external,104,amastbau,"Triage request: amastbau",https://github.com/fullsend-ai/org/issues/104
+2026-12-01,org,issue,opened_external,102,astefanutti,"Write request: astefanutti",https://github.com/fullsend-ai/org/issues/102
+2026-12-01,org,issue,opened_external,101,fege,"Write request: fege",https://github.com/fullsend-ai/org/issues/101
+2026-12-01,org,issue,opened_external,99,astefanutti,"Triage request: astefanutti",https://github.com/fullsend-ai/org/issues/99
+2026-12-01,org,issue,opened_external,97,ianw,"Triage request: ianw",https://github.com/fullsend-ai/org/issues/97
+2026-12-01,org,issue,closed_other_external,104,amastbau,"Triage request: amastbau",https://github.com/fullsend-ai/org/issues/104
+2026-12-01,org,issue,closed_via_pr_external,102,astefanutti,"Write request: astefanutti",https://github.com/fullsend-ai/org/issues/102
+2026-12-01,org,issue,closed_other_external,99,astefanutti,"Triage request: astefanutti",https://github.com/fullsend-ai/org/issues/99
+2026-12-01,org,issue,closed_other_external,97,ianw,"Triage request: ianw",https://github.com/fullsend-ai/org/issues/97
+2026-12-01,react-shopping-cart,issue,opened_external,130,shairevivo,"Authorize docs/ in the auto-merge path allowlist",https://github.com/fullsend-ai/react-shopping-cart/issues/130
+2026-12-01,react-shopping-cart,issue,closed_via_pr_external,130,shairevivo,"Authorize docs/ in the auto-merge path allowlist",https://github.com/fullsend-ai/react-shopping-cart/issues/130
+2026-12-01,react-shopping-cart,pr,reviewed_external,134,shairevivo,"docs(#133): require updating the ARCHITECTURE.md index row",https://github.com/fullsend-ai/react-shopping-cart/pull/134
+2026-12-01,react-shopping-cart,pr,reviewed_external,134,shairevivo,"docs(#133): require updating the ARCHITECTURE.md index row",https://github.com/fullsend-ai/react-shopping-cart/pull/134
