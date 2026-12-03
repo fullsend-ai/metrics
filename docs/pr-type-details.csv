@@ -2842,3 +2842,15 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-01,agents,2222,chore(harness): pin fleet images to the v0.58.0-rc.1 release builds,chore,,,,https://github.com/fullsend-ai/agents/pull/2222
 2026-12-01,agents,2212,fix(#2210): reconcile duplicate finding threads in the fix post-script,fix,core,2210,ifireball,https://github.com/fullsend-ai/agents/pull/2212
 2026-12-01,agents,2166,docs(#1500): list codex as a runtime for review and retro,docs,,,,https://github.com/fullsend-ai/agents/pull/2166
+2026-12-02,fullsend,10017,feat(#10016): close vouch request discussions automatically after /vouch,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10017
+2026-12-02,fullsend,10009,feat(#10005): configure the GitHub reusable workflow source repository,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10009
+2026-12-02,fullsend,9998,fix(#9992): grant review role contents:write to resolve threads,fix,external,9992,ravelley,https://github.com/fullsend-ai/fullsend/pull/9998
+2026-12-02,fullsend,9995,fix(#1356): skip unchanged re-review after a stale-dismissed approval,fix,bot,1356,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/9995
+2026-12-02,fullsend,9983,fix(#9982): poll Jira through an explicit connections.jira,fix,core,9982,ifireball,https://github.com/fullsend-ai/fullsend/pull/9983
+2026-12-02,fullsend,9758,feat(jirapoll): skip Jira poll candidates with no new activity,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9758
+2026-12-02,fullsend,9753,docs: update review etiquette,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9753
+2026-12-02,fullsend,7553,fix(#7550)!: export per-model usage as trace components,fix,core,7550,ascerra,https://github.com/fullsend-ai/fullsend/pull/7553
+2026-12-02,agents,2233,feat(#2102): skip push re-review of a clean approval with same files,feat,,,,https://github.com/fullsend-ai/agents/pull/2233
+2026-12-02,agents,2225,feat(#1954): read the immediate Jira parent issue in code runs,feat,,,,https://github.com/fullsend-ai/agents/pull/2225
+2026-12-02,agents,2193,fix(#2192): mask the review token only on GitHub Actions,fix,core,2192,ascerra,https://github.com/fullsend-ai/agents/pull/2193
+2026-12-02,agents,2186,fix(#2105): set GIT_SSL_CAINFO as data the env reader keeps,fix,bot,2105,fullsend-ai-triage[bot],https://github.com/fullsend-ai/agents/pull/2186
