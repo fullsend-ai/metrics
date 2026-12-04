@@ -283,12 +283,12 @@ week,repo,pr_type,merged_prs,escaped_prs,severe_prs,unjudged_candidates,escaped_
 2026-10-19,fullsend,fix,53,4,0,0,0.0755
 2026-10-19,fullsend,other,5,0,0,0,0.0000
 2026-10-19,fullsend,test,15,2,0,0,0.1333
-2026-10-26,agents,all,30,2,0,2,0.0667
+2026-10-26,agents,all,30,2,0,1,0.0667
 2026-10-26,agents,chore,7,0,0,0,0.0000
 2026-10-26,agents,ci,2,0,0,0,0.0000
 2026-10-26,agents,docs,1,0,0,0,0.0000
 2026-10-26,agents,feat,7,0,0,1,0.0000
-2026-10-26,agents,fix,11,2,0,1,0.1818
+2026-10-26,agents,fix,11,2,0,0,0.1818
 2026-10-26,agents,test,2,0,0,0,0.0000
 2026-10-26,fullsend,all,81,2,0,1,0.0247
 2026-10-26,fullsend,chore,19,0,0,0,0.0000
