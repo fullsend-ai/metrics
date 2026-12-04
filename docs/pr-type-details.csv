@@ -2854,3 +2854,14 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-02,agents,2225,feat(#1954): read the immediate Jira parent issue in code runs,feat,,,,https://github.com/fullsend-ai/agents/pull/2225
 2026-12-02,agents,2193,fix(#2192): mask the review token only on GitHub Actions,fix,core,2192,ascerra,https://github.com/fullsend-ai/agents/pull/2193
 2026-12-02,agents,2186,fix(#2105): set GIT_SSL_CAINFO as data the env reader keeps,fix,bot,2105,fullsend-ai-triage[bot],https://github.com/fullsend-ai/agents/pull/2186
+2026-12-03,fullsend,10089,feat(#9957): fold superseded agent result comments as outdated,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10089
+2026-12-03,fullsend,10076,fix: accept entity bindings in route validation,fix,external,10072,csoceanu,https://github.com/fullsend-ai/fullsend/pull/10076
+2026-12-03,fullsend,10029,fix(#10028): stop pinning OpenShell CA bundle path in sandbox image,fix,external,10028,ianw,https://github.com/fullsend-ai/fullsend/pull/10029
+2026-12-03,fullsend,9986,fix(#9517)!: remove the sticky history folding and keep_history,fix,external,9517,tpouyer,https://github.com/fullsend-ai/fullsend/pull/9986
+2026-12-03,fullsend,9925,feat(#9536)!: resolve Jira started and closed states from status categories,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9925
+2026-12-03,fullsend,9853,feat(jirapoll)!: remove the per-issue lock and check write access first,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9853
+2026-12-03,fullsend,9852,fix(jirapoll): treat an unparseable lastCheck as unset,fix,external,9766,dhshah13,https://github.com/fullsend-ai/fullsend/pull/9852
+2026-12-03,fullsend,9814,fix(#9228): sum Claude turns across result events,fix,bot,9228,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/9814
+2026-12-03,agents,2276,fix(#2262): allow git-upload-pack POST in GitLab code profile,fix,external,2262,ianw,https://github.com/fullsend-ai/agents/pull/2276
+2026-12-03,agents,2261,fix(#2260): stop overriding GIT_SSL_CAINFO in the sandbox,fix,external,2260,ianw,https://github.com/fullsend-ai/agents/pull/2261
+2026-12-03,agents,2242,feat(review): make closing on the reject verdict configurable,feat,,,,https://github.com/fullsend-ai/agents/pull/2242
