@@ -2865,3 +2865,12 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-03,agents,2276,fix(#2262): allow git-upload-pack POST in GitLab code profile,fix,external,2262,ianw,https://github.com/fullsend-ai/agents/pull/2276
 2026-12-03,agents,2261,fix(#2260): stop overriding GIT_SSL_CAINFO in the sandbox,fix,external,2260,ianw,https://github.com/fullsend-ai/agents/pull/2261
 2026-12-03,agents,2242,feat(review): make closing on the reject verdict configurable,feat,,,,https://github.com/fullsend-ai/agents/pull/2242
+2026-12-04,fullsend,10109,test(#10107): bound binary-pin shell runs with a deadline,test,,,,https://github.com/fullsend-ai/fullsend/pull/10109
+2026-12-04,fullsend,10100,feat(#10099): accept a verified shallow deepen from the sandbox,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10100
+2026-12-04,fullsend,10098,feat(#10092): minimize superseded results on issues post-comment,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10098
+2026-12-04,fullsend,10093,fix(#10091): comment out every line of the adoption snippet note,fix,core,10091,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10093
+2026-12-04,fullsend,10004,fix(#9596): stop flagging Jira credentials as orphan vars,fix,external,9596,Dannyb48,https://github.com/fullsend-ai/fullsend/pull/10004
+2026-12-04,fullsend,8682,test(#8680): stub getenforce in the ci-local suite,test,,,,https://github.com/fullsend-ai/fullsend/pull/8682
+2026-12-04,agents,2292,fix(#2291): use portable boundary in review redaction sed rules,fix,core,2291,waynesun09,https://github.com/fullsend-ai/agents/pull/2292
+2026-12-04,agents,2285,refactor(#2282): remove dead --keep-history help probe,other,,,,https://github.com/fullsend-ai/agents/pull/2285
+2026-12-04,agents,1994,test(harness): add structural invariant validation for harness configs,test,,,,https://github.com/fullsend-ai/agents/pull/1994

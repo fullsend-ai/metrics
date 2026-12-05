@@ -21727,3 +21727,123 @@ date,repo,type,event,number,title,url
 2026-12-03,orgpulse,pr,merged,17,"feat(federation): configure target views",https://github.com/fullsend-ai/orgpulse/pull/17
 2026-12-03,orgpulse,pr,merged,16,"fix(federation): support routed gateway paths",https://github.com/fullsend-ai/orgpulse/pull/16
 2026-12-03,orgpulse,pr,merged,15,"feat(federation): add dashboard federation gateway",https://github.com/fullsend-ai/orgpulse/pull/15
+2026-12-04,fullsend,pr,opened,10118,"fix(#10117): use forge wording and enabled agents in scaffold MR body",https://github.com/fullsend-ai/fullsend/pull/10118
+2026-12-04,fullsend,pr,opened,10116,"fix(#10113): report unrelated CI work in GitLab install dry runs",https://github.com/fullsend-ai/fullsend/pull/10116
+2026-12-04,fullsend,pr,opened,10115,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,opened,10111,"fix(#10104): write injected CLAUDE.md with a real trailing newline",https://github.com/fullsend-ai/fullsend/pull/10111
+2026-12-04,fullsend,pr,opened,10110,"docs(adr): 0179 resolve a work item's target branch before the sandbox",https://github.com/fullsend-ai/fullsend/pull/10110
+2026-12-04,fullsend,pr,opened,10109,"test(#10107): bound binary-pin shell runs with a deadline",https://github.com/fullsend-ai/fullsend/pull/10109
+2026-12-04,fullsend,pr,opened,10108,"perf(#9726): fetch a single commit in GitLab control jobs",https://github.com/fullsend-ai/fullsend/pull/10108
+2026-12-04,fullsend,pr,opened,10106,"chore(runner-vm): add virtctl secret-store maintenance tools",https://github.com/fullsend-ai/fullsend/pull/10106
+2026-12-04,fullsend,pr,opened,10101,"chore(deps): update dependency @earendil-works/pi-coding-agent to v1.8.0",https://github.com/fullsend-ai/fullsend/pull/10101
+2026-12-04,fullsend,pr,merged,10109,"test(#10107): bound binary-pin shell runs with a deadline",https://github.com/fullsend-ai/fullsend/pull/10109
+2026-12-04,fullsend,pr,merged,10100,"feat(#10099): accept a verified shallow deepen from the sandbox",https://github.com/fullsend-ai/fullsend/pull/10100
+2026-12-04,fullsend,pr,merged,10098,"feat(#10092): minimize superseded results on issues post-comment",https://github.com/fullsend-ai/fullsend/pull/10098
+2026-12-04,fullsend,pr,merged,10093,"fix(#10091): comment out every line of the adoption snippet note",https://github.com/fullsend-ai/fullsend/pull/10093
+2026-12-04,fullsend,pr,merged,10004,"fix(#9596): stop flagging Jira credentials as orphan vars",https://github.com/fullsend-ai/fullsend/pull/10004
+2026-12-04,fullsend,pr,merged,8682,"test(#8680): stub getenforce in the ci-local suite",https://github.com/fullsend-ai/fullsend/pull/8682
+2026-12-04,fullsend,pr,closed,9920,"fix(sticky): truncate oversized bodies when creating a comment",https://github.com/fullsend-ai/fullsend/pull/9920
+2026-12-04,fullsend,issue,opened,10121,"gitlab: enabling the webhook fast path takes two or more `repos install` runs; provision it on the first run",https://github.com/fullsend-ai/fullsend/issues/10121
+2026-12-04,fullsend,issue,opened,10120,"cli: format .fullsend/lock.yaml with YAML document start marker (---) to pass strict yamllint gates",https://github.com/fullsend-ai/fullsend/issues/10120
+2026-12-04,fullsend,issue,opened,10119,"Prevent secret_redact_posttool from falsely redacting protocol tokens in JSON fields like 'token'",https://github.com/fullsend-ai/fullsend/issues/10119
+2026-12-04,fullsend,issue,opened,10117,"repos install: change request body always uses GitHub ""PR"" wording and lists every agent, even disabled ones",https://github.com/fullsend-ai/fullsend/issues/10117
+2026-12-04,fullsend,issue,opened,10114,"gitlab: report every unguarded user job and offer the guard-rule patch instead of one job per source",https://github.com/fullsend-ai/fullsend/issues/10114
+2026-12-04,fullsend,issue,opened,10113,"gitlab: `repos install --dry-run` skips the unrelated-CI-work scan, so a preview never reports jobs that would run in Fullsend pipelines",https://github.com/fullsend-ai/fullsend/issues/10113
+2026-12-04,fullsend,issue,opened,10112,"Add actions: write permission to route job in reusable-dispatch.yml for CLI caching",https://github.com/fullsend-ai/fullsend/issues/10112
+2026-12-04,fullsend,issue,opened,10107,"test(runtime): binary-pin tests hang the internal/runtime package on macOS",https://github.com/fullsend-ai/fullsend/issues/10107
+2026-12-04,fullsend,issue,opened,10105,"Add list command for gitlab VMs",https://github.com/fullsend-ai/fullsend/issues/10105
+2026-12-04,fullsend,issue,opened,10104,"injectClaudeMDPointer writes a literal \\n instead of a trailing newline",https://github.com/fullsend-ai/fullsend/issues/10104
+2026-12-04,fullsend,issue,opened,10103,"repos: allow GitLab polling to be disabled in repos.yaml",https://github.com/fullsend-ai/fullsend/issues/10103
+2026-12-04,fullsend,issue,opened,10102,"gitlab: fix runs should re-check fullsend-no-fix at job start, like GitHub",https://github.com/fullsend-ai/fullsend/issues/10102
+2026-12-04,fullsend,issue,closed,10107,"test(runtime): binary-pin tests hang the internal/runtime package on macOS",https://github.com/fullsend-ai/fullsend/issues/10107
+2026-12-04,fullsend,issue,closed,10099,"Accept a verified shallow deepen from the sandbox instead of rejecting the run",https://github.com/fullsend-ai/fullsend/issues/10099
+2026-12-04,fullsend,issue,closed,10092,"Minimize superseded results on the issues post-comment --tracker github path",https://github.com/fullsend-ai/fullsend/issues/10092
+2026-12-04,fullsend,issue,closed,10091,"Multi-line strict-decode errors escape the comment in the adoption snippet",https://github.com/fullsend-ai/fullsend/issues/10091
+2026-12-04,fullsend,issue,closed,9956,"ADR 0160: correct item 3's examples and the floored-checkpoint wording",https://github.com/fullsend-ai/fullsend/issues/9956
+2026-12-04,fullsend,issue,closed,9851,"ADR 0176 — repository-driven epic creation",https://github.com/fullsend-ai/fullsend/issues/9851
+2026-12-04,fullsend,issue,closed,9766,"Jira poller: an unparseable lastCheck fails every quiet poll cycle",https://github.com/fullsend-ai/fullsend/issues/9766
+2026-12-04,fullsend,issue,closed,9596,"repos install flags the managed Jira credential as an orphan variable",https://github.com/fullsend-ai/fullsend/issues/9596
+2026-12-04,fullsend,issue,closed,8680,"ci-local_test.sh fails the default-checkout case on SELinux-enforcing hosts",https://github.com/fullsend-ai/fullsend/issues/8680
+2026-12-04,rfe-creator,issue,opened,333,"rfe-creator.yaml in the working directory sets the default type and the project for interactive runs",https://github.com/fullsend-ai/rfe-creator/issues/333
+2026-12-04,.fullsend,pr,opened,234,"feat(repos): register architecture-context-agent and strat-creator-evals",https://github.com/fullsend-ai/.fullsend/pull/234
+2026-12-04,.fullsend,pr,merged,234,"feat(repos): register architecture-context-agent and strat-creator-evals",https://github.com/fullsend-ai/.fullsend/pull/234
+2026-12-04,agent-eval-harness,pr,opened,353,"feat(eval-run): prepare fullsend before sequential runs",https://github.com/fullsend-ai/agent-eval-harness/pull/353
+2026-12-04,agent-eval-harness,issue,opened,352,"Run fullsend prepare for sequential runs",https://github.com/fullsend-ai/agent-eval-harness/issues/352
+2026-12-04,github-emulator,pr,opened,144,"fix(deps): bump dompurify to 3.5.1 (GHSA-hrxw-jjj6-2g2j, high)",https://github.com/fullsend-ai/github-emulator/pull/144
+2026-12-04,github-emulator,pr,merged,144,"fix(deps): bump dompurify to 3.5.1 (GHSA-hrxw-jjj6-2g2j, high)",https://github.com/fullsend-ai/github-emulator/pull/144
+2026-12-04,github-emulator,pr,merged,143,"fix(#74): align runner expression functions with Actions",https://github.com/fullsend-ai/github-emulator/pull/143
+2026-12-04,github-emulator,pr,merged,142,"fix(#75): order ref writes across git and updateRefs; replay pushes",https://github.com/fullsend-ai/github-emulator/pull/142
+2026-12-04,github-emulator,pr,merged,141,"fix(#76): reserve the runner with the job claim",https://github.com/fullsend-ai/github-emulator/pull/141
+2026-12-04,github-emulator,pr,merged,140,"fix(#72): document the runner broker; keep cancels across restarts",https://github.com/fullsend-ai/github-emulator/pull/140
+2026-12-04,github-emulator,pr,merged,139,"fix(#73): resolve a traversed ancestor's call in its shared workflow",https://github.com/fullsend-ai/github-emulator/pull/139
+2026-12-04,github-emulator,issue,closed,76,"Runner broker: reserve the runner with the job claim; keep the first completion of a job",https://github.com/fullsend-ai/github-emulator/issues/76
+2026-12-04,github-emulator,issue,closed,75,"Order ref writes across the git transport, updateRefs and API writes, and replay push processing on contention",https://github.com/fullsend-ai/github-emulator/issues/75
+2026-12-04,github-emulator,issue,closed,74,"Emulator runner: match Actions in the expression functions a deferred expression can reach",https://github.com/fullsend-ai/github-emulator/issues/74
+2026-12-04,github-emulator,issue,closed,73,"Status functions across two reusable-workflow calls read a skipped called job instead of the call's result",https://github.com/fullsend-ai/github-emulator/issues/73
+2026-12-04,github-emulator,issue,closed,72,"Runner broker: document its protocol additions and its in-memory state",https://github.com/fullsend-ai/github-emulator/issues/72
+2026-12-04,strat-creator,pr,merged,148,"docs(#143): note contradictory clone quarantine in resume points",https://github.com/fullsend-ai/strat-creator/pull/148
+2026-12-04,strat-creator,pr,merged,147,"docs(#144): add ADR-0002 addendum for invalidation-based release",https://github.com/fullsend-ai/strat-creator/pull/147
+2026-12-04,strat-creator,pr,merged,117,"Bump idna from 3.13 to 3.15",https://github.com/fullsend-ai/strat-creator/pull/117
+2026-12-04,strat-creator,pr,closed,72,"[RHAIFIRST-442] /strategy-reject skill",https://github.com/fullsend-ai/strat-creator/pull/72
+2026-12-04,strat-creator,pr,closed,50,"[RHAIFIRST-372] assert consistency",https://github.com/fullsend-ai/strat-creator/pull/50
+2026-12-04,strat-creator,issue,closed,144,"Docs: add ADR-0002 addendum recording the invalidation-based release and its conditions",https://github.com/fullsend-ai/strat-creator/issues/144
+2026-12-04,strat-creator,issue,closed,143,"Docs: README resume-point table should note that a contradictory clone state quarantines the RFE first",https://github.com/fullsend-ai/strat-creator/issues/143
+2026-12-04,epic-creator,pr,opened,89,"fix(#85): stop, verify and seal before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/89
+2026-12-04,epic-creator,pr,opened,87,"chore: bump architecture pin from rhoai-3.6 to rhoai-3.7-ea.1",https://github.com/fullsend-ai/epic-creator/pull/87
+2026-12-04,epic-creator,pr,merged,66,"feat: repository-driven epic creation (ADR-0176)",https://github.com/fullsend-ai/epic-creator/pull/66
+2026-12-04,epic-creator,pr,closed,86,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,issue,opened,88,"tests/test_run_report.py: alias-bomb and backtracking tests fail on macOS (RLIMIT_AS unsupported)",https://github.com/fullsend-ai/epic-creator/issues/88
+2026-12-04,epic-creator,issue,closed,88,"tests/test_run_report.py: alias-bomb and backtracking tests fail on macOS (RLIMIT_AS unsupported)",https://github.com/fullsend-ai/epic-creator/issues/88
+2026-12-04,test-creator,pr,merged,114,"fix: stage nested feature dirs and deleted test cases",https://github.com/fullsend-ai/test-creator/pull/114
+2026-12-04,agents,pr,opened,2305,"ci(#1738): check skill env vars against released sandbox env contract",https://github.com/fullsend-ai/agents/pull/2305
+2026-12-04,agents,pr,opened,2298,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,opened,2294,"fix(#2268): treat fullsend fetch cache as agent artifact in post-code",https://github.com/fullsend-ai/agents/pull/2294
+2026-12-04,agents,pr,opened,2292,"fix(#2291): use portable boundary in review redaction sed rules",https://github.com/fullsend-ai/agents/pull/2292
+2026-12-04,agents,pr,opened,2289,"docs(#2288): explain how to set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2289
+2026-12-04,agents,pr,merged,2292,"fix(#2291): use portable boundary in review redaction sed rules",https://github.com/fullsend-ai/agents/pull/2292
+2026-12-04,agents,pr,merged,2285,"refactor(#2282): remove dead --keep-history help probe",https://github.com/fullsend-ai/agents/pull/2285
+2026-12-04,agents,pr,merged,1994,"test(harness): add structural invariant validation for harness configs",https://github.com/fullsend-ai/agents/pull/1994
+2026-12-04,agents,pr,closed,2289,"docs(#2288): explain how to set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2289
+2026-12-04,agents,issue,opened,2310,"Review orchestrator drops code-level defects verified during coordinator exploration because context is withheld from subagents and coordinator cannot emit code findings",https://github.com/fullsend-ai/agents/issues/2310
+2026-12-04,agents,issue,opened,2309,"fix(scribe): retry HTML-fallback imports and keep Markdown intact around redactions",https://github.com/fullsend-ai/agents/issues/2309
+2026-12-04,agents,issue,opened,2308,"Instruct review correctness subagent to verify that new or modified test files are wired into CI or test runner discovery",https://github.com/fullsend-ai/agents/issues/2308
+2026-12-04,agents,issue,opened,2307,"Stop review agent from pre-filtering below-threshold findings so post-review can disclose hidden findings and approve cleanly",https://github.com/fullsend-ai/agents/issues/2307
+2026-12-04,agents,issue,opened,2306,"Instruct security review subagent not to recommend bare author_association checks for GitHub bot and App actors",https://github.com/fullsend-ai/agents/issues/2306
+2026-12-04,agents,issue,opened,2304,"Raise triage agent timeout_minutes in harness/triage.yaml and export TIMEOUT_SECONDS to env.sandbox",https://github.com/fullsend-ai/agents/issues/2304
+2026-12-04,agents,issue,opened,2303,"refactor(scribe): remove remaining scribe bash scripts",https://github.com/fullsend-ai/agents/issues/2303
+2026-12-04,agents,issue,opened,2302,"feat(scribe): apply proposals in Python with approval|auto gating",https://github.com/fullsend-ai/agents/issues/2302
+2026-12-04,agents,issue,opened,2301,"feat(scribe): run the scribe agent on the archive PR/MR",https://github.com/fullsend-ai/agents/issues/2301
+2026-12-04,agents,issue,opened,2300,"feat(scribe): publish archive PRs on GitHub",https://github.com/fullsend-ai/agents/issues/2300
+2026-12-04,agents,issue,opened,2299,"feat(scribe): fetch and sanitize Drive documents in pre-scribe via the Python package",https://github.com/fullsend-ai/agents/issues/2299
+2026-12-04,agents,issue,opened,2297,"pr-review correctness: verify runtime checkout depth before flagging shallow-clone git merge-base failures",https://github.com/fullsend-ai/agents/issues/2297
+2026-12-04,agents,issue,opened,2296,"Add Go AST physical position mapping and anchored pragma matching checklists to review correctness subagent",https://github.com/fullsend-ai/agents/issues/2296
+2026-12-04,agents,issue,opened,2295,"Instruct challenger subagent to remove speculative findings when external reference files cannot be verified",https://github.com/fullsend-ai/agents/issues/2295
+2026-12-04,agents,issue,opened,2293,"Scribe: consolidate meeting archiving and the scribe agent into one Python pipeline",https://github.com/fullsend-ai/agents/issues/2293
+2026-12-04,agents,issue,opened,2291,"Review redaction rules use GNU-only \\b in sed and miss Bearer/token on BSD sed",https://github.com/fullsend-ai/agents/issues/2291
+2026-12-04,agents,issue,opened,2290,"Fix agent should not decline edits to protected-path files that are already part of the PR diff or requested by review feedback",https://github.com/fullsend-ai/agents/issues/2290
+2026-12-04,agents,issue,opened,2288,"CODE_ALLOWED_TARGET_BRANCHES not allowed in harness of repos.yaml",https://github.com/fullsend-ai/agents/issues/2288
+2026-12-04,agents,issue,closed,2291,"Review redaction rules use GNU-only \\b in sed and miss Bearer/token on BSD sed",https://github.com/fullsend-ai/agents/issues/2291
+2026-12-04,agents,issue,closed,2282,"Remove the dead --keep-history help probe from the retro and link-check scripts",https://github.com/fullsend-ai/agents/issues/2282
+2026-12-04,agents,issue,closed,779,"Correctness sub-agent should verify the default execution path achieves the PR's stated goal",https://github.com/fullsend-ai/agents/issues/779
+2026-12-04,org,pr,opened,116,"chore: onboard architecture-context-agent and strat-creator-evals",https://github.com/fullsend-ai/org/pull/116
+2026-12-04,org,pr,opened,115,"chore: add more maintainers to devlake",https://github.com/fullsend-ai/org/pull/115
+2026-12-04,org,pr,merged,116,"chore: onboard architecture-context-agent and strat-creator-evals",https://github.com/fullsend-ai/org/pull/116
+2026-12-04,metrics-executor,pr,opened,11,"docs(agents): add executor security invariants",https://github.com/fullsend-ai/metrics-executor/pull/11
+2026-12-04,metrics-executor,pr,opened,10,"docs(agents): keep fullsend files when syncing from GitLab",https://github.com/fullsend-ai/metrics-executor/pull/10
+2026-12-04,metrics-executor,pr,opened,9,"fix(workflows): bind forwarded identity to requests",https://github.com/fullsend-ai/metrics-executor/pull/9
+2026-12-04,metrics-executor,pr,merged,6,"feat(workflows): add user-scoped Jira accessor",https://github.com/fullsend-ai/metrics-executor/pull/6
+2026-12-04,metrics-executor,issue,opened,8,"Add executor trust-boundary rules to AGENTS.md (unauthenticated endpoints, caller headers, author-controlled scripts)",https://github.com/fullsend-ai/metrics-executor/issues/8
+2026-12-04,metrics-executor,issue,opened,7,"Keep fullsend install files when syncing GitHub main from GitLab",https://github.com/fullsend-ai/metrics-executor/issues/7
+2026-12-04,orgpulse,pr,opened,20,"fix(admin): restore dashboard diagrams input",https://github.com/fullsend-ai/orgpulse/pull/20
+2026-12-04,orgpulse,pr,opened,19,"feat(dashboard): add personal Jira tables",https://github.com/fullsend-ai/orgpulse/pull/19
+2026-12-04,orgpulse,pr,merged,20,"fix(admin): restore dashboard diagrams input",https://github.com/fullsend-ai/orgpulse/pull/20
+2026-12-04,orgpulse,pr,merged,19,"feat(dashboard): add personal Jira tables",https://github.com/fullsend-ai/orgpulse/pull/19
+2026-12-04,orgpulse,pr,merged,18,"feat(workflows): forward production user identity",https://github.com/fullsend-ai/orgpulse/pull/18
+2026-12-04,jira-gateway,pr,opened,4,"feat: read dynamic grants as a map keyed by repository",https://github.com/fullsend-ai/jira-gateway/pull/4
+2026-12-04,architecture-context-agent,pr,opened,2,"CI: drop data-side lint/build jobs after the split",https://github.com/fullsend-ai/architecture-context-agent/pull/2
+2026-12-04,architecture-context-agent,pr,opened,1,"Remove generated data; repo is the meta-harness side of the split",https://github.com/fullsend-ai/architecture-context-agent/pull/1
+2026-12-04,architecture-context-agent,pr,merged,2,"CI: drop data-side lint/build jobs after the split",https://github.com/fullsend-ai/architecture-context-agent/pull/2
+2026-12-04,architecture-context-agent,pr,merged,1,"Remove generated data; repo is the meta-harness side of the split",https://github.com/fullsend-ai/architecture-context-agent/pull/1
+2026-12-04,architecture-context-agent,issue,opened,4,"Pipeline integration with the data repo: add --data-path for platforms.yaml/overlays/architecture locations",https://github.com/fullsend-ai/architecture-context-agent/issues/4
+2026-12-04,architecture-context-agent,issue,opened,3,"Retire data-side CI jobs, make targets and lint scripts after the data split",https://github.com/fullsend-ai/architecture-context-agent/issues/3
+2026-12-04,architecture-context-agent,issue,closed,3,"Retire data-side CI jobs, make targets and lint scripts after the data split",https://github.com/fullsend-ai/architecture-context-agent/issues/3

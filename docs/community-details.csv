@@ -4872,3 +4872,116 @@ date,repo,type,event,number,actor,title,url
 2026-12-03,agents,pr,reviewed_external,2243,csoceanu,"fix(#2174): time-budget checks survive separate tool calls",https://github.com/fullsend-ai/agents/pull/2243
 2026-12-03,agents,pr,reviewed_external,2243,csoceanu,"fix(#2174): time-budget checks survive separate tool calls",https://github.com/fullsend-ai/agents/pull/2243
 2026-12-03,org,issue,closed_other_external,101,fege,"Write request: fege",https://github.com/fullsend-ai/org/issues/101
+2026-12-04,fullsend,issue,opened_external,10104,rdiscala,"injectClaudeMDPointer writes a literal \\n instead of a trailing newline",https://github.com/fullsend-ai/fullsend/issues/10104
+2026-12-04,fullsend,issue,opened_external,10102,nellyc,"gitlab: fix runs should re-check fullsend-no-fix at job start, like GitHub",https://github.com/fullsend-ai/fullsend/issues/10102
+2026-12-04,fullsend,issue,closed_other_external,9956,dhshah13,"ADR 0160: correct item 3's examples and the floored-checkpoint wording",https://github.com/fullsend-ai/fullsend/issues/9956
+2026-12-04,fullsend,issue,closed_via_pr_external,9851,amastbau,"ADR 0176 — repository-driven epic creation",https://github.com/fullsend-ai/fullsend/issues/9851
+2026-12-04,fullsend,issue,closed_other_external,9766,dhshah13,"Jira poller: an unparseable lastCheck fails every quiet poll cycle",https://github.com/fullsend-ai/fullsend/issues/9766
+2026-12-04,fullsend,issue,closed_via_pr_external,9596,Dannyb48,"repos install flags the managed Jira credential as an orphan variable",https://github.com/fullsend-ai/fullsend/issues/9596
+2026-12-04,fullsend,pr,opened_core,10110,waynesun09,"docs(adr): 0179 resolve a work item's target branch before the sandbox",https://github.com/fullsend-ai/fullsend/pull/10110
+2026-12-04,fullsend,pr,opened_core,10106,ralphbean,"chore(runner-vm): add virtctl secret-store maintenance tools",https://github.com/fullsend-ai/fullsend/pull/10106
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10115,jflowers,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-04,fullsend,pr,reviewed_external,10111,Benkapner,"fix(#10104): write injected CLAUDE.md with a real trailing newline",https://github.com/fullsend-ai/fullsend/pull/10111
+2026-12-04,fullsend,pr,reviewed_external,10110,jflowers,"docs(adr): 0179 resolve a work item's target branch before the sandbox",https://github.com/fullsend-ai/fullsend/pull/10110
+2026-12-04,fullsend,pr,reviewed_external,10110,jflowers,"docs(adr): 0179 resolve a work item's target branch before the sandbox",https://github.com/fullsend-ai/fullsend/pull/10110
+2026-12-04,fullsend,pr,reviewed_external,10110,jflowers,"docs(adr): 0179 resolve a work item's target branch before the sandbox",https://github.com/fullsend-ai/fullsend/pull/10110
+2026-12-04,fullsend,pr,reviewed_external,10110,jflowers,"docs(adr): 0179 resolve a work item's target branch before the sandbox",https://github.com/fullsend-ai/fullsend/pull/10110
+2026-12-04,fullsend,pr,reviewed_external,9965,jflowers,"docs(ADR-0166): resolve planning workloads through validated descriptors",https://github.com/fullsend-ai/fullsend/pull/9965
+2026-12-04,fullsend,pr,reviewed_external,9953,marcusburghardt,"chore(deps): update ubi10 base images",https://github.com/fullsend-ai/fullsend/pull/9953
+2026-12-04,fullsend,pr,reviewed_external,9924,marcusburghardt,"chore(deps): update actions/create-github-app-token action to v3.4.0",https://github.com/fullsend-ai/fullsend/pull/9924
+2026-12-04,fullsend,pr,reviewed_external,9924,marcusburghardt,"chore(deps): update actions/create-github-app-token action to v3.4.0",https://github.com/fullsend-ai/fullsend/pull/9924
+2026-12-04,fullsend,pr,reviewed_external,9307,jflowers,"fix(harness)!: resolve URL-fetched api_servers[].script at its source",https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-04,fullsend,pr,reviewed_external,9307,jflowers,"fix(harness)!: resolve URL-fetched api_servers[].script at its source",https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-04,fullsend,pr,reviewed_external,9307,jflowers,"fix(harness)!: resolve URL-fetched api_servers[].script at its source",https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-04,fullsend,pr,reviewed_external,9307,jflowers,"fix(harness)!: resolve URL-fetched api_servers[].script at its source",https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-04,fullsend,pr,reviewed_external,9307,jflowers,"fix(harness)!: resolve URL-fetched api_servers[].script at its source",https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-04,fullsend,pr,reviewed_external,9307,jflowers,"fix(harness)!: resolve URL-fetched api_servers[].script at its source",https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-04,fullsend,pr,reviewed_external,9307,jflowers,"fix(harness)!: resolve URL-fetched api_servers[].script at its source",https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-04,fullsend,pr,reviewed_external,6009,Benkapner,"feat(#5568): add top-level preflight_check to harness schema",https://github.com/fullsend-ai/fullsend/pull/6009
+2026-12-04,rfe-creator,issue,opened_external,333,astefanutti,"rfe-creator.yaml in the working directory sets the default type and the project for interactive runs",https://github.com/fullsend-ai/rfe-creator/issues/333
+2026-12-04,.fullsend,pr,opened_core,234,waynesun09,"feat(repos): register architecture-context-agent and strat-creator-evals",https://github.com/fullsend-ai/.fullsend/pull/234
+2026-12-04,agent-eval-harness,issue,opened_external,352,ravelley,"Run fullsend prepare for sequential runs",https://github.com/fullsend-ai/agent-eval-harness/issues/352
+2026-12-04,github-emulator,pr,reviewed_external,143,jctanner,"fix(#74): align runner expression functions with Actions",https://github.com/fullsend-ai/github-emulator/pull/143
+2026-12-04,github-emulator,pr,reviewed_external,143,jctanner,"fix(#74): align runner expression functions with Actions",https://github.com/fullsend-ai/github-emulator/pull/143
+2026-12-04,github-emulator,pr,reviewed_external,143,jctanner,"fix(#74): align runner expression functions with Actions",https://github.com/fullsend-ai/github-emulator/pull/143
+2026-12-04,github-emulator,pr,reviewed_external,143,jctanner,"fix(#74): align runner expression functions with Actions",https://github.com/fullsend-ai/github-emulator/pull/143
+2026-12-04,github-emulator,pr,reviewed_external,142,jctanner,"fix(#75): order ref writes across git and updateRefs; replay pushes",https://github.com/fullsend-ai/github-emulator/pull/142
+2026-12-04,github-emulator,pr,reviewed_external,142,jctanner,"fix(#75): order ref writes across git and updateRefs; replay pushes",https://github.com/fullsend-ai/github-emulator/pull/142
+2026-12-04,github-emulator,pr,reviewed_external,142,jctanner,"fix(#75): order ref writes across git and updateRefs; replay pushes",https://github.com/fullsend-ai/github-emulator/pull/142
+2026-12-04,github-emulator,pr,reviewed_external,142,jctanner,"fix(#75): order ref writes across git and updateRefs; replay pushes",https://github.com/fullsend-ai/github-emulator/pull/142
+2026-12-04,github-emulator,pr,reviewed_external,141,jctanner,"fix(#76): reserve the runner with the job claim",https://github.com/fullsend-ai/github-emulator/pull/141
+2026-12-04,github-emulator,pr,reviewed_external,141,jctanner,"fix(#76): reserve the runner with the job claim",https://github.com/fullsend-ai/github-emulator/pull/141
+2026-12-04,github-emulator,pr,reviewed_external,140,jctanner,"fix(#72): document the runner broker; keep cancels across restarts",https://github.com/fullsend-ai/github-emulator/pull/140
+2026-12-04,github-emulator,pr,reviewed_external,140,jctanner,"fix(#72): document the runner broker; keep cancels across restarts",https://github.com/fullsend-ai/github-emulator/pull/140
+2026-12-04,github-emulator,pr,reviewed_external,140,jctanner,"fix(#72): document the runner broker; keep cancels across restarts",https://github.com/fullsend-ai/github-emulator/pull/140
+2026-12-04,github-emulator,pr,reviewed_external,140,jctanner,"fix(#72): document the runner broker; keep cancels across restarts",https://github.com/fullsend-ai/github-emulator/pull/140
+2026-12-04,github-emulator,pr,reviewed_external,140,jctanner,"fix(#72): document the runner broker; keep cancels across restarts",https://github.com/fullsend-ai/github-emulator/pull/140
+2026-12-04,github-emulator,pr,reviewed_external,140,jctanner,"fix(#72): document the runner broker; keep cancels across restarts",https://github.com/fullsend-ai/github-emulator/pull/140
+2026-12-04,epic-creator,issue,opened_external,88,ravelley,"tests/test_run_report.py: alias-bomb and backtracking tests fail on macOS (RLIMIT_AS unsupported)",https://github.com/fullsend-ai/epic-creator/issues/88
+2026-12-04,epic-creator,issue,closed_other_external,88,ravelley,"tests/test_run_report.py: alias-bomb and backtracking tests fail on macOS (RLIMIT_AS unsupported)",https://github.com/fullsend-ai/epic-creator/issues/88
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,86,ravelley,"fix(#85): quiesce and verify before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/86
+2026-12-04,epic-creator,pr,reviewed_external,73,ravelley,"fix(#72): keep run report consistent with summary and review",https://github.com/fullsend-ai/epic-creator/pull/73
+2026-12-04,epic-creator,pr,reviewed_external,66,astefanutti,"feat: repository-driven epic creation (ADR-0176)",https://github.com/fullsend-ai/epic-creator/pull/66
+2026-12-04,epic-creator,pr,reviewed_external,66,ederign,"feat: repository-driven epic creation (ADR-0176)",https://github.com/fullsend-ai/epic-creator/pull/66
+2026-12-04,test-creator,pr,reviewed_external,114,fege,"fix: stage nested feature dirs and deleted test cases",https://github.com/fullsend-ai/test-creator/pull/114
+2026-12-04,test-creator,pr,reviewed_external,111,fege,"fix: split markdown numbered and dash acceptance criteria",https://github.com/fullsend-ai/test-creator/pull/111
+2026-12-04,test-creator,pr,reviewed_external,111,fege,"fix: split markdown numbered and dash acceptance criteria",https://github.com/fullsend-ai/test-creator/pull/111
+2026-12-04,agents,issue,opened_external,2309,durandom,"fix(scribe): retry HTML-fallback imports and keep Markdown intact around redactions",https://github.com/fullsend-ai/agents/issues/2309
+2026-12-04,agents,issue,opened_external,2303,durandom,"refactor(scribe): remove remaining scribe bash scripts",https://github.com/fullsend-ai/agents/issues/2303
+2026-12-04,agents,issue,opened_external,2302,durandom,"feat(scribe): apply proposals in Python with approval|auto gating",https://github.com/fullsend-ai/agents/issues/2302
+2026-12-04,agents,issue,opened_external,2301,durandom,"feat(scribe): run the scribe agent on the archive PR/MR",https://github.com/fullsend-ai/agents/issues/2301
+2026-12-04,agents,issue,opened_external,2300,durandom,"feat(scribe): publish archive PRs on GitHub",https://github.com/fullsend-ai/agents/issues/2300
+2026-12-04,agents,issue,opened_external,2299,durandom,"feat(scribe): fetch and sanitize Drive documents in pre-scribe via the Python package",https://github.com/fullsend-ai/agents/issues/2299
+2026-12-04,agents,issue,opened_external,2293,durandom,"Scribe: consolidate meeting archiving and the scribe agent into one Python pipeline",https://github.com/fullsend-ai/agents/issues/2293
+2026-12-04,agents,issue,opened_external,2288,ianw,"CODE_ALLOWED_TARGET_BRANCHES not allowed in harness of repos.yaml",https://github.com/fullsend-ai/agents/issues/2288
+2026-12-04,agents,pr,reviewed_external,2305,Benkapner,"ci(#1738): check skill env vars against released sandbox env contract",https://github.com/fullsend-ai/agents/pull/2305
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2298,jflowers,"feat(scribe): import Python Drive archiver as standalone package",https://github.com/fullsend-ai/agents/pull/2298
+2026-12-04,agents,pr,reviewed_external,2294,Benkapner,"fix(#2268): treat fullsend fetch cache as agent artifact in post-code",https://github.com/fullsend-ai/agents/pull/2294
+2026-12-04,agents,pr,reviewed_external,2289,ianw,"docs(#2288): explain how to set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2289
+2026-12-04,agents,pr,reviewed_external,2289,ianw,"docs(#2288): explain how to set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2289
+2026-12-04,agents,pr,reviewed_external,2126,christianvogt,"feat(#1927): apply PR template guidance in HTML comments",https://github.com/fullsend-ai/agents/pull/2126
+2026-12-04,agents,pr,reviewed_external,1998,Benkapner,"fix(triage)!: delegate Jira close transitions to fullsend CLI",https://github.com/fullsend-ai/agents/pull/1998
+2026-12-04,agents,pr,reviewed_external,1998,Benkapner,"fix(triage)!: delegate Jira close transitions to fullsend CLI",https://github.com/fullsend-ai/agents/pull/1998
+2026-12-04,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-04,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-04,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-04,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-04,agents,pr,reviewed_external,1345,Benkapner,"fix(#1343): retry post-code git push on transient 5xx",https://github.com/fullsend-ai/agents/pull/1345
+2026-12-04,architecture-context-agent,issue,opened_external,4,jctanner,"Pipeline integration with the data repo: add --data-path for platforms.yaml/overlays/architecture locations",https://github.com/fullsend-ai/architecture-context-agent/issues/4
+2026-12-04,architecture-context-agent,issue,opened_external,3,jctanner,"Retire data-side CI jobs, make targets and lint scripts after the data split",https://github.com/fullsend-ai/architecture-context-agent/issues/3
+2026-12-04,architecture-context-agent,issue,closed_other_external,3,jctanner,"Retire data-side CI jobs, make targets and lint scripts after the data split",https://github.com/fullsend-ai/architecture-context-agent/issues/3
