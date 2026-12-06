@@ -4985,3 +4985,20 @@ date,repo,type,event,number,actor,title,url
 2026-12-04,architecture-context-agent,issue,opened_external,4,jctanner,"Pipeline integration with the data repo: add --data-path for platforms.yaml/overlays/architecture locations",https://github.com/fullsend-ai/architecture-context-agent/issues/4
 2026-12-04,architecture-context-agent,issue,opened_external,3,jctanner,"Retire data-side CI jobs, make targets and lint scripts after the data split",https://github.com/fullsend-ai/architecture-context-agent/issues/3
 2026-12-04,architecture-context-agent,issue,closed_other_external,3,jctanner,"Retire data-side CI jobs, make targets and lint scripts after the data split",https://github.com/fullsend-ai/architecture-context-agent/issues/3
+2026-12-05,fullsend,issue,opened_external,10123,gwenneg,"Verify the release signature before action.yml and install-fullsend-cli run a downloaded CLI",https://github.com/fullsend-ai/fullsend/issues/10123
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,fullsend,pr,reviewed_external,10082,jflowers,"fix(#5705)!: stop JSON redaction from eating escaping backslashes",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-05,agents,pr,reviewed_external,2311,Benkapner,"refactor(#1016): port the prioritize harness from forge to overlays",https://github.com/fullsend-ai/agents/pull/2311
+2026-12-05,architecture-context-agent,issue,closed_other_external,4,jctanner,"Pipeline integration with the data repo: add --data-path for platforms.yaml/overlays/architecture locations",https://github.com/fullsend-ai/architecture-context-agent/issues/4
+2026-12-05,architecture-context-agent,pr,reviewed_external,5,jctanner,"feat(#4): add --data-path to anchor data-repo locations",https://github.com/fullsend-ai/architecture-context-agent/pull/5
+2026-12-05,strat-creator-evals,pr,reviewed_external,2,MichaelYochpaz,"Reconcile CODEOWNERS with the active maintainer team",https://github.com/fullsend-ai/strat-creator-evals/pull/2

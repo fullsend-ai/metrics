@@ -21847,3 +21847,15 @@ date,repo,type,event,number,title,url
 2026-12-04,architecture-context-agent,issue,opened,4,"Pipeline integration with the data repo: add --data-path for platforms.yaml/overlays/architecture locations",https://github.com/fullsend-ai/architecture-context-agent/issues/4
 2026-12-04,architecture-context-agent,issue,opened,3,"Retire data-side CI jobs, make targets and lint scripts after the data split",https://github.com/fullsend-ai/architecture-context-agent/issues/3
 2026-12-04,architecture-context-agent,issue,closed,3,"Retire data-side CI jobs, make targets and lint scripts after the data split",https://github.com/fullsend-ai/architecture-context-agent/issues/3
+2026-12-05,fullsend,pr,opened,10122,"docs(adr): adopt fs:<agent>:<purpose> default agent label convention",https://github.com/fullsend-ai/fullsend/pull/10122
+2026-12-05,fullsend,pr,closed,6601,"docs(#6599): add scheduled agent example guide",https://github.com/fullsend-ai/fullsend/pull/6601
+2026-12-05,fullsend,issue,opened,10123,"Verify the release signature before action.yml and install-fullsend-cli run a downloaded CLI",https://github.com/fullsend-ai/fullsend/issues/10123
+2026-12-05,agents,pr,opened,2312,"feat(retro): check in-flight work before proposing issues",https://github.com/fullsend-ai/agents/pull/2312
+2026-12-05,agents,pr,opened,2311,"refactor(#1016): port the prioritize harness from forge to overlays",https://github.com/fullsend-ai/agents/pull/2311
+2026-12-05,architecture-context-agent,pr,opened,5,"feat(#4): add --data-path to anchor data-repo locations",https://github.com/fullsend-ai/architecture-context-agent/pull/5
+2026-12-05,architecture-context-agent,pr,merged,5,"feat(#4): add --data-path to anchor data-repo locations",https://github.com/fullsend-ai/architecture-context-agent/pull/5
+2026-12-05,architecture-context-agent,issue,closed,4,"Pipeline integration with the data repo: add --data-path for platforms.yaml/overlays/architecture locations",https://github.com/fullsend-ai/architecture-context-agent/issues/4
+2026-12-05,strat-creator-evals,pr,opened,2,"Reconcile CODEOWNERS with the active maintainer team",https://github.com/fullsend-ai/strat-creator-evals/pull/2
+2026-12-05,strat-creator-evals,pr,opened,1,"Add public redacted eval dataset (public-v1)",https://github.com/fullsend-ai/strat-creator-evals/pull/1
+2026-12-05,strat-creator-evals,pr,merged,2,"Reconcile CODEOWNERS with the active maintainer team",https://github.com/fullsend-ai/strat-creator-evals/pull/2
+2026-12-05,strat-creator-evals,pr,merged,1,"Add public redacted eval dataset (public-v1)",https://github.com/fullsend-ai/strat-creator-evals/pull/1
