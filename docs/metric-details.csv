@@ -21859,3 +21859,20 @@ date,repo,type,event,number,title,url
 2026-12-05,strat-creator-evals,pr,opened,1,"Add public redacted eval dataset (public-v1)",https://github.com/fullsend-ai/strat-creator-evals/pull/1
 2026-12-05,strat-creator-evals,pr,merged,2,"Reconcile CODEOWNERS with the active maintainer team",https://github.com/fullsend-ai/strat-creator-evals/pull/2
 2026-12-05,strat-creator-evals,pr,merged,1,"Add public redacted eval dataset (public-v1)",https://github.com/fullsend-ai/strat-creator-evals/pull/1
+2026-12-06,fullsend,pr,opened,10128,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-06,fullsend,pr,opened,10125,"feat(#10124): add a fullsend-no-review pause label",https://github.com/fullsend-ai/fullsend/pull/10125
+2026-12-06,fullsend,pr,merged,9827,"docs(adr): give agents context about enabled peers",https://github.com/fullsend-ai/fullsend/pull/9827
+2026-12-06,fullsend,pr,merged,9263,"docs(adr): adopt Sigstore keyless contribution identity",https://github.com/fullsend-ai/fullsend/pull/9263
+2026-12-06,fullsend,issue,opened,10130,"pad-e2e-org-repos: correct the admin:org scope attribution and add post-run scope removal",https://github.com/fullsend-ai/fullsend/issues/10130
+2026-12-06,fullsend,issue,opened,10129,"pad-e2e-org-repos: gh test stub ignores --silent and -F/-f field types",https://github.com/fullsend-ai/fullsend/issues/10129
+2026-12-06,fullsend,issue,opened,10127,"GitLab code runs get a shallow, single-branch clone, so work on another branch needs sandbox fetches",https://github.com/fullsend-ai/fullsend/issues/10127
+2026-12-06,fullsend,issue,opened,10126,"Triage agent token lacks pull_requests:read, so the triage Existing-PR gate cannot be enforced",https://github.com/fullsend-ai/fullsend/issues/10126
+2026-12-06,fullsend,issue,opened,10124,"review: add a `fullsend-no-review` label to pause automatic reviews on a PR",https://github.com/fullsend-ai/fullsend/issues/10124
+2026-12-06,rfe-creator,pr,opened,335,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-06,rfe-creator,issue,opened,334,"pre-script leaves nested Git checkouts under .context/, which fullsend 0.58.0 rejects before upload",https://github.com/fullsend-ai/rfe-creator/issues/334
+2026-12-06,agent-eval-harness,pr,opened,355,"feat(eval-run): retry a step with repeat_until, using named hook results",https://github.com/fullsend-ai/agent-eval-harness/pull/355
+2026-12-06,agent-eval-harness,pr,opened,354,"feat(eval-run): resume an earlier step's session with continue_from",https://github.com/fullsend-ai/agent-eval-harness/pull/354
+2026-12-06,epic-creator,pr,merged,83,"docs(eval): replace line-number citations with durable anchors",https://github.com/fullsend-ai/epic-creator/pull/83
+2026-12-06,orgpulse,pr,opened,21,"chore(deps): bump dompurify from 3.4.17 to 3.5.0 in /web/patternfly",https://github.com/fullsend-ai/orgpulse/pull/21
+2026-12-06,strat-creator-evals,pr,opened,4,"feat(#3): add host-side eval runner for the public lane",https://github.com/fullsend-ai/strat-creator-evals/pull/4
+2026-12-06,strat-creator-evals,issue,opened,3,"Build the host-side eval runner (public lane: fullsend execution from dataset/public-v1)",https://github.com/fullsend-ai/strat-creator-evals/issues/3

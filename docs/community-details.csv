@@ -5002,3 +5002,22 @@ date,repo,type,event,number,actor,title,url
 2026-12-05,architecture-context-agent,issue,closed_other_external,4,jctanner,"Pipeline integration with the data repo: add --data-path for platforms.yaml/overlays/architecture locations",https://github.com/fullsend-ai/architecture-context-agent/issues/4
 2026-12-05,architecture-context-agent,pr,reviewed_external,5,jctanner,"feat(#4): add --data-path to anchor data-repo locations",https://github.com/fullsend-ai/architecture-context-agent/pull/5
 2026-12-05,strat-creator-evals,pr,reviewed_external,2,MichaelYochpaz,"Reconcile CODEOWNERS with the active maintainer team",https://github.com/fullsend-ai/strat-creator-evals/pull/2
+2026-12-06,fullsend,issue,opened_external,10130,jflowers,"pad-e2e-org-repos: correct the admin:org scope attribution and add post-run scope removal",https://github.com/fullsend-ai/fullsend/issues/10130
+2026-12-06,fullsend,issue,opened_external,10129,jflowers,"pad-e2e-org-repos: gh test stub ignores --silent and -F/-f field types",https://github.com/fullsend-ai/fullsend/issues/10129
+2026-12-06,fullsend,issue,opened_external,10124,Benkapner,"review: add a `fullsend-no-review` label to pause automatic reviews on a PR",https://github.com/fullsend-ai/fullsend/issues/10124
+2026-12-06,fullsend,pr,reviewed_external,9974,gklein,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-06,fullsend,pr,reviewed_external,9854,jflowers,"refactor(jirapoll): return an issue's records with its checkpoint as one unit",https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-06,fullsend,pr,reviewed_external,9854,jflowers,"refactor(jirapoll): return an issue's records with its checkpoint as one unit",https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-06,fullsend,pr,reviewed_external,9854,jflowers,"refactor(jirapoll): return an issue's records with its checkpoint as one unit",https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-06,fullsend,pr,reviewed_external,9854,jflowers,"refactor(jirapoll): return an issue's records with its checkpoint as one unit",https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-06,fullsend,pr,reviewed_external,9854,jflowers,"refactor(jirapoll): return an issue's records with its checkpoint as one unit",https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-06,fullsend,pr,reviewed_external,9854,jflowers,"refactor(jirapoll): return an issue's records with its checkpoint as one unit",https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-06,fullsend,pr,reviewed_external,9854,jflowers,"refactor(jirapoll): return an issue's records with its checkpoint as one unit",https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-06,fullsend,pr,reviewed_external,9272,jflowers,"docs(adr): require per-agent mint role and privilege approval",https://github.com/fullsend-ai/fullsend/pull/9272
+2026-12-06,fullsend,pr,reviewed_external,9263,jflowers,"docs(adr): adopt Sigstore keyless contribution identity",https://github.com/fullsend-ai/fullsend/pull/9263
+2026-12-06,rfe-creator,issue,opened_external,334,nellyc,"pre-script leaves nested Git checkouts under .context/, which fullsend 0.58.0 rejects before upload",https://github.com/fullsend-ai/rfe-creator/issues/334
+2026-12-06,epic-creator,pr,reviewed_external,83,Aliciapet11,"docs(eval): replace line-number citations with durable anchors",https://github.com/fullsend-ai/epic-creator/pull/83
+2026-12-06,epic-creator,pr,reviewed_external,83,Aliciapet11,"docs(eval): replace line-number citations with durable anchors",https://github.com/fullsend-ai/epic-creator/pull/83
+2026-12-06,strat-creator-evals,issue,opened_external,3,jctanner,"Build the host-side eval runner (public lane: fullsend execution from dataset/public-v1)",https://github.com/fullsend-ai/strat-creator-evals/issues/3
+2026-12-06,strat-creator-evals,pr,reviewed_external,4,jctanner,"feat(#3): add host-side eval runner for the public lane",https://github.com/fullsend-ai/strat-creator-evals/pull/4
+2026-12-06,strat-creator-evals,pr,reviewed_external,4,jctanner,"feat(#3): add host-side eval runner for the public lane",https://github.com/fullsend-ai/strat-creator-evals/pull/4

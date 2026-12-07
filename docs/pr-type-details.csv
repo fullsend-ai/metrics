@@ -2874,3 +2874,5 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-04,agents,2292,fix(#2291): use portable boundary in review redaction sed rules,fix,core,2291,waynesun09,https://github.com/fullsend-ai/agents/pull/2292
 2026-12-04,agents,2285,refactor(#2282): remove dead --keep-history help probe,other,,,,https://github.com/fullsend-ai/agents/pull/2285
 2026-12-04,agents,1994,test(harness): add structural invariant validation for harness configs,test,,,,https://github.com/fullsend-ai/agents/pull/1994
+2026-12-06,fullsend,9827,docs(adr): give agents context about enabled peers,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9827
+2026-12-06,fullsend,9263,docs(adr): adopt Sigstore keyless contribution identity,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9263
