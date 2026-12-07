@@ -24,7 +24,7 @@ trap 'rm -rf "$TMPDIR_WORK"' EXIT
 
 EMAIL_MAP="$TMPDIR_WORK/email_map"
 if [[ -f "$CONFIG_FILE" ]]; then
-  jq -r '.commitEmailToBot // {} | to_entries[] | [.key, .value] | @tsv' "$CONFIG_FILE" > "$EMAIL_MAP" 2>/dev/null || true
+  jq -r '.commitEmailToBot // {} | to_entries[] | [.key, .value] | @tsv' "$CONFIG_FILE" > "$EMAIL_MAP"
 fi
 
 email_to_bot() {
@@ -40,16 +40,15 @@ ALL_TOUCHES="$TMPDIR_WORK/all_touches"
 touch "$ALL_TOUCHES"
 
 repos=$(list_repos)
+SEARCH_END=$(date -u -d tomorrow +%Y-%m-%d)
 
 for repo in $repos; do
   full_repo="${ORG}/${repo}"
 
-  # Find ALL issues/PRs updated since START_DATE (single broad search).
+  # Find ALL issues/PRs updated since START_DATE, split into date windows
+  # that stay under the search cap.
   echo "  ${full_repo}: finding items updated since ${START_DATE}..."
-  items=$(gh api "/search/issues" \
-    --method GET --paginate \
-    -f q="repo:${full_repo} updated:>=${START_DATE}" \
-    --jq '.items[] | [.number, .html_url] | @tsv' 2>/dev/null || true)
+  items=$(search_updated_range "$full_repo" "$START_DATE" "$SEARCH_END")
 
   [[ -z "$items" ]] && continue
 
@@ -57,7 +56,7 @@ for repo in $repos; do
   echo "  ${full_repo}: fetching timelines for ${item_count} items..."
 
   while IFS=$'\t' read -r number item_url; do
-    timeline=$(gh api "/repos/${full_repo}/issues/${number}/timeline" \
+    timeline=$(gh_api_retry "/repos/${full_repo}/issues/${number}/timeline" \
       --paginate \
       -H "Accept: application/vnd.github.mockingbird-preview+json" \
       --jq '
@@ -72,7 +71,7 @@ for repo in $repos; do
         end |
         select(.ts != null) |
         [.type, (.bot // .email), .ts] | @tsv
-      ' 2>/dev/null || true)
+      ')
 
     [[ -z "$timeline" ]] && continue
 
@@ -96,8 +95,12 @@ done
 
 # Fetch project board activity via GraphQL. Org boards can hold items from
 # private or internal repos, so keep only items from public repos.
+# Opt-in: the Actions GITHUB_TOKEN cannot read org projects, so CI skips
+# this query. With REWORK_INCLUDE_PROJECTS=1 a failed call fails the step.
+project_items=""
+if [[ "${REWORK_INCLUDE_PROJECTS:-}" == "1" ]]; then
 echo "  Fetching project board activity..."
-project_items=$(gh api graphql -f org="$ORG" -f query='
+project_items=$(gh_api_retry graphql -f org="$ORG" -f query='
   query($org: String!) {
     organization(login: $org) {
       projectsV2(first: 10) {
@@ -164,7 +167,10 @@ project_items=$(gh api graphql -f org="$ORG" -f query='
   select(.actor.type == "Bot") |
   [$c.repository.name, $c.number, .actor.login, .createdAt, $c.url] |
   @tsv
-' 2>/dev/null || true)
+')
+else
+  echo "  Skipping project board activity (set REWORK_INCLUDE_PROJECTS=1 to include it)."
+fi
 
 if [[ -n "$project_items" ]]; then
   while IFS=$'\t' read -r repo number bot ts item_url; do
@@ -188,25 +194,15 @@ total_touches=$(wc -l < "$ALL_TOUCHES")
 echo "Phase 1 complete: ${total_touches} total bot touches found."
 echo "Phase 2: Computing daily rework metrics..."
 
-# Clear existing data for the date range so we can rewrite it.
-if [[ -f "$REWORK_FILE" ]]; then
-  header=$(head -1 "$REWORK_FILE")
-  tail -n +2 "$REWORK_FILE" | awk -F, -v s="$START_DATE" -v e="$END_DATE" \
-    '$1 < s || $1 > e' > "$TMPDIR_WORK/rework_keep"
-  echo "$header" > "$REWORK_FILE"
-  cat "$TMPDIR_WORK/rework_keep" >> "$REWORK_FILE"
-fi
-
-if [[ -f "$REWORK_DETAILS_FILE" ]]; then
-  header=$(head -1 "$REWORK_DETAILS_FILE")
-  tail -n +2 "$REWORK_DETAILS_FILE" | awk -F, -v s="$START_DATE" -v e="$END_DATE" \
-    'substr($1,1,10) < s || substr($1,1,10) > e' > "$TMPDIR_WORK/details_keep"
-  echo "$header" > "$REWORK_DETAILS_FILE"
-  cat "$TMPDIR_WORK/details_keep" >> "$REWORK_DETAILS_FILE"
-fi
-
-rework_existing_lines=$(wc -l < "$REWORK_FILE")
-details_existing_lines=$(wc -l < "$REWORK_DETAILS_FILE")
+# Write the rows for the date range to temp files; the output files are
+# only rewritten once every day has been computed. Rows before and after
+# the range are kept in their existing order.
+REWORK_OUT="$REWORK_FILE"
+REWORK_DETAILS_OUT="$REWORK_DETAILS_FILE"
+REWORK_FILE="$TMPDIR_WORK/rework_new"
+REWORK_DETAILS_FILE="$TMPDIR_WORK/details_new"
+: > "$REWORK_FILE"
+: > "$REWORK_DETAILS_FILE"
 
 # Process each date in the range.
 current="$START_DATE"
@@ -249,31 +245,30 @@ while [[ "$current" < "$END_DATE" || "$current" == "$END_DATE" ]]; do
   REWORK="$TMPDIR_WORK/rework"
   : > "$REWORK"
   while IFS=$'\t' read -r bot repo number ts item_url; do
+    is_rework=false
+
     # Search the complete touch history for earlier touches by this bot on this item.
     prior_match=$(awk -F'\t' -v b="$bot" -v r="$repo" -v n="$number" -v d="$current" \
       '$1==b && $2==r && $3==n && substr($4,1,10) < d { found=1; exit } END { print found+0 }' "$ALL_TOUCHES")
 
     if (( prior_match > 0 )); then
-      printf '%s\t%s\t%s\t%s\t%s\n' "$bot" "$repo" "$number" "$ts" "$item_url" >> "$REWORK"
-    fi
-
-    # Also check earlier same-day touches.
-    if (( prior_match == 0 )); then
+      is_rework=true
+    else
+      # Also check earlier same-day touches.
       earlier_same_day=$(awk -F'\t' -v b="$bot" -v r="$repo" -v n="$number" -v t="$ts" \
         '$1==b && $2==r && $3==n && $4 < t { found=1; exit } END { print found+0 }' "$DEDUPED")
       if (( earlier_same_day > 0 )); then
-        printf '%s\t%s\t%s\t%s\t%s\n' "$bot" "$repo" "$number" "$ts" "$item_url" >> "$REWORK"
+        is_rework=true
       fi
     fi
-  done < "$DEDUPED"
 
-  # Write rework-details.csv rows for ALL touches (not just rework).
-  while IFS=$'\t' read -r bot repo number ts item_url; do
-    if [[ -s "$REWORK" ]] && grep -qP "^${bot}\t${repo}\t${number}\t" "$REWORK" 2>/dev/null; then
-      append_rework_detail "$ts" "$bot" "$repo" "$number" "$item_url" "true"
-    else
-      append_rework_detail "$ts" "$bot" "$repo" "$number" "$item_url" "false"
+    if [[ "$is_rework" == "true" ]]; then
+      printf '%s\t%s\t%s\t%s\t%s\n' "$bot" "$repo" "$number" "$ts" "$item_url" >> "$REWORK"
     fi
+
+    # Write a rework-details.csv row for every touch, not just rework, with
+    # this touch's own flag: a bot's first touch of an item is not rework.
+    append_rework_detail "$ts" "$bot" "$repo" "$number" "$item_url" "$is_rework"
   done < "$DEDUPED"
 
   # Build rework.csv summary rows.
@@ -305,8 +300,22 @@ while [[ "$current" < "$END_DATE" || "$current" == "$END_DATE" ]]; do
   current=$(date -d "${current} + 1 day" +%Y-%m-%d)
 done
 
-# Merge the new rows in by date; rows outside the range stay where they are.
-merge_appended_rows "$REWORK_FILE" "$rework_existing_lines" -k1,1 -k2,2
-merge_appended_rows "$REWORK_DETAILS_FILE" "$details_existing_lines" -k1,1
+# Sort only the new rows by date and put them between the rows kept from
+# before and after the range, so rows outside the range are left unchanged.
+{
+  head -1 "$REWORK_OUT"
+  tail -n +2 "$REWORK_OUT" | awk -F, -v s="$START_DATE" '$1 < s'
+  LC_ALL=C sort -s -t, -k1,1 -k2,2 "$REWORK_FILE"
+  tail -n +2 "$REWORK_OUT" | awk -F, -v e="$END_DATE" '$1 > e'
+} > "$TMPDIR_WORK/rework_merged"
+cat "$TMPDIR_WORK/rework_merged" > "$REWORK_OUT"
 
-echo "Backfill complete. $(( $(wc -l < "$REWORK_FILE") - 1 )) summary rows in ${REWORK_FILE}."
+{
+  head -1 "$REWORK_DETAILS_OUT"
+  tail -n +2 "$REWORK_DETAILS_OUT" | awk -F, -v s="$START_DATE" 'substr($1,1,10) < s'
+  LC_ALL=C sort -s -t, -k1,1 "$REWORK_DETAILS_FILE"
+  tail -n +2 "$REWORK_DETAILS_OUT" | awk -F, -v e="$END_DATE" 'substr($1,1,10) > e'
+} > "$TMPDIR_WORK/details_merged"
+cat "$TMPDIR_WORK/details_merged" > "$REWORK_DETAILS_OUT"
+
+echo "Backfill complete. $(( $(wc -l < "$REWORK_OUT") - 1 )) summary rows in ${REWORK_OUT}."

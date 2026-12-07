@@ -2581,3 +2581,298 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-11-12,fullsend,8656,test(#8654): back off and claim a fresh repo on an Actions settle timeout,test,,,,https://github.com/fullsend-ai/fullsend/pull/8656
 2026-11-12,agents,1976,"ci(#1975): move functional, behaviour and vouch workflows off pull_request_target",ci,,,,https://github.com/fullsend-ai/agents/pull/1976
 2026-11-12,agents,1969,feat(scribe): include meeting title in Slack notification,feat,,,,https://github.com/fullsend-ai/agents/pull/1969
+2026-11-13,fullsend,9447,perf(#9251): skip the GitLab CLI download when the image matches the pin,perf,,,,https://github.com/fullsend-ai/fullsend/pull/9447
+2026-11-13,fullsend,9437,feat(issues): add tracker-neutral issue transitions,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9437
+2026-11-13,fullsend,9429,feat(jira)!: retire the JIRA_TOKEN and JIRA_USER_EMAIL secrets,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9429
+2026-11-13,fullsend,9425,fix(#9404): add GitLab workflow rules before a catch-all when: never,fix,external,9404,ianw,https://github.com/fullsend-ai/fullsend/pull/9425
+2026-11-13,fullsend,9417,feat(#9411)!: forward FULLSEND_JIRA_TOKEN and FULLSEND_JIRA_EMAIL to jira-ro,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9417
+2026-11-13,fullsend,9407,docs(#9406): update the same-branch Jira rerun row after agents#1467,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9407
+2026-11-13,fullsend,9403,fix(#9401): avoid full history and tree walks on large GitLab repos,fix,external,9401,ianw,https://github.com/fullsend-ai/fullsend/pull/9403
+2026-11-13,fullsend,9391,"fix(#9060)!: reserve the trace signing key in runs, GitLab jobs and uninstall",fix,core,9060,ifireball,https://github.com/fullsend-ai/fullsend/pull/9391
+2026-11-13,fullsend,9376,feat(#9364): add repos --verbose to show withheld API errors,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9376
+2026-11-13,fullsend,9375,fix(#9367): name the GitLab UI setting in override-role errors,fix,core,9367,rh-hemartin,https://github.com/fullsend-ai/fullsend/pull/9375
+2026-11-13,fullsend,9370,feat(jira): expose issue type to CEL triggers,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9370
+2026-11-13,fullsend,9366,fix(#9363): report refused poller merge grant instead of token failure,fix,core,9363,rh-hemartin,https://github.com/fullsend-ai/fullsend/pull/9366
+2026-11-13,fullsend,9355,"chore(cli): cite PR #9291, not a commit hash, in three test comments",chore,,,,https://github.com/fullsend-ai/fullsend/pull/9355
+2026-11-13,fullsend,9352,feat(#9343): decouple GitLab webhook activation from schedule merge access,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9352
+2026-11-13,fullsend,9346,docs(#2513): warn that private Jira data can leak via public artifacts,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9346
+2026-11-13,fullsend,9341,"fix(harness): skip GitLab skipped-job traces, share log-note markers",fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9341
+2026-11-13,fullsend,9332,fix(#9327): redact scheme-prefixed secrets in the PostToolUse hook,fix,core,9327,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9332
+2026-11-13,fullsend,9306,feat(poll)!: bound transported event fields; refuse oversized commands,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9306
+2026-11-13,fullsend,9295,fix(#9292)!: render managed config in the pinned fullsend_ref schema,fix,core,9292,ggallen,https://github.com/fullsend-ai/fullsend/pull/9295
+2026-11-13,fullsend,9275,fix(review): skip unchanged synchronize diffs,fix,bot,8619,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/9275
+2026-11-13,fullsend,9188,fix(#9187): export COMMENT_BODY for GitLab Jira agent runs,fix,core,9187,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9188
+2026-11-13,fullsend,9173,test(#9172): use non-numeric sentinel for inherited analyst ID,test,,,,https://github.com/fullsend-ai/fullsend/pull/9173
+2026-11-13,fullsend,9151,chore(#9121): refresh Containerfile SHA256 pins on Renovate bumps,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9151
+2026-11-13,fullsend,8944,docs(problems): examine private context in public agent workflows,docs,,,,https://github.com/fullsend-ai/fullsend/pull/8944
+2026-11-13,fullsend,8934,fix(#8747): flag path-shaped preflight_check after ${VAR} expansion,fix,core,8747,rh-hemartin,https://github.com/fullsend-ai/fullsend/pull/8934
+2026-11-13,fullsend,7518,fix(jirapoll)!: unmarshal EventPayload as structured JSON in DispatchRecord,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/7518
+2026-11-13,agents,2008,fix(#1848): avoid publishing empty fixture snapshots,fix,bot,1848,fullsend-ai-triage[bot],https://github.com/fullsend-ai/agents/pull/2008
+2026-11-13,agents,1997,fix(#1995): make the Jira skill snippets parse under the sandbox hook,fix,core,1995,waynesun09,https://github.com/fullsend-ai/agents/pull/1997
+2026-11-13,agents,1992,feat(#1990)!: read FULLSEND_JIRA_TOKEN in the jira-ro provider,feat,,,,https://github.com/fullsend-ai/agents/pull/1992
+2026-11-13,agents,1991,fix(#1989): treat GitLab service accounts as bots in fix cap check,fix,core,1989,ralphbean,https://github.com/fullsend-ai/agents/pull/1991
+2026-11-13,agents,1984,fix(#1983): set signed-push upstream without the fetch refspec,fix,core,1983,waynesun09,https://github.com/fullsend-ai/agents/pull/1984
+2026-11-13,agents,1977,fix(post-scripts): broaden PEM redaction to cover PGP private-key blocks,fix,core,239,waynesun09,https://github.com/fullsend-ai/agents/pull/1977
+2026-11-13,agents,1971,feat(#1500): dispatch Codex children on collaboration V2,feat,,,,https://github.com/fullsend-ai/agents/pull/1971
+2026-11-13,agents,1941,fix(#1939): have triage inventory issue content before asking,fix,core,1939,rh-hemartin,https://github.com/fullsend-ai/agents/pull/1941
+2026-11-13,agents,1467,fix(#409): fetch and check authors before the lease retry in post-code,fix,bot,409,fullsend-ai-retro[bot],https://github.com/fullsend-ai/agents/pull/1467
+2026-11-14,fullsend,9494,fix(jira): limit the minted Jira token to the run's own site,fix,core,9492,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9494
+2026-11-14,fullsend,9489,feat(#9486): let a repository tighten tirith scanning with .tirith/policy.yaml,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9489
+2026-11-14,fullsend,9488,fix(#9487): redact scheme-prefixed credentials in both redactors,fix,core,9487,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9488
+2026-11-14,fullsend,9483,fix(gitlab): limit GITLAB_TOKEN profiles to the run's GitLab host,fix,core,9480,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9483
+2026-11-14,fullsend,9482,fix(#9481): run the tirith scanner in an environment the hook builds,fix,core,9481,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9482
+2026-11-14,fullsend,9474,fix(#9472): classify GitHub server errors as infrastructure,fix,core,9472,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9474
+2026-11-14,fullsend,9470,ci(#9469): mark post-install 404s infra and stop echoing step errors,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9470
+2026-11-14,fullsend,9467,fix(#9465): fail GitLab agent job on unpinned CI_SERVER origin,fix,core,9465,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9467
+2026-11-14,fullsend,9463,fix(#9461): bump tirith to 0.5.0; hook runs offline and blocks approval verdicts,fix,core,9461,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9463
+2026-11-14,fullsend,9296,fix(forge): resolve the config allowlist the same way in every loader,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9296
+2026-11-14,fullsend,9233,feat(#9220): mint the sandbox's Jira token from OAuth 2.0 client credentials,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9233
+2026-11-14,fullsend,9179,fix(runtime): preserve MCP tools and permissions in pi agents,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9179
+2026-11-14,fullsend,9051,"fix(#9041): honour GITHUB_API_URL in token-scope, reconcile, eval",fix,external,9041,jctanner,https://github.com/fullsend-ai/fullsend/pull/9051
+2026-11-14,fullsend,9050,fix(#9039): honour GITHUB_API_URL in github setup and github set,fix,external,9039,jctanner,https://github.com/fullsend-ai/fullsend/pull/9050
+2026-11-14,agents,2030,chore(harness): pin fleet images to the v0.56.1-rc.1 release builds,chore,,,,https://github.com/fullsend-ai/agents/pull/2030
+2026-11-14,agents,2026,feat(jira): accept a service account's OAuth 2.0 client credentials,feat,,,,https://github.com/fullsend-ai/agents/pull/2026
+2026-11-14,agents,2021,chore(harness): pin fleet images to the v0.56.0-rc.1 release builds,chore,,,,https://github.com/fullsend-ai/agents/pull/2021
+2026-11-14,agents,2013,fix(#1500): treat fullsend's withheld notice as a final V2 result,fix,core,1500,waynesun09,https://github.com/fullsend-ai/agents/pull/2013
+2026-11-14,agents,2006,test(eval): don't score a review run that only posted a notice,test,,,,https://github.com/fullsend-ai/agents/pull/2006
+2026-11-14,agents,2000,fix(#1999): rewrite skill bash snippets the sandbox hook blocks,fix,core,1999,waynesun09,https://github.com/fullsend-ai/agents/pull/2000
+2026-11-14,agents,1873,fix(#1866): use GITHUB_SERVER_URL host in GitHub ops URL handling,fix,external,1866,jctanner,https://github.com/fullsend-ai/agents/pull/1873
+2026-11-14,agents,1872,test(#1868): cover the push remote on the configured GitHub host,test,,,,https://github.com/fullsend-ai/agents/pull/1872
+2026-11-14,agents,1871,fix(#1865): accept triage issue URLs on the run's GitHub host,fix,external,1865,jctanner,https://github.com/fullsend-ai/agents/pull/1871
+2026-11-14,agents,1870,fix(#1864): tell triage and review agents their inputs are env vars,fix,external,1864,jctanner,https://github.com/fullsend-ai/agents/pull/1870
+2026-11-14,agents,1869,fix(#1867): restrict triage duplicate targets to open issues,fix,external,1867,jctanner,https://github.com/fullsend-ai/agents/pull/1869
+2026-11-15,fullsend,9515,feat(#9508)!: require allow_durable for durable credential host_files,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9515
+2026-11-15,fullsend,9502,test(#9501): count only responses in Jira 401 no-retry tests,test,,,,https://github.com/fullsend-ai/fullsend/pull/9502
+2026-11-15,fullsend,9499,fix(#9497): classify GitHub 5xx and stream resets in setup as infra,fix,core,9497,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9499
+2026-11-15,fullsend,9496,test(#9495): match runs created in the trigger's own second,test,,,,https://github.com/fullsend-ai/fullsend/pull/9496
+2026-11-15,fullsend,9216,chore(deps): update dependency vite to v6.4.6,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9216
+2026-11-15,fullsend,9145,chore(deps): update experiments digest to d429212,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9145
+2026-11-15,fullsend,9056,fix(#9038): address configured GitHub host in run fallback and status,fix,external,9038,jctanner,https://github.com/fullsend-ai/fullsend/pull/9056
+2026-11-15,fullsend,9052,fix(#9037): parse raw-content URLs on configured GitHub hosts,fix,external,9037,jctanner,https://github.com/fullsend-ai/fullsend/pull/9052
+2026-11-15,agents,2034,fix(#2033): deepen the review clone from the configured GitHub host,fix,core,2033,waynesun09,https://github.com/fullsend-ai/agents/pull/2034
+2026-11-16,fullsend,9554,chore(#9553): limit pre-commit semgrep hook to Go files,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9554
+2026-11-16,fullsend,9523,chore(deps): update ubi10 base images,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9523
+2026-11-16,fullsend,9520,feat(#9510): print each provider's resolved profile,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9520
+2026-11-16,fullsend,9514,feat(#9511): warn on GitLab provider credentials from CI/CD variables,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9514
+2026-11-16,fullsend,9314,docs(#9310): align entity-context-snapshot v2 with normalized entity,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9314
+2026-11-16,fullsend,9061,"chore(e2e): split org pool setup into manual, enroll, and CI scripts",chore,,,,https://github.com/fullsend-ai/fullsend/pull/9061
+2026-11-17,fullsend,9604,feat(#9123): config limits what the live progress log shows,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9604
+2026-11-17,fullsend,9593,feat(#9591): enable required GCP APIs in inference provision,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9593
+2026-11-17,fullsend,9576,chore(deps): update renovatebot/github-action action to v46.3.14,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9576
+2026-11-17,fullsend,9575,fix(#9568): export FULLSEND_APP_SET to the triage agent step,fix,external,9568,tpouyer,https://github.com/fullsend-ai/fullsend/pull/9575
+2026-11-17,fullsend,9506,docs(#9402): compare the /fs-* refusal with the Jira body ladder,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9506
+2026-11-17,fullsend,9490,test(#9478): pin newest-wins for the GitLab note fetchers,test,,,,https://github.com/fullsend-ai/fullsend/pull/9490
+2026-11-17,fullsend,9485,docs(glossary): define agent and correct outdated entries,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9485
+2026-11-17,fullsend,9477,feat(#9060)!: provision and rotate GitHub trace signing keys in repos install,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9477
+2026-11-17,fullsend,9459,fix(#9456): report original agents[] index in scoped lint,fix,external,9456,Benkapner,https://github.com/fullsend-ai/fullsend/pull/9459
+2026-11-17,fullsend,9444,feat(codex)!: delegate from collaboration V2 parents,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9444
+2026-11-17,fullsend,9227,"docs(adr): add ADR 0164, run the shim on pull_request for same-repo PRs",docs,,,,https://github.com/fullsend-ai/fullsend/pull/9227
+2026-11-17,fullsend,9215,"docs(adr): add ADR 0163, repo config limits the live progress log",docs,,,,https://github.com/fullsend-ai/fullsend/pull/9215
+2026-11-17,agents,2039,docs(local): use the fullsend pin for the OpenShell version,docs,,,,https://github.com/fullsend-ai/agents/pull/2039
+2026-11-17,agents,2036,fix(examples): post the link-check all-clear as a new comment,fix,unlinked,,,https://github.com/fullsend-ai/agents/pull/2036
+2026-11-17,agents,2005,feat(code): add optional Jira workflow transitions,feat,,,,https://github.com/fullsend-ai/agents/pull/2005
+2026-11-17,agents,1916,feat(prioritize): add dark Jira forge for RICE field writes,feat,,,,https://github.com/fullsend-ai/agents/pull/1916
+2026-11-18,fullsend,9679,docs(#9678): define Entity in the glossary,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9679
+2026-11-18,fullsend,9673,fix(#9672): commit scaffold files when GitHub tree listing is truncated,fix,bot,9672,redhat-chai-bot,https://github.com/fullsend-ai/fullsend/pull/9673
+2026-11-18,fullsend,9659,test(#9644): add Forgejo behaviour-test driver stubs and selection,test,,,,https://github.com/fullsend-ai/fullsend/pull/9659
+2026-11-18,fullsend,9658,fix(#9657): tighten codex dispatch note and cap wait_agent timeouts,fix,external,9657,dhshah13,https://github.com/fullsend-ai/fullsend/pull/9658
+2026-11-18,fullsend,9606,fix(deps): update module github.com/cucumber/gherkin/go/v42 to v42.0.1,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9606
+2026-11-18,fullsend,9563,fix(#9532)!: include cached tokens in gen_ai.usage.input_tokens,fix,external,9532,astefanutti,https://github.com/fullsend-ai/fullsend/pull/9563
+2026-11-18,fullsend,9549,fix(#9537): export TARGET_REPO_DIR as an absolute path,fix,core,9537,ascerra,https://github.com/fullsend-ai/fullsend/pull/9549
+2026-11-18,fullsend,9521,feat(#9509)!: add harness input_source and allow_forge_write,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9521
+2026-11-18,fullsend,9436,test(#9426): make repos and scaffold tests pass on macOS/arm64,test,,,,https://github.com/fullsend-ai/fullsend/pull/9436
+2026-11-18,fullsend,9422,feat(#8143)!: let agents entries carry a harness: block (ADR 0162),feat,,,,https://github.com/fullsend-ai/fullsend/pull/9422
+2026-11-18,fullsend,9387,fix(#9386)!: emit gen_ai.usage.reasoning.output_tokens,fix,core,9386,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9387
+2026-11-18,fullsend,9299,fix(#9298): trim padded wc byte count in review-body pre-fetch,fix,external,9298,ravelley,https://github.com/fullsend-ai/fullsend/pull/9299
+2026-11-18,fullsend,9258,fix(#9255): accept an inference gateway route without inference.auth,fix,core,9255,rh-hemartin,https://github.com/fullsend-ai/fullsend/pull/9258
+2026-11-18,agents,2086,"fix(prioritize): pick Jira Impact by number schema, not name alone",fix,unlinked,,,https://github.com/fullsend-ai/agents/pull/2086
+2026-11-18,agents,2085,feat(prioritize): write Jira RICE dimension fields and map Confidence,feat,,,,https://github.com/fullsend-ai/agents/pull/2085
+2026-11-18,agents,2078,feat(#2076): honor skip-triage and configured skip labels in triage,feat,,,,https://github.com/fullsend-ai/agents/pull/2078
+2026-11-18,agents,1917,fix(#1789): honor repository scope conventions,fix,bot,1789,fullsend-ai-retro[bot],https://github.com/fullsend-ai/agents/pull/1917
+2026-11-19,fullsend,9717,fix(#9714): deliver full shim template on GitHub ref upgrade,fix,core,9714,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9717
+2026-11-19,fullsend,9711,fix(#9708): report unrelated CI work when the trigger account defers,fix,external,9708,Dannyb48,https://github.com/fullsend-ai/fullsend/pull/9711
+2026-11-19,fullsend,9710,fix(#9705): skip protected-ref-pipeline drift before install,fix,external,9705,Dannyb48,https://github.com/fullsend-ai/fullsend/pull/9710
+2026-11-19,fullsend,9709,fix(#9690): stop OS update drain stalling when gitlab-runner restarts,fix,core,9690,ggallen,https://github.com/fullsend-ai/fullsend/pull/9709
+2026-11-19,fullsend,9702,docs(#9701): reflect ADR 0175 opt-in in architecture.md,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9702
+2026-11-19,fullsend,9691,docs(#9597): add ADR 0175 for GitLab pipeline-variable opt-in,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9691
+2026-11-19,fullsend,9688,fix(#9685): ignore GitLab merge request update webhooks,fix,core,9685,ggallen,https://github.com/fullsend-ai/fullsend/pull/9688
+2026-11-19,fullsend,9687,fix(#9686): skip gateway SQLite files when staging OpenShell config,fix,core,9686,ggallen,https://github.com/fullsend-ai/fullsend/pull/9687
+2026-11-19,fullsend,9682,fix(#9681): prune unused digest-only Podman images on runners,fix,core,9681,ggallen,https://github.com/fullsend-ai/fullsend/pull/9682
+2026-11-19,fullsend,9680,ci(#9645): add Forgejo behaviour workflow,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9680
+2026-11-19,fullsend,9676,fix(#9675): fail prepare when the Podman secret store is unusable,fix,core,9675,ascerra,https://github.com/fullsend-ai/fullsend/pull/9676
+2026-11-19,fullsend,9625,feat(run): bind the GitHub provider profiles and OIDC host to a configured GitHub server,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9625
+2026-11-19,fullsend,9624,fix(cli): retry the sandbox GitHub pre-flight until policy DNS is ready,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9624
+2026-11-19,fullsend,9616,feat(mint): honour a configured GitHub API and issuer in the standalone mint,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9616
+2026-11-19,fullsend,9316,feat(#9315): resolve runner secrets from Vault connections,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9316
+2026-11-19,fullsend,9230,fix(dispatch)!: move the shim from pull_request_target to pull_request,fix,core,9224,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9230
+2026-11-19,fullsend,9206,fix(actions): report failures before the agent starts,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9206
+2026-11-19,agents,2084,fix(triage): refuse ready-for-triage in label_actions,fix,external,2082,tpouyer,https://github.com/fullsend-ai/agents/pull/2084
+2026-11-19,agents,2001,fix(scripts): prevent sigpipe exit 141 in post-code commit subject extraction,fix,unlinked,,,https://github.com/fullsend-ai/agents/pull/2001
+2026-11-20,fullsend,9763,fix(#9759): fetch ONNX Runtime from NuGet in the runner image,fix,core,9759,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9763
+2026-11-20,fullsend,9762,ci(#9757): accept `/ok-to-test <sha> live` in the e2e gate,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9762
+2026-11-20,fullsend,9761,test(#9754): check shards.txt against the behaviour feature files,test,,,,https://github.com/fullsend-ai/fullsend/pull/9761
+2026-11-20,fullsend,9760,ci(#9755): run agents behaviour suite on GitHub emulator,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9760
+2026-11-20,fullsend,9747,chore(#9743): bump pi to 1.6.0 for undici 8.12.4 and Gemini 4 models,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9747
+2026-11-20,fullsend,9742,fix(#9708): report unrelated CI work in repos status,fix,external,9708,Dannyb48,https://github.com/fullsend-ai/fullsend/pull/9742
+2026-11-20,fullsend,9740,ci(e2e): pull requests get behaviour and playback from the GitHub emulator,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9740
+2026-11-20,fullsend,9734,test(#9732): run the behaviour suite against a GitHub emulator,test,,,,https://github.com/fullsend-ai/fullsend/pull/9734
+2026-11-20,fullsend,9731,test(#9729): verify probe OIDC tokens from the JWKS n and e,test,,,,https://github.com/fullsend-ai/fullsend/pull/9731
+2026-11-20,fullsend,9725,test(#9724): move pool bootstrap details behind the install driver,test,,,,https://github.com/fullsend-ai/fullsend/pull/9725
+2026-11-20,fullsend,9721,fix(dispatch): read job.workflow_sha through the trusted expression in the startup-failure fallback,fix,core,9720,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9721
+2026-11-20,fullsend,9718,docs(#9715): document bare github setup re-run as single-repo upgrade,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9718
+2026-11-20,fullsend,9700,feat(#9315): scaffold GitLab Vault ID token and add OpenBao BT driver,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9700
+2026-11-20,fullsend,9693,feat(#9692): route Claude Code persona dispatch via agents[].subagents,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9693
+2026-11-20,fullsend,9605,refactor(#9581): add entity/event CEL eligibility decision seam,other,,,,https://github.com/fullsend-ai/fullsend/pull/9605
+2026-11-20,fullsend,9081,fix(#6970): stop advising claude for review and retro on codex,fix,core,6970,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9081
+2026-11-20,agents,2144,chore(harness): pin fleet images to the v0.57.1-rc.1 release builds,chore,,,,https://github.com/fullsend-ai/agents/pull/2144
+2026-11-20,agents,2142,ci(#2141): let the behaviour suite run in shards on the GitHub emulator,ci,,,,https://github.com/fullsend-ai/agents/pull/2142
+2026-11-20,agents,2131,chore(#2130)!: pin the fleet sonnet alias to claude-sonnet-5-5,chore,,,,https://github.com/fullsend-ai/agents/pull/2131
+2026-11-20,agents,2128,chore(harness): pin fleet images to the v0.57.0-rc.1 release builds,chore,,,,https://github.com/fullsend-ai/agents/pull/2128
+2026-11-21,fullsend,9776,ci(#9775): pin the GitHub emulator to 2026.11.21 and update the start-failure rows,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9776
+2026-11-21,fullsend,9773,ci(#9772): start emulator-job Go build and image pull after stack,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9773
+2026-11-21,fullsend,9771,docs(#9770): document the behaviour-github-emulator check on a PR,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9771
+2026-11-21,fullsend,9769,chore(deps): update experiments digest to e10d6db,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9769
+2026-11-21,fullsend,9768,docs(#9767): document moving the GitHub emulator pin,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9768
+2026-11-21,agents,2153,docs(#2152): emulator check is required; document shards.txt,docs,,,,https://github.com/fullsend-ai/agents/pull/2153
+2026-11-21,agents,2151,test(#2150): have the canary persona echo its marker so the log always shows it,test,,,,https://github.com/fullsend-ai/agents/pull/2151
+2026-11-21,agents,2148,ci(behaviour): run the live suite in the merge queue; add /ok-to-test <sha> live,ci,,,,https://github.com/fullsend-ai/agents/pull/2148
+2026-11-22,fullsend,9783,feat(#9647): manage repositories across named Forgejo instances,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9783
+2026-11-22,fullsend,9782,test(#9315): add OpenBao behaviour tests for Vault runner secrets,test,,,,https://github.com/fullsend-ai/fullsend/pull/9782
+2026-11-22,fullsend,9778,fix(#9777): disable ONNX Runtime telemetry before ORT starts,fix,core,9777,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9778
+2026-11-22,fullsend,9697,test(#9646): provision forgejo-dev stack in the install driver,test,,,,https://github.com/fullsend-ai/fullsend/pull/9697
+2026-11-22,fullsend,9614,refactor(#9584): add harness-specific authorized entity view for CEL,other,,,,https://github.com/fullsend-ai/fullsend/pull/9614
+2026-11-23,fullsend,9804,docs(#9803): split managed config guide from reference rules,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9804
+2026-11-23,fullsend,9801,feat(#9650)!: manage same-instance Forgejo reusable workflow hosts,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9801
+2026-11-23,fullsend,9796,feat(#9648): add on-demand Forgejo OAuth login,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9796
+2026-11-23,fullsend,9791,fix(#9790): prune fs-* sandboxes and reclaim storage under low disk,fix,external,9790,jefferyb,https://github.com/fullsend-ai/fullsend/pull/9791
+2026-11-23,fullsend,9785,fix(#9784): wait for GitLab membership changes to propagate,fix,external,9784,csoceanu,https://github.com/fullsend-ai/fullsend/pull/9785
+2026-11-23,fullsend,9781,chore(deps): update dependency vue to v3.5.46,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9781
+2026-11-23,fullsend,9780,test(#9779): retry a fresh repo's lost first event and confirm readiness,test,,,,https://github.com/fullsend-ai/fullsend/pull/9780
+2026-11-23,fullsend,9764,chore(sandbox): bump codex to 0.170.0 and re-verify the re-check table,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9764
+2026-11-23,fullsend,9728,feat(#9597): add allow_insecure_pipeline_variables GitLab opt-in (ADR 0175),feat,,,,https://github.com/fullsend-ai/fullsend/pull/9728
+2026-11-23,fullsend,9663,refactor(review): centralize unchanged-diff deduplication,other,,,,https://github.com/fullsend-ai/fullsend/pull/9663
+2026-11-23,fullsend,9277,chore(deps): update dependency ty to v0.0.108,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9277
+2026-11-23,fullsend,9264,docs(adr): define control-repository saga journals,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9264
+2026-11-23,agents,2109,feat(retro): add Jira support to the retro agent,feat,,,,https://github.com/fullsend-ai/agents/pull/2109
+2026-11-23,agents,2046,feat(#2045): read parent issue context during triage,feat,,,,https://github.com/fullsend-ai/agents/pull/2046
+2026-11-23,agents,2010,feat(#1953): post no-PR reasons and failures to Jira,feat,,,,https://github.com/fullsend-ai/agents/pull/2010
+2026-11-24,fullsend,9842,fix(#9840): handle inherited variables on personal repositories,fix,external,9840,fredericlepied,https://github.com/fullsend-ai/fullsend/pull/9842
+2026-11-24,fullsend,9834,test(#9832): make fetch service and postScriptEnv tests sandbox-safe,test,,,,https://github.com/fullsend-ai/fullsend/pull/9834
+2026-11-24,fullsend,9829,ci(safe-settings): bump setup-node to v7.1.0,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9829
+2026-11-24,fullsend,9828,docs(#9586): add entity discovery v1 normative contract,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9828
+2026-11-24,fullsend,9815,"docs(adr): add ADR 0085, serve every changed Jira issue",docs,,,,https://github.com/fullsend-ai/fullsend/pull/9815
+2026-11-24,fullsend,9810,docs(#9601): document fine-grained GitLab token for repos install,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9810
+2026-11-24,fullsend,9809,fix(sandbox)!: sanitize downloaded Git metadata,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9809
+2026-11-24,fullsend,9806,ci: manage repo environments via safe-settings,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9806
+2026-11-24,fullsend,9662,ci(e2e): configure pool orgs in a dedicated workflow,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9662
+2026-11-24,fullsend,9603,docs(#9589): define first entity scope and run/poll CLI contract,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9603
+2026-11-24,fullsend,9262,feat(#9132): read Jira authorization lists from the environment,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9262
+2026-11-24,fullsend,9199,docs(adr): define entity source bindings and execution integration,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9199
+2026-11-24,fullsend,9018,docs(adr): share GitHub caching with read-only mint tokens,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9018
+2026-11-24,agents,2135,feat(#2134): let triage view images attached to issues,feat,,,,https://github.com/fullsend-ai/agents/pull/2135
+2026-11-25,fullsend,9863,refactor(#9583): add GitHub issue and pull request entity adapter,other,,,,https://github.com/fullsend-ai/fullsend/pull/9863
+2026-11-25,fullsend,9857,"fix(#9856): retry update-ref 422 ""Object does not exist""",fix,core,9856,ifireball,https://github.com/fullsend-ai/fullsend/pull/9857
+2026-11-25,fullsend,9849,feat(dispatch): review and retro fork pull requests through workflow_run,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9849
+2026-11-25,fullsend,9846,test: make timing- and platform-sensitive Go tests pass on macOS,test,,,,https://github.com/fullsend-ai/fullsend/pull/9846
+2026-11-25,fullsend,9845,feat(#9526): support a mix of inference auth methods per repository,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9845
+2026-11-25,fullsend,9839,refactor(#9583): add provider-neutral selective entity acquisition,other,,,,https://github.com/fullsend-ai/fullsend/pull/9839
+2026-11-25,fullsend,9836,test(forgejostack): isolate fake server HTTP transports,test,,,,https://github.com/fullsend-ai/fullsend/pull/9836
+2026-11-25,fullsend,9824,test(#9651): implement the Forgejo Actions behaviour-test CI driver,test,,,,https://github.com/fullsend-ai/fullsend/pull/9824
+2026-11-25,fullsend,9821,chore(deps): update dependency ty to v0.0.109,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9821
+2026-11-25,fullsend,9819,feat(#9816): allow /fs-review on existing GitLab fork MRs,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9819
+2026-11-25,fullsend,9813,feat(#9808): add fullsend prepare to warm images and preflight a sandbox,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9813
+2026-11-25,fullsend,9807,chore(deps): update ubi10 base images,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9807
+2026-11-25,fullsend,9668,chore(deps): update actions/create-github-app-token digest to f418cff,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9668
+2026-11-25,fullsend,9356,chore(deps): update docker.io/library/ubuntu:24.04 docker digest to 562111b,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9356
+2026-11-25,fullsend,9328,chore(deps): update pre-commit hook rhysd/actionlint to v1.7.12,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9328
+2026-11-25,agents,2179,fix(#2172): show triage only images from the author or writers,fix,core,2172,ascerra,https://github.com/fullsend-ai/agents/pull/2179
+2026-11-26,fullsend,9890,refactor(#9583): read GitHub pull request comments and issue threads,other,,,,https://github.com/fullsend-ai/fullsend/pull/9890
+2026-11-26,fullsend,9887,refactor(#9883): let the Jira poller take a set of project keys,other,,,,https://github.com/fullsend-ai/fullsend/pull/9887
+2026-11-26,fullsend,9882,refactor(#9583): read GitHub issue comments and pull request reviews,other,,,,https://github.com/fullsend-ai/fullsend/pull/9882
+2026-11-26,fullsend,9880,refactor(#9583): read GitHub reviewers and current approvals,other,,,,https://github.com/fullsend-ai/fullsend/pull/9880
+2026-11-26,fullsend,9873,feat(#9867): resolve pinned agent definitions from Forgejo,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9873
+2026-11-26,fullsend,9872,feat(#9866): normalize Forgejo Actions events into NormalizedEvent,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9872
+2026-11-26,fullsend,9871,refactor(#9583): read GitHub reactions and label applications,other,,,,https://github.com/fullsend-ai/fullsend/pull/9871
+2026-11-26,fullsend,9870,"refactor(#9865): add Forgejo pull-request, branch, and status operations",other,,,,https://github.com/fullsend-ai/fullsend/pull/9870
+2026-11-26,fullsend,9869,"refactor(#9864): add Forgejo issue, comment, and label operations",other,,,,https://github.com/fullsend-ai/fullsend/pull/9869
+2026-11-26,agents,2189,feat(#2187): reconcile GitHub finding threads after fix runs,feat,,,,https://github.com/fullsend-ai/agents/pull/2189
+2026-11-27,fullsend,9910,fix(#9901): only label scaffold commits as a bump on version change,fix,external,9901,ianw,https://github.com/fullsend-ai/fullsend/pull/9910
+2026-11-27,fullsend,9896,refactor(#9583): read the GitHub closing actor from the latest close event,other,,,,https://github.com/fullsend-ai/fullsend/pull/9896
+2026-11-27,fullsend,9894,chore(deps): update dependency @types/node to v22.20.7,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9894
+2026-11-27,fullsend,9877,chore(deps): update experiments digest to 8dced36,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9877
+2026-11-27,agents,2190,feat(#2188): resolve review threads of findings a change fixed,feat,,,,https://github.com/fullsend-ai/agents/pull/2190
+2026-11-27,agents,2059,fix(#2058): print ::add-mask:: only on GitHub Actions,fix,core,2058,ascerra,https://github.com/fullsend-ai/agents/pull/2059
+2026-11-28,fullsend,9916,chore(deps): update renovatebot/github-action action to v46.3.15,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9916
+2026-11-28,agents,2201,fix(#2195): compare finding threads with the commit the fix run pushed,fix,core,2195,ifireball,https://github.com/fullsend-ai/agents/pull/2201
+2026-11-28,agents,2200,fix(#2196): attempt thread mutations instead of preflighting permissions,fix,core,2196,ifireball,https://github.com/fullsend-ai/agents/pull/2200
+2026-11-29,fullsend,9921,chore(deps): update sigstore/cosign-installer action to v4.1.4,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9921
+2026-11-30,fullsend,9961,build(#9960): bump pi-inference-gateway to v0.3.0 in the sandbox image,other,,,,https://github.com/fullsend-ai/fullsend/pull/9961
+2026-11-30,fullsend,9950,fix(#9943): call fullsend-check-output by absolute path in agent new,fix,external,9943,dhshah13,https://github.com/fullsend-ai/fullsend/pull/9950
+2026-11-30,fullsend,9949,docs(#9942): correct codex exec exit code on failed turns,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9949
+2026-11-30,fullsend,9938,ci(#9937): retry the OpenBao cloudflared quick tunnel startup,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9938
+2026-11-30,fullsend,9934,refactor(#9909): resolve the GitHub pull request approval gate,other,,,,https://github.com/fullsend-ai/fullsend/pull/9934
+2026-11-30,fullsend,9933,feat(#9907)!: normalize legacy tracker to provider-named connections,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9933
+2026-11-30,fullsend,9932,refactor(#9908): expose filtered GitHub entity text facts,other,,,,https://github.com/fullsend-ai/fullsend/pull/9932
+2026-11-30,fullsend,9926,chore(deps): update astral-sh/setup-uv action to v6.8.0,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9926
+2026-11-30,fullsend,9899,chore(jirapoll): merge main into feat/jirapoll-skip-idle,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9899
+2026-11-30,fullsend,9893,feat(#9884): resolve entity-source config into a canonical model,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9893
+2026-11-30,fullsend,9859,chore(deps): update dependency @earendil-works/pi-coding-agent to v1.7.0,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9859
+2026-11-30,fullsend,9847,"docs(adr): add ADR 0096, request agents on Jira by label only",docs,,,,https://github.com/fullsend-ai/fullsend/pull/9847
+2026-11-30,fullsend,9835,docs(ADR-0176): repository-driven epic creation,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9835
+2026-11-30,fullsend,9661,feat(#9602): add fullsend bot-role for harness scripts,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9661
+2026-11-30,fullsend,9399,fix(#9334)!: post every agent result as a new comment,fix,core,9334,ascerra,https://github.com/fullsend-ai/fullsend/pull/9399
+2026-11-30,fullsend,9324,fix(harness): name the harness in lock --update advice,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9324
+2026-11-30,fullsend,9080,fix(#9073): print codex spawn denials and name the closest registered role,fix,external,9073,dhshah13,https://github.com/fullsend-ai/fullsend/pull/9080
+2026-11-30,agents,2213,fix(#2209): attempt outdated-thread resolves without viewerCanResolve,fix,core,2209,ifireball,https://github.com/fullsend-ai/agents/pull/2213
+2026-11-30,agents,2211,fix(#2208): report why a GitHub review-thread resolve failed,fix,core,2208,ifireball,https://github.com/fullsend-ai/agents/pull/2211
+2026-11-30,agents,2204,fix(#2197): reconcile duplicate finding threads across review runs,fix,core,2197,ifireball,https://github.com/fullsend-ai/agents/pull/2204
+2026-11-30,agents,2203,docs(#2198): document unreliable GitHub bot-token permission lookups,docs,,,,https://github.com/fullsend-ai/agents/pull/2203
+2026-12-01,fullsend,9996,fix(#9994): tell V2 codex parents to re-wait after a timeout,fix,core,9994,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9996
+2026-12-01,fullsend,9991,fix(runtime)!: stop the launch when hooks are on and the agent user owns /,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9991
+2026-12-01,fullsend,9951,fix(#9944): keep author values in json_field redaction,fix,external,9944,dhshah13,https://github.com/fullsend-ai/fullsend/pull/9951
+2026-12-01,fullsend,9945,feat(#9904)!: define connection-scoped Jira credential secret names,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9945
+2026-12-01,fullsend,9941,fix(#9722): bound entity CEL input and evaluation work,fix,core,9722,ifireball,https://github.com/fullsend-ai/fullsend/pull/9941
+2026-12-01,fullsend,9940,refactor(#9902): port runtime and CLI tracker consumers to canonical connections,other,,,,https://github.com/fullsend-ai/fullsend/pull/9940
+2026-12-01,fullsend,9939,feat(#9903)!: drive repos Jira polling and safety from canonical connections,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9939
+2026-12-01,fullsend,9891,feat(#9868)!: run agents on Forgejo with FORGEJO_TOKEN,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9891
+2026-12-01,fullsend,9862,fix(#9850): keep the tail of over-long validation feedback,fix,core,9850,ascerra,https://github.com/fullsend-ai/fullsend/pull/9862
+2026-12-01,fullsend,9831,fix(#9503)!: dispatch built-in agents from Jira without registration,fix,external,9503,shairevivo,https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,9628,docs(adr): clarify when to file a decision record,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9628
+2026-12-01,fullsend,9214,feat(cli): add e2e authorization check command (2/3),feat,,,,https://github.com/fullsend-ai/fullsend/pull/9214
+2026-12-01,agents,2222,chore(harness): pin fleet images to the v0.58.0-rc.1 release builds,chore,,,,https://github.com/fullsend-ai/agents/pull/2222
+2026-12-01,agents,2212,fix(#2210): reconcile duplicate finding threads in the fix post-script,fix,core,2210,ifireball,https://github.com/fullsend-ai/agents/pull/2212
+2026-12-01,agents,2166,docs(#1500): list codex as a runtime for review and retro,docs,,,,https://github.com/fullsend-ai/agents/pull/2166
+2026-12-02,fullsend,10017,feat(#10016): close vouch request discussions automatically after /vouch,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10017
+2026-12-02,fullsend,10009,feat(#10005): configure the GitHub reusable workflow source repository,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10009
+2026-12-02,fullsend,9998,fix(#9992): grant review role contents:write to resolve threads,fix,external,9992,ravelley,https://github.com/fullsend-ai/fullsend/pull/9998
+2026-12-02,fullsend,9995,fix(#1356): skip unchanged re-review after a stale-dismissed approval,fix,bot,1356,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/9995
+2026-12-02,fullsend,9983,fix(#9982): poll Jira through an explicit connections.jira,fix,core,9982,ifireball,https://github.com/fullsend-ai/fullsend/pull/9983
+2026-12-02,fullsend,9758,feat(jirapoll): skip Jira poll candidates with no new activity,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9758
+2026-12-02,fullsend,9753,docs: update review etiquette,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9753
+2026-12-02,fullsend,7553,fix(#7550)!: export per-model usage as trace components,fix,core,7550,ascerra,https://github.com/fullsend-ai/fullsend/pull/7553
+2026-12-02,agents,2233,feat(#2102): skip push re-review of a clean approval with same files,feat,,,,https://github.com/fullsend-ai/agents/pull/2233
+2026-12-02,agents,2225,feat(#1954): read the immediate Jira parent issue in code runs,feat,,,,https://github.com/fullsend-ai/agents/pull/2225
+2026-12-02,agents,2193,fix(#2192): mask the review token only on GitHub Actions,fix,core,2192,ascerra,https://github.com/fullsend-ai/agents/pull/2193
+2026-12-02,agents,2186,fix(#2105): set GIT_SSL_CAINFO as data the env reader keeps,fix,bot,2105,fullsend-ai-triage[bot],https://github.com/fullsend-ai/agents/pull/2186
+2026-12-03,fullsend,10089,feat(#9957): fold superseded agent result comments as outdated,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10089
+2026-12-03,fullsend,10076,fix: accept entity bindings in route validation,fix,external,10072,csoceanu,https://github.com/fullsend-ai/fullsend/pull/10076
+2026-12-03,fullsend,10029,fix(#10028): stop pinning OpenShell CA bundle path in sandbox image,fix,external,10028,ianw,https://github.com/fullsend-ai/fullsend/pull/10029
+2026-12-03,fullsend,9986,fix(#9517)!: remove the sticky history folding and keep_history,fix,external,9517,tpouyer,https://github.com/fullsend-ai/fullsend/pull/9986
+2026-12-03,fullsend,9925,feat(#9536)!: resolve Jira started and closed states from status categories,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9925
+2026-12-03,fullsend,9853,feat(jirapoll)!: remove the per-issue lock and check write access first,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9853
+2026-12-03,fullsend,9852,fix(jirapoll): treat an unparseable lastCheck as unset,fix,external,9766,dhshah13,https://github.com/fullsend-ai/fullsend/pull/9852
+2026-12-03,fullsend,9814,fix(#9228): sum Claude turns across result events,fix,bot,9228,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/9814
+2026-12-03,agents,2276,fix(#2262): allow git-upload-pack POST in GitLab code profile,fix,external,2262,ianw,https://github.com/fullsend-ai/agents/pull/2276
+2026-12-03,agents,2261,fix(#2260): stop overriding GIT_SSL_CAINFO in the sandbox,fix,external,2260,ianw,https://github.com/fullsend-ai/agents/pull/2261
+2026-12-03,agents,2242,feat(review): make closing on the reject verdict configurable,feat,,,,https://github.com/fullsend-ai/agents/pull/2242
+2026-12-04,fullsend,10109,test(#10107): bound binary-pin shell runs with a deadline,test,,,,https://github.com/fullsend-ai/fullsend/pull/10109
+2026-12-04,fullsend,10100,feat(#10099): accept a verified shallow deepen from the sandbox,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10100
+2026-12-04,fullsend,10098,feat(#10092): minimize superseded results on issues post-comment,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10098
+2026-12-04,fullsend,10093,fix(#10091): comment out every line of the adoption snippet note,fix,core,10091,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10093
+2026-12-04,fullsend,10004,fix(#9596): stop flagging Jira credentials as orphan vars,fix,external,9596,Dannyb48,https://github.com/fullsend-ai/fullsend/pull/10004
+2026-12-04,fullsend,8682,test(#8680): stub getenforce in the ci-local suite,test,,,,https://github.com/fullsend-ai/fullsend/pull/8682
+2026-12-04,agents,2292,fix(#2291): use portable boundary in review redaction sed rules,fix,core,2291,waynesun09,https://github.com/fullsend-ai/agents/pull/2292
+2026-12-04,agents,2285,refactor(#2282): remove dead --keep-history help probe,other,,,,https://github.com/fullsend-ai/agents/pull/2285
+2026-12-04,agents,1994,test(harness): add structural invariant validation for harness configs,test,,,,https://github.com/fullsend-ai/agents/pull/1994
+2026-12-06,fullsend,9827,docs(adr): give agents context about enabled peers,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9827
+2026-12-06,fullsend,9263,docs(adr): adopt Sigstore keyless contribution identity,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9263
