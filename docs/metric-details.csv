@@ -21876,3 +21876,216 @@ date,repo,type,event,number,title,url
 2026-12-06,orgpulse,pr,opened,21,"chore(deps): bump dompurify from 3.4.17 to 3.5.0 in /web/patternfly",https://github.com/fullsend-ai/orgpulse/pull/21
 2026-12-06,strat-creator-evals,pr,opened,4,"feat(#3): add host-side eval runner for the public lane",https://github.com/fullsend-ai/strat-creator-evals/pull/4
 2026-12-06,strat-creator-evals,issue,opened,3,"Build the host-side eval runner (public lane: fullsend execution from dataset/public-v1)",https://github.com/fullsend-ai/strat-creator-evals/issues/3
+2026-12-07,fullsend,pr,opened,10148,"fix(#10145): record refused GitLab slash commands so they stay refused",https://github.com/fullsend-ai/fullsend/pull/10148
+2026-12-07,fullsend,pr,opened,10147,"fix(#10142): check Claude subagents config before sandbox creation",https://github.com/fullsend-ai/fullsend/pull/10147
+2026-12-07,fullsend,pr,opened,10144,"docs(release): cover repin, runner image, docs site and carry-ins",https://github.com/fullsend-ai/fullsend/pull/10144
+2026-12-07,fullsend,pr,opened,10140,"feat(#10006): mark a cost the runtime did not report",https://github.com/fullsend-ai/fullsend/pull/10140
+2026-12-07,fullsend,pr,opened,10137,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-07,fullsend,pr,opened,10135,"feat(#10132): add tracker-agnostic issue label commands",https://github.com/fullsend-ai/fullsend/pull/10135
+2026-12-07,fullsend,pr,opened,10134,"feat(#9903)!: poll Jira sources without agent bindings and expose canonical config",https://github.com/fullsend-ai/fullsend/pull/10134
+2026-12-07,fullsend,pr,opened,10133,"feat(#10131)!: enforce allowed_targets for all issues create trackers",https://github.com/fullsend-ai/fullsend/pull/10133
+2026-12-07,fullsend,pr,merged,10135,"feat(#10132): add tracker-agnostic issue label commands",https://github.com/fullsend-ai/fullsend/pull/10135
+2026-12-07,fullsend,pr,merged,10134,"feat(#9903)!: poll Jira sources without agent bindings and expose canonical config",https://github.com/fullsend-ai/fullsend/pull/10134
+2026-12-07,fullsend,pr,merged,10133,"feat(#10131)!: enforce allowed_targets for all issues create trackers",https://github.com/fullsend-ai/fullsend/pull/10133
+2026-12-07,fullsend,pr,merged,9919,"test: make permission tests pass as root and stop using host paths",https://github.com/fullsend-ai/fullsend/pull/9919
+2026-12-07,fullsend,pr,merged,9854,"refactor(jirapoll): return an issue's records with its checkpoint as one unit",https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-07,fullsend,pr,merged,9741,"fix(#9727): scan source=api pipelines for unrelated GitLab work",https://github.com/fullsend-ai/fullsend/pull/9741
+2026-12-07,fullsend,pr,merged,9420,"chore(#9414): add a script to pad pool orgs with filler repos",https://github.com/fullsend-ai/fullsend/pull/9420
+2026-12-07,fullsend,pr,closed,9833,"wip: work saved from fullsend-ai@flamingo/fullsend",https://github.com/fullsend-ai/fullsend/pull/9833
+2026-12-07,fullsend,pr,closed,9381,"docs(adr): ADR 0171, review fork PRs through /fs-review until the poll and its trigger are decided",https://github.com/fullsend-ai/fullsend/pull/9381
+2026-12-07,fullsend,pr,closed,7991,"docs(#7990): fix stale WIF/credential-file refs in agent guide",https://github.com/fullsend-ai/fullsend/pull/7991
+2026-12-07,fullsend,issue,opened,10152,"Control job templates state wrong GitLab default clone depth (20 for projects created on 14.7+, not 50)",https://github.com/fullsend-ai/fullsend/issues/10152
+2026-12-07,fullsend,issue,opened,10151,"reusable-dispatch: avoid cancelling in-flight review runs when a push does not alter PR code diff against base",https://github.com/fullsend-ai/fullsend/issues/10151
+2026-12-07,fullsend,issue,opened,10150,"Harness env validation does not support ${VAR:-default} / ${VAR-default}; defaulted refs are treated as required",https://github.com/fullsend-ai/fullsend/issues/10150
+2026-12-07,fullsend,issue,opened,10149,"Pictures in issues and pull requests: what's missing before agents can draw and rely on them",https://github.com/fullsend-ai/fullsend/issues/10149
+2026-12-07,fullsend,issue,opened,10146,"gitlab webhook: pushes to an open MR are never routed on the fast path; re-review waits for the events poll",https://github.com/fullsend-ai/fullsend/issues/10146
+2026-12-07,fullsend,issue,opened,10145,"gitlab poll: a refused slash command is re-evaluated every poll and runs later when the configuration changes",https://github.com/fullsend-ai/fullsend/issues/10145
+2026-12-07,fullsend,issue,opened,10143,"Jira: remove the label of a refused request (ADR 0096)",https://github.com/fullsend-ai/fullsend/issues/10143
+2026-12-07,fullsend,issue,opened,10142,"config: repos install accepts subagents.default for an agent with no personas; the Claude run fails later",https://github.com/fullsend-ai/fullsend/issues/10142
+2026-12-07,fullsend,issue,opened,10141,"fix(dispatch): event payload dropped when a comment matches a masked secret",https://github.com/fullsend-ai/fullsend/issues/10141
+2026-12-07,fullsend,issue,opened,10139,"Review runs fail when sub-agent prompts are excessively large",https://github.com/fullsend-ai/fullsend/issues/10139
+2026-12-07,fullsend,issue,opened,10138,"Accurate PR status indicators for slash-command-triggered workflows",https://github.com/fullsend-ai/fullsend/issues/10138
+2026-12-07,fullsend,issue,opened,10136,"Agent runtime: fail fast on repeated identical stream drops and investigate ~2 min stream cut on large single generations",https://github.com/fullsend-ai/fullsend/issues/10136
+2026-12-07,fullsend,issue,opened,10132,"issues: add idempotent authorized label add/remove commands",https://github.com/fullsend-ai/fullsend/issues/10132
+2026-12-07,fullsend,issue,opened,10131,"issues create: enforce allowed_targets for all trackers",https://github.com/fullsend-ai/fullsend/issues/10131
+2026-12-07,fullsend,issue,closed,10141,"fix(dispatch): event payload dropped when a comment matches a masked secret",https://github.com/fullsend-ai/fullsend/issues/10141
+2026-12-07,fullsend,issue,closed,10132,"issues: add idempotent authorized label add/remove commands",https://github.com/fullsend-ai/fullsend/issues/10132
+2026-12-07,fullsend,issue,closed,10131,"issues create: enforce allowed_targets for all trackers",https://github.com/fullsend-ai/fullsend/issues/10131
+2026-12-07,fullsend,issue,closed,9903,"Port fullsend repos lifecycle to canonical tracker connections",https://github.com/fullsend-ai/fullsend/issues/9903
+2026-12-07,fullsend,issue,closed,9727,"gitlab: the unrelated-work check never evaluates source=api, the route the poll job dispatches the agent through",https://github.com/fullsend-ai/fullsend/issues/9727
+2026-12-07,fullsend,issue,closed,7990,"docs: building-custom-agents describes WIF/prepare-credentials steps and an env file that no longer exist",https://github.com/fullsend-ai/fullsend/issues/7990
+2026-12-07,rfe-creator,pr,opened,338,"fix(#336): choose architecture version by pointer, numerically",https://github.com/fullsend-ai/rfe-creator/pull/338
+2026-12-07,rfe-creator,pr,opened,337,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-07,rfe-creator,issue,opened,336,"fetch-architecture-context.sh: pick the newest release numerically and allow an explicit version override",https://github.com/fullsend-ai/rfe-creator/issues/336
+2026-12-07,.fullsend,pr,opened,235,"feat(repos): register pi-vulnerability-management-workbench",https://github.com/fullsend-ai/.fullsend/pull/235
+2026-12-07,.fullsend,pr,merged,235,"feat(repos): register pi-vulnerability-management-workbench",https://github.com/fullsend-ai/.fullsend/pull/235
+2026-12-07,agent-eval-harness,issue,opened,356,"env validation ignores ${VAR:-default} syntax: optional variables cannot be expressed",https://github.com/fullsend-ai/agent-eval-harness/issues/356
+2026-12-07,github-emulator,pr,opened,145,"chore(deps-dev): Bump minimatch from 11.0.9 to 11.0.10 in /src/frontend",https://github.com/fullsend-ai/github-emulator/pull/145
+2026-12-07,strat-creator,pr,opened,161,"Add strat-creator-3.7 label and 3.7 target release names",https://github.com/fullsend-ai/strat-creator/pull/161
+2026-12-07,strat-creator,pr,closed,161,"Add strat-creator-3.7 label and 3.7 target release names",https://github.com/fullsend-ai/strat-creator/pull/161
+2026-12-07,epic-creator,pr,opened,102,"fix(#101): derive eval judge key sets from SCHEMAS",https://github.com/fullsend-ai/epic-creator/pull/102
+2026-12-07,epic-creator,pr,opened,99,"fix(#95): align report passed status with _review_passed()",https://github.com/fullsend-ai/epic-creator/pull/99
+2026-12-07,epic-creator,pr,opened,98,"fix(#97): refuse symlinked ancestors when writing run report",https://github.com/fullsend-ai/epic-creator/pull/98
+2026-12-07,epic-creator,pr,opened,94,"fix: write an empty run report when no strategies are selected",https://github.com/fullsend-ai/epic-creator/pull/94
+2026-12-07,epic-creator,pr,opened,92,"feat(resolver): select the architecture release by pointer",https://github.com/fullsend-ai/epic-creator/pull/92
+2026-12-07,epic-creator,pr,opened,91,"docs: say who applies the strategy entry criteria",https://github.com/fullsend-ai/epic-creator/pull/91
+2026-12-07,epic-creator,pr,merged,102,"fix(#101): derive eval judge key sets from SCHEMAS",https://github.com/fullsend-ai/epic-creator/pull/102
+2026-12-07,epic-creator,pr,merged,73,"fix(#72): keep run report consistent with summary and review",https://github.com/fullsend-ai/epic-creator/pull/73
+2026-12-07,epic-creator,pr,merged,60,"[AISDLC-172] Re-review failed epic reviews after unchanged revisions",https://github.com/fullsend-ai/epic-creator/pull/60
+2026-12-07,epic-creator,issue,opened,101,"eval: derive artifact_contract's key sets from SCHEMAS instead of hand-copied lists",https://github.com/fullsend-ai/epic-creator/issues/101
+2026-12-07,epic-creator,issue,opened,100,"Adopt strat-creator's pre-script pattern for empty selection (exit 78 before the sandbox starts)",https://github.com/fullsend-ai/epic-creator/issues/100
+2026-12-07,epic-creator,issue,opened,97,"`_write_report` follows symlinked ancestors (`artifacts/`) when writing the report",https://github.com/fullsend-ai/epic-creator/issues/97
+2026-12-07,epic-creator,issue,opened,96,"Settled-artifact publication boundary covers Fullsend runs only",https://github.com/fullsend-ai/epic-creator/issues/96
+2026-12-07,epic-creator,issue,opened,95,"Report status `passed` uses looser semantics than `_review_passed()`",https://github.com/fullsend-ai/epic-creator/issues/95
+2026-12-07,epic-creator,issue,opened,93,"Generate a valid run report when all strategies are skipped",https://github.com/fullsend-ai/epic-creator/issues/93
+2026-12-07,epic-creator,issue,opened,90,"Resolver version selection: one numeric rule with the other stations, hint validation at load, optional pin",https://github.com/fullsend-ai/epic-creator/issues/90
+2026-12-07,epic-creator,issue,closed,101,"eval: derive artifact_contract's key sets from SCHEMAS instead of hand-copied lists",https://github.com/fullsend-ai/epic-creator/issues/101
+2026-12-07,epic-creator,issue,closed,72,"Run report disagrees with the decomposition summary and review",https://github.com/fullsend-ai/epic-creator/issues/72
+2026-12-07,agents,pr,opened,2345,"fix(#2341): account for open finding threads when review approves",https://github.com/fullsend-ai/agents/pull/2345
+2026-12-07,agents,pr,opened,2337,"fix(#2335): escape agent prose in the fix summary comment",https://github.com/fullsend-ai/agents/pull/2337
+2026-12-07,agents,pr,opened,2325,"fix(#2321): merge review thread pages through stdin, not jq argv",https://github.com/fullsend-ai/agents/pull/2325
+2026-12-07,agents,pr,opened,2324,"fix(#2314): use fullsend CLI for triage and retro issue writes",https://github.com/fullsend-ai/agents/pull/2324
+2026-12-07,agents,pr,opened,2320,"ci(harness): block harness changes on fullsend lint errors",https://github.com/fullsend-ai/agents/pull/2320
+2026-12-07,agents,pr,opened,2313,"refactor(#1804): extract risk-scoring arithmetic into risk-score.sh",https://github.com/fullsend-ai/agents/pull/2313
+2026-12-07,agents,pr,merged,2312,"feat(retro): check in-flight work before proposing issues",https://github.com/fullsend-ai/agents/pull/2312
+2026-12-07,agents,pr,merged,2178,"chore(code): record Jira origin in PR metadata",https://github.com/fullsend-ai/agents/pull/2178
+2026-12-07,agents,pr,merged,2040,"fix(#1965): clarify the /fs-code hint after triage auto-promotion",https://github.com/fullsend-ai/agents/pull/2040
+2026-12-07,agents,issue,opened,2346,"Correctness review subagent: check directory hierarchy depth in recursive traversal test fixtures",https://github.com/fullsend-ai/agents/issues/2346
+2026-12-07,agents,issue,opened,2344,"Code agent: instruct agents to eliminate dead code and obsolete guards when implementing invalidating requirements",https://github.com/fullsend-ai/agents/issues/2344
+2026-12-07,agents,issue,opened,2343,"post-fix.sh should support harness branch synchronization without requiring a pre-sandbox remote push",https://github.com/fullsend-ai/agents/issues/2343
+2026-12-07,agents,issue,opened,2342,"Fix agent should not interpret partial human instructions as license to decline unaddressed bot review findings",https://github.com/fullsend-ai/agents/issues/2342
+2026-12-07,agents,issue,opened,2341,"review: approve adds ready-for-merge while its own duplicate finding threads for the same concerns stay open",https://github.com/fullsend-ai/agents/issues/2341
+2026-12-07,agents,issue,opened,2340,"post-code.sh should fetch and rebase onto target base branch before pushing and creating PR",https://github.com/fullsend-ai/agents/issues/2340
+2026-12-07,agents,issue,opened,2339,"Review agent correctness and challenger subagents should not synthesize test failures by overwriting base files with sparse PR-head files",https://github.com/fullsend-ai/agents/issues/2339
+2026-12-07,agents,issue,opened,2338,"Instruct review correctness subagent to audit CLI tool argument semantics and test double fidelity",https://github.com/fullsend-ai/agents/issues/2338
+2026-12-07,agents,issue,opened,2336,"Instruct review style-conventions subagent to flag bare asserts in unittest test cases rather than rationalizing them as type narrowing",https://github.com/fullsend-ai/agents/issues/2336
+2026-12-07,agents,issue,opened,2335,"fix summary: agent prose is posted unescaped, so a bare <h2> in the text turns the rest of the comment into a heading",https://github.com/fullsend-ai/agents/issues/2335
+2026-12-07,agents,issue,opened,2334,"Challenger subagent: verify claimed configuration variables and schema keys against code before upholding test-inadequate findings",https://github.com/fullsend-ai/agents/issues/2334
+2026-12-07,agents,issue,opened,2333,"Instruct review security subagent to audit forge CLI/API calls in shell scripts for unvalidated input injection and confused-deputy SSRF",https://github.com/fullsend-ai/agents/issues/2333
+2026-12-07,agents,issue,opened,2332,"review: a finding ID was moved to a different defect at the same place, and the original finding was dropped",https://github.com/fullsend-ai/agents/issues/2332
+2026-12-07,agents,issue,opened,2331,"Instruct review correctness and intent sub-agents to flag in-diff claims of affected files that mismatch git diff",https://github.com/fullsend-ai/agents/issues/2331
+2026-12-07,agents,issue,opened,2330,"Allow review dimension subagents to report cross-cutting observations rather than discarding them",https://github.com/fullsend-ai/agents/issues/2330
+2026-12-07,agents,issue,opened,2329,"Instruct review correctness and docs subagents to verify factual claims, issue vs PR citations, and commit chronology in documentation and ADR amendments",https://github.com/fullsend-ai/agents/issues/2329
+2026-12-07,agents,issue,opened,2328,"code-implementation: distinguish applicable hooks passed from full suite in Step 9b exit 0",https://github.com/fullsend-ai/agents/issues/2328
+2026-12-07,agents,issue,opened,2327,"Review agent: read the originating Jira issue on Jira-started pull requests",https://github.com/fullsend-ai/agents/issues/2327
+2026-12-07,agents,issue,opened,2326,"Code agent: preserve syntactic pattern consistency across sibling configuration entries under line-length constraints",https://github.com/fullsend-ai/agents/issues/2326
+2026-12-07,agents,issue,opened,2323,"code-implementation: exclude sandbox-internal utilities from repository testing section in PR bodies",https://github.com/fullsend-ai/agents/issues/2323
+2026-12-07,agents,issue,opened,2322,"fix(triage): human /fs-triage does not override skip-triage",https://github.com/fullsend-ai/agents/issues/2322
+2026-12-07,agents,issue,opened,2321,"fix(fix): pre-fix fails with 'Argument list too long' on PRs with many review threads",https://github.com/fullsend-ai/agents/issues/2321
+2026-12-07,agents,issue,opened,2319,"pr-review: prevent style-conventions from recommending accepted-risk count inflation and classify unapproved ADR risks as governance violations",https://github.com/fullsend-ai/agents/issues/2319
+2026-12-07,agents,issue,opened,2318,"risk-tier1.sh: count CODEOWNERS as security-sensitive to match security-triage.md",https://github.com/fullsend-ai/agents/issues/2318
+2026-12-07,agents,issue,opened,2317,"Neutralize agent-written work-item records instead of parsing Markdown, and run real-scanner tests in CI",https://github.com/fullsend-ai/agents/issues/2317
+2026-12-07,agents,issue,opened,2316,"pr-review skill: stop inlining all seven sub-agent prompts in one giant Agent-call message (stream drops, re-review fails)",https://github.com/fullsend-ai/agents/issues/2316
+2026-12-07,agents,issue,opened,2315,"triage/retro: remove forge-specific post-script branches",https://github.com/fullsend-ai/agents/issues/2315
+2026-12-07,agents,issue,opened,2314,"triage/retro: use Fullsend CLI for issue creation and labels",https://github.com/fullsend-ai/agents/issues/2314
+2026-12-07,agents,issue,closed,1965,"Acknowledge automated code dispatch in post-triage next-steps footer when ready-to-code is applied",https://github.com/fullsend-ai/agents/issues/1965
+2026-12-07,org,pr,opened,117,"chore: onboard pi-vulnerability-management-workbench",https://github.com/fullsend-ai/org/pull/117
+2026-12-07,org,pr,merged,117,"chore: onboard pi-vulnerability-management-workbench",https://github.com/fullsend-ai/org/pull/117
+2026-12-07,orgpulse,pr,opened,23,"feat(sidebar): add dashboard groups",https://github.com/fullsend-ai/orgpulse/pull/23
+2026-12-07,orgpulse,pr,opened,22,"Simplify OrgPulse description in README",https://github.com/fullsend-ai/orgpulse/pull/22
+2026-12-07,orgpulse,pr,merged,23,"feat(sidebar): add dashboard groups",https://github.com/fullsend-ai/orgpulse/pull/23
+2026-12-07,orgpulse,pr,merged,22,"Simplify OrgPulse description in README",https://github.com/fullsend-ai/orgpulse/pull/22
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,52,"[#51] Add Parasol target prepare, run summary and offline mock mode",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/52
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,50,"[#28] Unattended execution, offline scenarios and user guide",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/50
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,49,"[#44] Compose multi-scope update plans into one reviewed branch",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/49
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,48,"[#27] Configuration onboarding with stored drafts and operator provenance",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/48
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,47,"[#23] Plan reviewed updates, verify and finish local branches",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/47
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,46,"[#24] Add agent assessments with commit-checked citations",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/46
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,45,"[#26] Add the Pi command and tool adapter",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/45
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,43,"[#22] Group findings and prioritise with validated agent refinements",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/43
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,42,"[#21] Add deterministic multi-source intake",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/42
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,41,"[#15] Support blocked run terminals and persist execution status",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/41
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,40,"[#16] Workflow file format and default workflow",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/40
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,39,"[#15] Add durable workflow engine with gates and agent proposals",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/39
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,38,"Add bounded Dependabot source",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/38
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,37,"[#20] Plan and apply exact npm/Yarn dependency updates",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/37
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,36,"[#17] Add source contract and offline file source",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/36
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,35,"[#19] Ecosystem driver contract and JavaScript read side",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/35
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,34,"[#14] Load relocatable configuration and guard run digests",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/34
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,33,"Add durable relocatable state store (#13)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/33
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,32,"Define Finding, Group, Work item and Run contracts",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/32
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,31,"Create rebuild skeleton and enforce dependency boundaries",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/31
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,30,"Hard cut: remove legacy runtime and retain /cve rebuild notice",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/30
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,29,"Adopt the target architecture document",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/29
+2026-12-07,pi-vulnerability-management-workbench,pr,opened,7,"Make the examples one readable, safe scenario harness",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/7
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,52,"[#51] Add Parasol target prepare, run summary and offline mock mode",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/52
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,50,"[#28] Unattended execution, offline scenarios and user guide",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/50
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,49,"[#44] Compose multi-scope update plans into one reviewed branch",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/49
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,48,"[#27] Configuration onboarding with stored drafts and operator provenance",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/48
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,47,"[#23] Plan reviewed updates, verify and finish local branches",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/47
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,46,"[#24] Add agent assessments with commit-checked citations",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/46
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,45,"[#26] Add the Pi command and tool adapter",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/45
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,43,"[#22] Group findings and prioritise with validated agent refinements",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/43
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,42,"[#21] Add deterministic multi-source intake",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/42
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,41,"[#15] Support blocked run terminals and persist execution status",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/41
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,40,"[#16] Workflow file format and default workflow",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/40
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,39,"[#15] Add durable workflow engine with gates and agent proposals",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/39
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,38,"Add bounded Dependabot source",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/38
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,37,"[#20] Plan and apply exact npm/Yarn dependency updates",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/37
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,36,"[#17] Add source contract and offline file source",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/36
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,35,"[#19] Ecosystem driver contract and JavaScript read side",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/35
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,34,"[#14] Load relocatable configuration and guard run digests",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/34
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,33,"Add durable relocatable state store (#13)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/33
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,32,"Define Finding, Group, Work item and Run contracts",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/32
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,31,"Create rebuild skeleton and enforce dependency boundaries",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/31
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,30,"Hard cut: remove legacy runtime and retain /cve rebuild notice",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/30
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,29,"Adopt the target architecture document",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/29
+2026-12-07,pi-vulnerability-management-workbench,pr,merged,7,"Make the examples one readable, safe scenario harness",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/7
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,57,"Parasol real-target acceptance run (maintainer task, input for #25)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/57
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,56,"JavaScript driver: fixed environment values per verification check",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/56
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,55,"Pi adapter: result-too-large must keep execution status, error code and gate digest",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/55
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,54,"JavaScript driver: configurable timeout and output limit per command and check",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/54
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,53,"Engine: a failed verification leaves the checkout dirty and stops the unattended pass",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/53
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,51,"Parasol target: prepare a real checkout and measure no-simple-update (with mock mode in CI)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/51
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,44,"Multi-scope update plans: one branch for the same vulnerability across lockfiles",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/44
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,28,"Unattended run, scenarios and documentation",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/28
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,27,"Configuration onboarding with stored drafts",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/27
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,26,"Pi adapter: `/cve` command and `cve` tool",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/26
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,25,"Step: backport (agent)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/25
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,24,"Step: assess (agent)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/24
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,23,"Steps: resolve by update, verify, branch",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/23
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,22,"Steps: group and prioritise",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/22
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,21,"Step: intake",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/21
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,20,"JavaScript driver write side",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/20
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,19,"Ecosystem driver contract and JavaScript read side",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/19
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,18,"Dependabot source",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/18
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,17,"Source contract and file source",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/17
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,16,"Workflow file format and default workflow",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/16
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,15,"Workflow engine",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/15
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,14,"Configuration: one file, explicit location",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/14
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,13,"State store",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/13
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,12,"Contracts: Finding, Group, Work item, Run",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/12
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,11,"Package skeleton and dependency-rule test",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/11
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,10,"Hard cut: tag `legacy-final` and remove the old tree",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/10
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,9,"Adopt the target architecture document",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/9
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,8,"Epic: rebuild to the target architecture",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/8
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,6,"Cleanup after examples restructure: examples/pi-cve leftovers",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/6
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,5,"config validate/apply: reference the proposed candidate by digest instead of re-sending it",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/5
+2026-12-07,pi-vulnerability-management-workbench,issue,opened,4,"config propose: authority fields must not be completed from guesses",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/4
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,51,"Parasol target: prepare a real checkout and measure no-simple-update (with mock mode in CI)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/51
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,44,"Multi-scope update plans: one branch for the same vulnerability across lockfiles",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/44
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,28,"Unattended run, scenarios and documentation",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/28
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,27,"Configuration onboarding with stored drafts",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/27
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,26,"Pi adapter: `/cve` command and `cve` tool",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/26
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,24,"Step: assess (agent)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/24
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,23,"Steps: resolve by update, verify, branch",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/23
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,22,"Steps: group and prioritise",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/22
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,21,"Step: intake",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/21
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,20,"JavaScript driver write side",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/20
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,19,"Ecosystem driver contract and JavaScript read side",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/19
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,18,"Dependabot source",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/18
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,17,"Source contract and file source",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/17
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,16,"Workflow file format and default workflow",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/16
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,15,"Workflow engine",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/15
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,14,"Configuration: one file, explicit location",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/14
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,13,"State store",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/13
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,12,"Contracts: Finding, Group, Work item, Run",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/12
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,11,"Package skeleton and dependency-rule test",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/11
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,10,"Hard cut: tag `legacy-final` and remove the old tree",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/10
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,9,"Adopt the target architecture document",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/9
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,8,"Epic: rebuild to the target architecture",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/8
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,6,"Cleanup after examples restructure: examples/pi-cve leftovers",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/6
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,5,"config validate/apply: reference the proposed candidate by digest instead of re-sending it",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/5
+2026-12-07,pi-vulnerability-management-workbench,issue,closed,4,"config propose: authority fields must not be completed from guesses",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/4
+2026-12-07,strat-creator-evals,pr,opened,5,"Add GitHub Actions workflows for the public eval lane",https://github.com/fullsend-ai/strat-creator-evals/pull/5
+2026-12-07,strat-creator-evals,pr,merged,4,"feat(#3): add host-side eval runner for the public lane",https://github.com/fullsend-ai/strat-creator-evals/pull/4

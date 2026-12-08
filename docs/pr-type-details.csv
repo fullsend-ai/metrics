@@ -2876,3 +2876,13 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-04,agents,1994,test(harness): add structural invariant validation for harness configs,test,,,,https://github.com/fullsend-ai/agents/pull/1994
 2026-12-06,fullsend,9827,docs(adr): give agents context about enabled peers,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9827
 2026-12-06,fullsend,9263,docs(adr): adopt Sigstore keyless contribution identity,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9263
+2026-12-07,fullsend,10135,feat(#10132): add tracker-agnostic issue label commands,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10135
+2026-12-07,fullsend,10134,feat(#9903)!: poll Jira sources without agent bindings and expose canonical config,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10134
+2026-12-07,fullsend,10133,feat(#10131)!: enforce allowed_targets for all issues create trackers,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10133
+2026-12-07,fullsend,9919,test: make permission tests pass as root and stop using host paths,test,,,,https://github.com/fullsend-ai/fullsend/pull/9919
+2026-12-07,fullsend,9854,refactor(jirapoll): return an issue's records with its checkpoint as one unit,other,,,,https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-07,fullsend,9741,fix(#9727): scan source=api pipelines for unrelated GitLab work,fix,external,9727,Dannyb48,https://github.com/fullsend-ai/fullsend/pull/9741
+2026-12-07,fullsend,9420,chore(#9414): add a script to pad pool orgs with filler repos,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9420
+2026-12-07,agents,2312,feat(retro): check in-flight work before proposing issues,feat,,,,https://github.com/fullsend-ai/agents/pull/2312
+2026-12-07,agents,2178,chore(code): record Jira origin in PR metadata,chore,,,,https://github.com/fullsend-ai/agents/pull/2178
+2026-12-07,agents,2040,fix(#1965): clarify the /fs-code hint after triage auto-promotion,fix,bot,1965,fullsend-ai-retro[bot],https://github.com/fullsend-ai/agents/pull/2040
