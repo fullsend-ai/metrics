@@ -5223,3 +5223,473 @@ date,repo,type,event,number,actor,title,url
 2026-12-07,strat-creator-evals,pr,reviewed_external,4,jctanner,"feat(#3): add host-side eval runner for the public lane",https://github.com/fullsend-ai/strat-creator-evals/pull/4
 2026-12-07,strat-creator-evals,pr,reviewed_external,4,jctanner,"feat(#3): add host-side eval runner for the public lane",https://github.com/fullsend-ai/strat-creator-evals/pull/4
 2026-12-07,strat-creator-evals,pr,reviewed_external,4,jctanner,"feat(#3): add host-side eval runner for the public lane",https://github.com/fullsend-ai/strat-creator-evals/pull/4
+2026-12-08,fullsend,issue,opened_external,10195,dhshah13,"Jira poller: add a behaviour scenario for the per-cycle limit",https://github.com/fullsend-ai/fullsend/issues/10195
+2026-12-08,fullsend,issue,opened_external,10194,dhshah13,"Jira poller: pace GitLab pipeline creation and test the dispatch volume",https://github.com/fullsend-ai/fullsend/issues/10194
+2026-12-08,fullsend,issue,opened_external,10192,dhshah13,"Jira poller: a connections.jira configuration can't set the per-cycle limit or the backfill window",https://github.com/fullsend-ai/fullsend/issues/10192
+2026-12-08,fullsend,issue,opened_external,10191,jflowers,"harness: base-inherited field-type findings fail consumer lint even when overridden",https://github.com/fullsend-ai/fullsend/issues/10191
+2026-12-08,fullsend,issue,opened_external,10189,ravelley,"Background OIDC refresh gives up after one transient 503; assertion goes stale mid-run; agent dies with invalid_grant",https://github.com/fullsend-ai/fullsend/issues/10189
+2026-12-08,fullsend,issue,opened_external,10187,csoceanu,"issues: expose the context and duplicate lookup needed by Jira retro",https://github.com/fullsend-ai/fullsend/issues/10187
+2026-12-08,fullsend,issue,opened_external,10186,csoceanu,"issues: add shared field operations for agent workflows",https://github.com/fullsend-ai/fullsend/issues/10186
+2026-12-08,fullsend,issue,opened_external,10185,dhshah13,"Jira poller: make the test and doc changes from the ADR 0085 PR reviews",https://github.com/fullsend-ai/fullsend/issues/10185
+2026-12-08,fullsend,issue,opened_external,10184,jflowers,"`fullsend run` never prints the field-type diagnostic when file validation rejects a command-shaped `pre_script`",https://github.com/fullsend-ai/fullsend/issues/10184
+2026-12-08,fullsend,issue,opened_external,10183,jflowers,"Add preflight_check row to bring-your-own-agent.md What gets generated table",https://github.com/fullsend-ai/fullsend/issues/10183
+2026-12-08,fullsend,issue,opened_external,10182,jflowers,"Assert mergeBaseIntoChild error in the whitespace-only preflight subtest",https://github.com/fullsend-ai/fullsend/issues/10182
+2026-12-08,fullsend,issue,opened_external,10180,jflowers,"Declared-type lint checks beyond path shape: pinned-URL references, scalar types, skill override values",https://github.com/fullsend-ai/fullsend/issues/10180
+2026-12-08,fullsend,issue,opened_external,10177,jflowers,"harness: fieldTypePathUnshaped flags conforming values — spaced host paths and pinned URLs",https://github.com/fullsend-ai/fullsend/issues/10177
+2026-12-08,fullsend,issue,opened_external,10176,jflowers,"harness: field-type violation message gives script advice for non-script path fields",https://github.com/fullsend-ai/fullsend/issues/10176
+2026-12-08,fullsend,issue,opened_external,10175,jflowers,"harness: agent-block field-type diagnostics drop own-vs-inherited provenance",https://github.com/fullsend-ai/fullsend/issues/10175
+2026-12-08,fullsend,issue,opened_external,10173,jflowers,"ADR 0101: name the credential that publishes dry-run PR comments and drift issues",https://github.com/fullsend-ai/fullsend/issues/10173
+2026-12-08,fullsend,issue,opened_external,10172,jflowers,"ADR 0101: cite ADR 0124 where installer/write grants control-plane scopes",https://github.com/fullsend-ai/fullsend/issues/10172
+2026-12-08,fullsend,issue,opened_external,10171,jflowers,"ADR 0101: ""It does not make credentials"" conflicts with the repos install trace-signing lifecycle",https://github.com/fullsend-ai/fullsend/issues/10171
+2026-12-08,fullsend,issue,opened_external,10170,jflowers,"ADR 0101: GitLab MR dry-run previews cannot authenticate with a protected installer variable",https://github.com/fullsend-ai/fullsend/issues/10170
+2026-12-08,fullsend,issue,opened_external,10156,jefferyb,"feat(gitlab): collapse the 20-input dispatch contract to 3 inputs and support GitLab CI/CD Catalog Components",https://github.com/fullsend-ai/fullsend/issues/10156
+2026-12-08,fullsend,issue,opened_external,10154,dhshah13,"Jira poller: drop comment events before the per-issue cap and role lookups",https://github.com/fullsend-ai/fullsend/issues/10154
+2026-12-08,fullsend,issue,closed_other_external,10189,ravelley,"Background OIDC refresh gives up after one transient 503; assertion goes stale mid-run; agent dies with invalid_grant",https://github.com/fullsend-ai/fullsend/issues/10189
+2026-12-08,fullsend,issue,closed_via_pr_external,9968,ianw,"gitlab: /fs-fix-stop didn't stop",https://github.com/fullsend-ai/fullsend/issues/9968
+2026-12-08,fullsend,issue,closed_via_pr_external,8722,jflowers,"Add top-level preflight_check to Harness, running before pre_script and sandbox creation",https://github.com/fullsend-ai/fullsend/issues/8722
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10193,jflowers,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,reviewed_external,10190,ravelley,"fix(#9274): retry OIDC token refresh on transient endpoint errors",https://github.com/fullsend-ai/fullsend/pull/10190
+2026-12-08,fullsend,pr,reviewed_external,10190,ravelley,"fix(#9274): retry OIDC token refresh on transient endpoint errors",https://github.com/fullsend-ai/fullsend/pull/10190
+2026-12-08,fullsend,pr,reviewed_external,10160,csoceanu,"feat(#10158): add Jira component list, add and remove commands",https://github.com/fullsend-ai/fullsend/pull/10160
+2026-12-08,fullsend,pr,reviewed_external,10144,jflowers,"docs(release): cover repin, runner image, docs site and carry-ins",https://github.com/fullsend-ai/fullsend/pull/10144
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-08,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-08,fullsend,pr,reviewed_external,10122,dhshah13,"docs(adr): adopt fs:<agent>:<purpose> default agent label convention",https://github.com/fullsend-ai/fullsend/pull/10122
+2026-12-08,fullsend,pr,reviewed_external,10122,dash-RH,"docs(adr): adopt fs:<agent>:<purpose> default agent label convention",https://github.com/fullsend-ai/fullsend/pull/10122
+2026-12-08,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-08,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-08,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-08,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-08,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-08,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-08,fullsend,pr,reviewed_external,10026,Benkapner,"chore: let writers approve and unify the role request process",https://github.com/fullsend-ai/fullsend/pull/10026
+2026-12-08,fullsend,pr,reviewed_external,10020,jflowers,"feat(jira)!: remove the request label when a Jira run starts",https://github.com/fullsend-ai/fullsend/pull/10020
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-08,fullsend,pr,reviewed_external,9974,gklein,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-08,fullsend,pr,reviewed_external,9974,jflowers,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-08,fullsend,pr,reviewed_external,9965,jctanner,"docs(ADR-0166): resolve planning workloads through validated descriptors",https://github.com/fullsend-ai/fullsend/pull/9965
+2026-12-08,fullsend,pr,reviewed_external,9965,jwm4,"docs(ADR-0166): resolve planning workloads through validated descriptors",https://github.com/fullsend-ai/fullsend/pull/9965
+2026-12-08,fullsend,pr,reviewed_external,9965,jwm4,"docs(ADR-0166): resolve planning workloads through validated descriptors",https://github.com/fullsend-ai/fullsend/pull/9965
+2026-12-08,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-12-08,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-12-08,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-12-08,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-12-08,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-12-08,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-12-08,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-12-08,fullsend,pr,reviewed_external,9936,jflowers,"feat(journal): add protected repository-owned recovery primitives",https://github.com/fullsend-ai/fullsend/pull/9936
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9918,jflowers,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9917,jflowers,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,jflowers,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9898,dhshah13,"feat(jirapoll)!: serve issues oldest first up to a per-cycle limit",https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,jflowers,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,jflowers,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,jflowers,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,jflowers,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,jflowers,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,jflowers,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9879,dhshah13,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,jflowers,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9878,dhshah13,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,reviewed_external,9876,jflowers,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,jflowers,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,jflowers,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,jflowers,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,jflowers,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,jflowers,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,jflowers,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,jflowers,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9876,dhshah13,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,reviewed_external,9855,jflowers,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,jflowers,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,jflowers,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,jflowers,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,jflowers,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,jflowers,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,jflowers,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,jflowers,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,jflowers,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9855,dhshah13,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9446,jflowers,"feat(#956): resolve fixed review threads on re-review",https://github.com/fullsend-ai/fullsend/pull/9446
+2026-12-08,fullsend,pr,reviewed_external,9339,jflowers,"fix(behaviourtest): guard the gateway API-key secret write by lease",https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-08,fullsend,pr,reviewed_external,9339,jflowers,"fix(behaviourtest): guard the gateway API-key secret write by lease",https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-08,fullsend,pr,reviewed_external,9339,jflowers,"fix(behaviourtest): guard the gateway API-key secret write by lease",https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-08,fullsend,pr,reviewed_external,9339,jflowers,"fix(behaviourtest): guard the gateway API-key secret write by lease",https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-08,fullsend,pr,reviewed_external,9339,jflowers,"fix(behaviourtest): guard the gateway API-key secret write by lease",https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-08,fullsend,pr,reviewed_external,9339,jflowers,"fix(behaviourtest): guard the gateway API-key secret write by lease",https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-08,fullsend,pr,reviewed_external,9339,jflowers,"fix(behaviourtest): guard the gateway API-key secret write by lease",https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-08,fullsend,pr,reviewed_external,9339,jflowers,"fix(behaviourtest): guard the gateway API-key secret write by lease",https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-08,fullsend,pr,reviewed_external,9307,jflowers,"fix(harness)!: resolve URL-fetched api_servers[].script at its source",https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-08,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-12-08,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-12-08,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-12-08,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-12-08,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-12-08,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-12-08,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-12-08,fullsend,pr,reviewed_external,9265,jflowers,"feat(runtime)!: select exact vetted Pi extension tools",https://github.com/fullsend-ai/fullsend/pull/9265
+2026-12-08,fullsend,pr,reviewed_external,8738,ravelley,"chore(deps): update dependency nvidia/openshell to v0.1.11",https://github.com/fullsend-ai/fullsend/pull/8738
+2026-12-08,rfe-creator,issue,opened_external,343,astefanutti,"rfe-creator.yaml binding values with a trailing newline pass the grammar: resolve prints two lines and launch-vars fails",https://github.com/fullsend-ai/rfe-creator/issues/343
+2026-12-08,rfe-creator,issue,opened_external,342,astefanutti,"Initiative family prose uses {PROJECT} where it means the Outcome parent's project",https://github.com/fullsend-ai/rfe-creator/issues/342
+2026-12-08,rfe-creator,issue,opened_external,341,astefanutti,"pipeline_state.py: the wave agents never get the BINDING_ENV prefix, and a malformed RFE_CREATOR_BINDING_* value is a traceback at the first wave",https://github.com/fullsend-ai/rfe-creator/issues/341
+2026-12-08,rfe-creator,issue,opened_external,339,naamaz,"eval: generator support for the content-only quality judge (criterion labels, calibration slots, reward check) and a preserved first-review split verdict",https://github.com/fullsend-ai/rfe-creator/issues/339
+2026-12-08,rfe-creator,pr,reviewed_external,344,astefanutti,"fix(#342): name the Outcome parent by PARENT_KEY_PREFIX",https://github.com/fullsend-ai/rfe-creator/pull/344
+2026-12-08,rfe-creator,pr,reviewed_external,344,astefanutti,"fix(#342): name the Outcome parent by PARENT_KEY_PREFIX",https://github.com/fullsend-ai/rfe-creator/pull/344
+2026-12-08,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-08,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-08,rfe-creator,pr,reviewed_external,335,astefanutti,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-08,rfe-creator,pr,reviewed_external,335,astefanutti,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-08,rfe-creator,pr,reviewed_external,335,astefanutti,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-08,rfe-creator,pr,reviewed_external,335,astefanutti,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-08,rfe-creator,pr,reviewed_external,335,astefanutti,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-08,rfe-creator,pr,reviewed_external,335,astefanutti,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-08,rfe-creator,pr,reviewed_external,335,astefanutti,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-08,rfe-creator,pr,reviewed_external,335,astefanutti,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-08,rfe-creator,pr,reviewed_external,335,astefanutti,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-08,agent-eval-harness,issue,opened_external,358,ravelley,"Run fullsend prepare for batch-mode runs",https://github.com/fullsend-ai/agent-eval-harness/issues/358
+2026-12-08,agent-eval-harness,issue,closed_via_pr_external,352,ravelley,"Run fullsend prepare for sequential and single-case runs",https://github.com/fullsend-ai/agent-eval-harness/issues/352
+2026-12-08,agent-eval-harness,pr,reviewed_external,353,ravelley,"feat(eval-run): prepare fullsend before sequential runs",https://github.com/fullsend-ai/agent-eval-harness/pull/353
+2026-12-08,epic-creator,issue,opened_external,116,ravelley,"case-006-offplatform-onboarding: artifact_contract / implementation_type_rules / mandated_acceptance_criteria fail — decompose-agent prompt-compliance flake",https://github.com/fullsend-ai/epic-creator/issues/116
+2026-12-08,epic-creator,issue,opened_external,114,ravelley,".fullsend Jira profiles fail to load — binaries as maps; provider silently dropped in every run",https://github.com/fullsend-ai/epic-creator/issues/114
+2026-12-08,epic-creator,issue,opened_external,113,astefanutti,"Review prompt cites DAG construction rules by stale number ranges",https://github.com/fullsend-ai/epic-creator/issues/113
+2026-12-08,epic-creator,issue,opened_external,110,astefanutti,"Clear stale {ID}-E* epic files before a strategy is re-decomposed",https://github.com/fullsend-ai/epic-creator/issues/110
+2026-12-08,epic-creator,issue,opened_external,109,astefanutti,"compute_dag_metrics: only skip the summary write when the existing values are integers",https://github.com/fullsend-ai/epic-creator/issues/109
+2026-12-08,epic-creator,issue,opened_external,108,astefanutti,"Compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/issues/108
+2026-12-08,epic-creator,issue,opened_external,105,ravelley,"case-015-redundant-hlrs fails decomposition_quality: scope-duplication trap hit in consecutive runs",https://github.com/fullsend-ai/epic-creator/issues/105
+2026-12-08,epic-creator,issue,opened_external,104,ravelley,"Dispatcher intermittently executes wave work inline instead of dispatching an Agent call",https://github.com/fullsend-ai/epic-creator/issues/104
+2026-12-08,epic-creator,issue,opened_external,103,ravelley,"Route zero-strategy runs to REPORT in pipeline_state.py instead of SKILL.md instructions",https://github.com/fullsend-ai/epic-creator/issues/103
+2026-12-08,epic-creator,issue,closed_via_pr_external,114,ravelley,".fullsend Jira profiles fail to load — binaries as maps; provider silently dropped in every run",https://github.com/fullsend-ai/epic-creator/issues/114
+2026-12-08,epic-creator,issue,closed_other_external,113,astefanutti,"Review prompt cites DAG construction rules by stale number ranges",https://github.com/fullsend-ai/epic-creator/issues/113
+2026-12-08,epic-creator,issue,closed_other_external,108,astefanutti,"Compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/issues/108
+2026-12-08,epic-creator,issue,closed_via_pr_external,105,ravelley,"case-015-redundant-hlrs fails decomposition_quality: scope-duplication trap hit in consecutive runs",https://github.com/fullsend-ai/epic-creator/issues/105
+2026-12-08,epic-creator,issue,closed_via_pr_external,93,Aliciapet11,"Generate a valid run report when all strategies are skipped",https://github.com/fullsend-ai/epic-creator/issues/93
+2026-12-08,epic-creator,pr,reviewed_external,115,ravelley,"fix(#114): list Jira profile binaries as plain strings",https://github.com/fullsend-ai/epic-creator/pull/115
+2026-12-08,epic-creator,pr,reviewed_external,115,ravelley,"fix(#114): list Jira profile binaries as plain strings",https://github.com/fullsend-ai/epic-creator/pull/115
+2026-12-08,epic-creator,pr,reviewed_external,115,ravelley,"fix(#114): list Jira profile binaries as plain strings",https://github.com/fullsend-ai/epic-creator/pull/115
+2026-12-08,epic-creator,pr,reviewed_external,115,ravelley,"fix(#114): list Jira profile binaries as plain strings",https://github.com/fullsend-ai/epic-creator/pull/115
+2026-12-08,epic-creator,pr,reviewed_external,115,ravelley,"fix(#114): list Jira profile binaries as plain strings",https://github.com/fullsend-ai/epic-creator/pull/115
+2026-12-08,epic-creator,pr,reviewed_external,115,ravelley,"fix(#114): list Jira profile binaries as plain strings",https://github.com/fullsend-ai/epic-creator/pull/115
+2026-12-08,epic-creator,pr,reviewed_external,107,ravelley,"fix(#105): keep overlapping HLRs in one epic",https://github.com/fullsend-ai/epic-creator/pull/107
+2026-12-08,epic-creator,pr,reviewed_external,107,ravelley,"fix(#105): keep overlapping HLRs in one epic",https://github.com/fullsend-ai/epic-creator/pull/107
+2026-12-08,epic-creator,pr,reviewed_external,94,MichaelYochpaz,"fix: write an empty run report when no strategies are selected",https://github.com/fullsend-ai/epic-creator/pull/94
+2026-12-08,epic-creator,pr,reviewed_external,89,ravelley,"fix(#85): stop, verify and seal before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/89
+2026-12-08,epic-creator,pr,reviewed_external,89,ravelley,"fix(#85): stop, verify and seal before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/89
+2026-12-08,epic-creator,pr,reviewed_external,89,ravelley,"fix(#85): stop, verify and seal before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/89
+2026-12-08,epic-creator,pr,reviewed_external,76,astefanutti,"fix: correct the rule ranges the review prompt cites; make the priority split a must",https://github.com/fullsend-ai/epic-creator/pull/76
+2026-12-08,epic-creator,pr,reviewed_external,76,astefanutti,"fix: correct the rule ranges the review prompt cites; make the priority split a must",https://github.com/fullsend-ai/epic-creator/pull/76
+2026-12-08,epic-creator,pr,reviewed_external,76,astefanutti,"fix: correct the rule ranges the review prompt cites; make the priority split a must",https://github.com/fullsend-ai/epic-creator/pull/76
+2026-12-08,epic-creator,pr,reviewed_external,68,astefanutti,"fix: compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/pull/68
+2026-12-08,epic-creator,pr,reviewed_external,68,astefanutti,"fix: compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/pull/68
+2026-12-08,epic-creator,pr,reviewed_external,68,astefanutti,"fix: compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/pull/68
+2026-12-08,epic-creator,pr,reviewed_external,68,astefanutti,"fix: compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/pull/68
+2026-12-08,epic-creator,pr,reviewed_external,68,astefanutti,"fix: compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/pull/68
+2026-12-08,epic-creator,pr,reviewed_external,68,astefanutti,"fix: compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/pull/68
+2026-12-08,agents,issue,opened_external,2367,jflowers,"Duplicated pinned-fullsend install step in lint.yml and release.yml",https://github.com/fullsend-ai/agents/issues/2367
+2026-12-08,agents,issue,opened_external,2366,jflowers,"Harness lint gate: GitLab forge overlays are never linted (auto-detect resolves to github in Actions)",https://github.com/fullsend-ai/agents/issues/2366
+2026-12-08,agents,issue,opened_external,2365,jflowers,"Drop the /tmp fallback write for risk-tier1-signals.env when RUNNER_TEMP is unset",https://github.com/fullsend-ai/agents/issues/2365
+2026-12-08,agents,issue,opened_external,2364,jflowers,"Harden Tier 1 risk signals: DEPENDENCY_FILES_CHANGED carries PR-author-controlled paths into the LLM",https://github.com/fullsend-ai/agents/issues/2364
+2026-12-08,agents,issue,opened_external,2360,jflowers,"risk-assessment procedure: verbatim-score rule conflicts with re-review prior-score preservation",https://github.com/fullsend-ai/agents/issues/2360
+2026-12-08,agents,issue,opened_external,2359,jflowers,"pr-risk-assessment SKILL.md retains three worked examples against the #1804 two-example limit",https://github.com/fullsend-ai/agents/issues/2359
+2026-12-08,agents,issue,opened_external,2357,jflowers,"README.md: update the lint.yml workflows-table row for fullsend harness linting",https://github.com/fullsend-ai/agents/issues/2357
+2026-12-08,agents,issue,opened_external,2356,jflowers,"fullsend-lint: scribe harness not covered by the lint gate",https://github.com/fullsend-ai/agents/issues/2356
+2026-12-08,agents,issue,opened_external,2355,jflowers,"CONTRIBUTING.md: document the fullsend harness lint check",https://github.com/fullsend-ai/agents/issues/2355
+2026-12-08,agents,issue,opened_external,2354,jflowers,"fullsend-lint: verify release assets against the publisher signature, not same-release checksums alone",https://github.com/fullsend-ai/agents/issues/2354
+2026-12-08,agents,issue,opened_external,2353,jflowers,"fullsend-lint: go.mod pin extraction breaks on grouped requirements and pseudo-versions",https://github.com/fullsend-ai/agents/issues/2353
+2026-12-08,agents,issue,opened_external,2348,csoceanu,"Jira prioritize/retro: remove direct configuration reads and preserve migration behavior",https://github.com/fullsend-ai/agents/issues/2348
+2026-12-08,agents,issue,closed_via_pr_external,2240,Benkapner,"triage/retro: allowed targets configured under connections are ignored",https://github.com/fullsend-ai/agents/issues/2240
+2026-12-08,agents,issue,closed_via_pr_external,1728,ederign,"Retro and Triage ignore issue-target permissions declared in config presets",https://github.com/fullsend-ai/agents/issues/1728
+2026-12-08,agents,pr,reviewed_external,2345,csoceanu,"fix(#2341): account for open finding threads when review approves",https://github.com/fullsend-ai/agents/pull/2345
+2026-12-08,agents,pr,reviewed_external,2345,csoceanu,"fix(#2341): account for open finding threads when review approves",https://github.com/fullsend-ai/agents/pull/2345
+2026-12-08,agents,pr,reviewed_external,2337,csoceanu,"fix(#2335): escape agent prose in the fix summary comment",https://github.com/fullsend-ai/agents/pull/2337
+2026-12-08,agents,pr,reviewed_external,2337,csoceanu,"fix(#2335): escape agent prose in the fix summary comment",https://github.com/fullsend-ai/agents/pull/2337
+2026-12-08,agents,pr,reviewed_external,2324,csoceanu,"fix(#2314): use fullsend CLI for triage and retro issue writes",https://github.com/fullsend-ai/agents/pull/2324
+2026-12-08,agents,pr,reviewed_external,2248,gklein,"fix(#2239): persist review PR metadata and body to files",https://github.com/fullsend-ai/agents/pull/2248
+2026-12-08,agents,pr,reviewed_external,2248,gklein,"fix(#2239): persist review PR metadata and body to files",https://github.com/fullsend-ai/agents/pull/2248
+2026-12-08,agents,pr,reviewed_external,2248,gklein,"fix(#2239): persist review PR metadata and body to files",https://github.com/fullsend-ai/agents/pull/2248
+2026-12-08,agents,pr,reviewed_external,2248,jflowers,"fix(#2239): persist review PR metadata and body to files",https://github.com/fullsend-ai/agents/pull/2248
+2026-12-08,org,issue,opened_external,120,tgeagle081,"Write request: tgeagle081",https://github.com/fullsend-ai/org/issues/120
+2026-12-08,org,issue,opened_external,118,csoceanu,"Maintainer nomination: [csoceanu]",https://github.com/fullsend-ai/org/issues/118
+2026-12-08,org,pr,opened_core,119,ralphbean,"chore: reduce the admin set",https://github.com/fullsend-ai/org/pull/119
+2026-12-08,org,pr,reviewed_external,115,ciaramulligan,"chore: add more maintainers to devlake",https://github.com/fullsend-ai/org/pull/115
+2026-12-08,orgpulse,pr,reviewed_external,25,lipka28,"fix(database): use INT for federated dashboard credentials FK",https://github.com/fullsend-ai/orgpulse/pull/25

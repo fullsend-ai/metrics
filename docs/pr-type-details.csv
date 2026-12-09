@@ -2886,3 +2886,22 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-07,agents,2312,feat(retro): check in-flight work before proposing issues,feat,,,,https://github.com/fullsend-ai/agents/pull/2312
 2026-12-07,agents,2178,chore(code): record Jira origin in PR metadata,chore,,,,https://github.com/fullsend-ai/agents/pull/2178
 2026-12-07,agents,2040,fix(#1965): clarify the /fs-code hint after triage auto-promotion,fix,bot,1965,fullsend-ai-retro[bot],https://github.com/fullsend-ai/agents/pull/2040
+2026-12-08,fullsend,10160,"feat(#10158): add Jira component list, add and remove commands",feat,,,,https://github.com/fullsend-ai/fullsend/pull/10160
+2026-12-08,fullsend,10159,feat(#10157): add-label --only-if-exists and label creation metadata,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10159
+2026-12-08,fullsend,10144,"docs(release): cover repin, runner image, docs site and carry-ins",docs,,,,https://github.com/fullsend-ai/fullsend/pull/10144
+2026-12-08,fullsend,10108,perf(#9726): fetch a single commit in GitLab control jobs,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10108
+2026-12-08,fullsend,9974,fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab,fix,external,9968,ianw,https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-08,fullsend,9965,docs(ADR-0166): resolve planning workloads through validated descriptors,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9965
+2026-12-08,fullsend,9879,feat(jirapoll): limit one issue to 250 records and 768 KB per cycle,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,9878,"feat(jirapoll)!: search the whole backfill window, oldest change first",feat,,,,https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,9876,feat(jirapoll): take each candidate's lastCheck from the search results,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,9855,feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,9507,fix(#9449): recognize oversized Pi agent_end events,fix,bot,9449,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/9507
+2026-12-08,fullsend,9464,fix(cli)!: reject fetch-skill responses without a local path,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9464
+2026-12-08,fullsend,8833,feat(#8722): add top-level preflight_check to harness,feat,,,,https://github.com/fullsend-ai/fullsend/pull/8833
+2026-12-08,agents,2361,fix(#2350): route triage component changes through fullsend CLI,fix,core,2350,ifireball,https://github.com/fullsend-ai/agents/pull/2361
+2026-12-08,agents,2358,fix(#2349): use fullsend label modes in triage and retro,fix,core,2349,ifireball,https://github.com/fullsend-ai/agents/pull/2358
+2026-12-08,agents,2324,fix(#2314): use fullsend CLI for triage and retro issue writes,fix,core,2314,ifireball,https://github.com/fullsend-ai/agents/pull/2324
+2026-12-08,agents,2265,fix(#2264): hand the fix agent the whole /fs-fix instruction,fix,core,2264,ascerra,https://github.com/fullsend-ai/agents/pull/2265
+2026-12-08,agents,2259,fix(#1922)!: stage issue images in pre-code and drop the agent image access,fix,core,1922,waynesun09,https://github.com/fullsend-ai/agents/pull/2259
+2026-12-08,agents,2248,fix(#2239): persist review PR metadata and body to files,fix,bot,2239,fullsend-ai-retro[bot],https://github.com/fullsend-ai/agents/pull/2248

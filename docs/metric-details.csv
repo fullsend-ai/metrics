@@ -22089,3 +22089,163 @@ date,repo,type,event,number,title,url
 2026-12-07,pi-vulnerability-management-workbench,issue,closed,4,"config propose: authority fields must not be completed from guesses",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/4
 2026-12-07,strat-creator-evals,pr,opened,5,"Add GitHub Actions workflows for the public eval lane",https://github.com/fullsend-ai/strat-creator-evals/pull/5
 2026-12-07,strat-creator-evals,pr,merged,4,"feat(#3): add host-side eval runner for the public lane",https://github.com/fullsend-ai/strat-creator-evals/pull/4
+2026-12-08,fullsend,pr,opened,10205,"fix(#10202): keep recently used runner images on GitLab runner VMs",https://github.com/fullsend-ai/fullsend/pull/10205
+2026-12-08,fullsend,pr,opened,10204,"feat(#10201): skip sandbox setup in prepare.sh for control-plane jobs",https://github.com/fullsend-ai/fullsend/pull/10204
+2026-12-08,fullsend,pr,opened,10203,"docs(#10199): keep control_runner_tags off the sandbox runner tag",https://github.com/fullsend-ai/fullsend/pull/10203
+2026-12-08,fullsend,pr,opened,10197,"fix(#10196): cache verified release tags and report GitHub lookup failures",https://github.com/fullsend-ai/fullsend/pull/10197
+2026-12-08,fullsend,pr,opened,10193,"fix(#9335): merge the agent result into the run one status comment",https://github.com/fullsend-ai/fullsend/pull/10193
+2026-12-08,fullsend,pr,opened,10190,"fix(#9274): retry OIDC token refresh on transient endpoint errors",https://github.com/fullsend-ai/fullsend/pull/10190
+2026-12-08,fullsend,pr,opened,10181,"fix(#10178): cancel queued GitLab poll jobs superseded by a running poll",https://github.com/fullsend-ai/fullsend/pull/10181
+2026-12-08,fullsend,pr,opened,10179,"perf(#10174): skip CLI install for never-routed GitLab webhook events",https://github.com/fullsend-ai/fullsend/pull/10179
+2026-12-08,fullsend,pr,opened,10164,"fix(#10163): replay only the run's transitive skills from a lock",https://github.com/fullsend-ai/fullsend/pull/10164
+2026-12-08,fullsend,pr,opened,10162,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-08,fullsend,pr,opened,10160,"feat(#10158): add Jira component list, add and remove commands",https://github.com/fullsend-ai/fullsend/pull/10160
+2026-12-08,fullsend,pr,opened,10159,"feat(#10157): add-label --only-if-exists and label creation metadata",https://github.com/fullsend-ai/fullsend/pull/10159
+2026-12-08,fullsend,pr,opened,10153,"feat(#8723)!: flag non-path values in path-typed harness fields",https://github.com/fullsend-ai/fullsend/pull/10153
+2026-12-08,fullsend,pr,merged,10160,"feat(#10158): add Jira component list, add and remove commands",https://github.com/fullsend-ai/fullsend/pull/10160
+2026-12-08,fullsend,pr,merged,10159,"feat(#10157): add-label --only-if-exists and label creation metadata",https://github.com/fullsend-ai/fullsend/pull/10159
+2026-12-08,fullsend,pr,merged,10144,"docs(release): cover repin, runner image, docs site and carry-ins",https://github.com/fullsend-ai/fullsend/pull/10144
+2026-12-08,fullsend,pr,merged,10108,"perf(#9726): fetch a single commit in GitLab control jobs",https://github.com/fullsend-ai/fullsend/pull/10108
+2026-12-08,fullsend,pr,merged,9974,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-08,fullsend,pr,merged,9965,"docs(ADR-0166): resolve planning workloads through validated descriptors",https://github.com/fullsend-ai/fullsend/pull/9965
+2026-12-08,fullsend,pr,merged,9879,"feat(jirapoll): limit one issue to 250 records and 768 KB per cycle",https://github.com/fullsend-ai/fullsend/pull/9879
+2026-12-08,fullsend,pr,merged,9878,"feat(jirapoll)!: search the whole backfill window, oldest change first",https://github.com/fullsend-ai/fullsend/pull/9878
+2026-12-08,fullsend,pr,merged,9876,"feat(jirapoll): take each candidate's lastCheck from the search results",https://github.com/fullsend-ai/fullsend/pull/9876
+2026-12-08,fullsend,pr,merged,9855,"feat(jirapoll): limit reading to 5 minutes per cycle and 2 per issue",https://github.com/fullsend-ai/fullsend/pull/9855
+2026-12-08,fullsend,pr,merged,9507,"fix(#9449): recognize oversized Pi agent_end events",https://github.com/fullsend-ai/fullsend/pull/9507
+2026-12-08,fullsend,pr,merged,9464,"fix(cli)!: reject fetch-skill responses without a local path",https://github.com/fullsend-ai/fullsend/pull/9464
+2026-12-08,fullsend,pr,merged,8833,"feat(#8722): add top-level preflight_check to harness",https://github.com/fullsend-ai/fullsend/pull/8833
+2026-12-08,fullsend,issue,opened,10202,"gitlab-runner-vm: the job's runner image is pruned after every job, so each job re-pulls ~2 GB; keep recently used release images",https://github.com/fullsend-ai/fullsend/issues/10202
+2026-12-08,fullsend,issue,opened,10201,"gitlab-runner-vm: skip or refuse sandbox setup in prepare.sh for non-agent jobs",https://github.com/fullsend-ai/fullsend/issues/10201
+2026-12-08,fullsend,issue,opened,10200,"repos: warn when gitlab.control_runner_tags overlaps agent_runner_tags",https://github.com/fullsend-ai/fullsend/issues/10200
+2026-12-08,fullsend,issue,opened,10199,"docs(gitlab): say control_runner_tags must not use the sandbox runner tag",https://github.com/fullsend-ai/fullsend/issues/10199
+2026-12-08,fullsend,issue,opened,10198,"GitLab runner hub: operator actions (remove or move polls off the hub, VM CPU and sizing, fleet convergence)",https://github.com/fullsend-ai/fullsend/issues/10198
+2026-12-08,fullsend,issue,opened,10196,"gitlab-runner-vm: one failed GitHub API call fails every agent job's prepare step; cache verified release images and report the cause",https://github.com/fullsend-ai/fullsend/issues/10196
+2026-12-08,fullsend,issue,opened,10195,"Jira poller: add a behaviour scenario for the per-cycle limit",https://github.com/fullsend-ai/fullsend/issues/10195
+2026-12-08,fullsend,issue,opened,10194,"Jira poller: pace GitLab pipeline creation and test the dispatch volume",https://github.com/fullsend-ai/fullsend/issues/10194
+2026-12-08,fullsend,issue,opened,10192,"Jira poller: a connections.jira configuration can't set the per-cycle limit or the backfill window",https://github.com/fullsend-ai/fullsend/issues/10192
+2026-12-08,fullsend,issue,opened,10191,"harness: base-inherited field-type findings fail consumer lint even when overridden",https://github.com/fullsend-ai/fullsend/issues/10191
+2026-12-08,fullsend,issue,opened,10189,"Background OIDC refresh gives up after one transient 503; assertion goes stale mid-run; agent dies with invalid_grant",https://github.com/fullsend-ai/fullsend/issues/10189
+2026-12-08,fullsend,issue,opened,10188,"context_suppress_posttool: parse pre-commit skipped reasons and distinguish passed from skipped hooks",https://github.com/fullsend-ai/fullsend/issues/10188
+2026-12-08,fullsend,issue,opened,10187,"issues: expose the context and duplicate lookup needed by Jira retro",https://github.com/fullsend-ai/fullsend/issues/10187
+2026-12-08,fullsend,issue,opened,10186,"issues: add shared field operations for agent workflows",https://github.com/fullsend-ai/fullsend/issues/10186
+2026-12-08,fullsend,issue,opened,10185,"Jira poller: make the test and doc changes from the ADR 0085 PR reviews",https://github.com/fullsend-ai/fullsend/issues/10185
+2026-12-08,fullsend,issue,opened,10184,"`fullsend run` never prints the field-type diagnostic when file validation rejects a command-shaped `pre_script`",https://github.com/fullsend-ai/fullsend/issues/10184
+2026-12-08,fullsend,issue,opened,10183,"Add preflight_check row to bring-your-own-agent.md What gets generated table",https://github.com/fullsend-ai/fullsend/issues/10183
+2026-12-08,fullsend,issue,opened,10182,"Assert mergeBaseIntoChild error in the whitespace-only preflight subtest",https://github.com/fullsend-ai/fullsend/issues/10182
+2026-12-08,fullsend,issue,opened,10180,"Declared-type lint checks beyond path shape: pinned-URL references, scalar types, skill override values",https://github.com/fullsend-ai/fullsend/issues/10180
+2026-12-08,fullsend,issue,opened,10178,"gitlab poll: queued poll pipelines pile up under runner congestion and each runs in full; drop superseded ones",https://github.com/fullsend-ai/fullsend/issues/10178
+2026-12-08,fullsend,issue,opened,10177,"harness: fieldTypePathUnshaped flags conforming values — spaced host paths and pinned URLs",https://github.com/fullsend-ai/fullsend/issues/10177
+2026-12-08,fullsend,issue,opened,10176,"harness: field-type violation message gives script advice for non-script path fields",https://github.com/fullsend-ai/fullsend/issues/10176
+2026-12-08,fullsend,issue,opened,10175,"harness: agent-block field-type diagnostics drop own-vs-inherited provenance",https://github.com/fullsend-ai/fullsend/issues/10175
+2026-12-08,fullsend,issue,opened,10174,"gitlab webhook: every comment (including Fullsend's own) starts a full dispatcher pipeline that usually dispatches nothing",https://github.com/fullsend-ai/fullsend/issues/10174
+2026-12-08,fullsend,issue,opened,10173,"ADR 0101: name the credential that publishes dry-run PR comments and drift issues",https://github.com/fullsend-ai/fullsend/issues/10173
+2026-12-08,fullsend,issue,opened,10172,"ADR 0101: cite ADR 0124 where installer/write grants control-plane scopes",https://github.com/fullsend-ai/fullsend/issues/10172
+2026-12-08,fullsend,issue,opened,10171,"ADR 0101: ""It does not make credentials"" conflicts with the repos install trace-signing lifecycle",https://github.com/fullsend-ai/fullsend/issues/10171
+2026-12-08,fullsend,issue,opened,10170,"ADR 0101: GitLab MR dry-run previews cannot authenticate with a protected installer variable",https://github.com/fullsend-ai/fullsend/issues/10170
+2026-12-08,fullsend,issue,opened,10169,"gitlab: report Catalog-component repos clearly in the #8438 trigger-dispatch gate and keep them on source=api",https://github.com/fullsend-ai/fullsend/issues/10169
+2026-12-08,fullsend,issue,opened,10168,"docs(gitlab): document the self-managed mirror and include:remote routes for the Catalog component",https://github.com/fullsend-ai/fullsend/issues/10168
+2026-12-08,fullsend,issue,opened,10167,"release: publish the GitLab CI/CD Catalog component to gitlab.com with digest-pinned runner images",https://github.com/fullsend-ai/fullsend/issues/10167
+2026-12-08,fullsend,issue,opened,10166,"runner image: ship the GitLab scaffold scripts, versioned with the runner tag",https://github.com/fullsend-ai/fullsend/issues/10166
+2026-12-08,fullsend,issue,opened,10165,"gitlab: let scaffold scripts load from FULLSEND_SCRIPTS_DIR, falling back to .gitlab/ci/scripts",https://github.com/fullsend-ai/fullsend/issues/10165
+2026-12-08,fullsend,issue,opened,10163,"Locked runs replay transitive skills of every forge variant, not only the run's",https://github.com/fullsend-ai/fullsend/issues/10163
+2026-12-08,fullsend,issue,opened,10161,"cutting-releases skill: cover the runner image, agents repin, docs rebuild and carry-ins",https://github.com/fullsend-ai/fullsend/issues/10161
+2026-12-08,fullsend,issue,opened,10158,"issues: add Jira component discovery and mutation commands",https://github.com/fullsend-ai/fullsend/issues/10158
+2026-12-08,fullsend,issue,opened,10157,"issues add-label: support only-if-exists and creation metadata",https://github.com/fullsend-ai/fullsend/issues/10157
+2026-12-08,fullsend,issue,opened,10156,"feat(gitlab): collapse the 20-input dispatch contract to 3 inputs and support GitLab CI/CD Catalog Components",https://github.com/fullsend-ai/fullsend/issues/10156
+2026-12-08,fullsend,issue,opened,10155,"After a security fix, nothing searches the rest of the code for the same flaw",https://github.com/fullsend-ai/fullsend/issues/10155
+2026-12-08,fullsend,issue,opened,10154,"Jira poller: drop comment events before the per-issue cap and role lookups",https://github.com/fullsend-ai/fullsend/issues/10154
+2026-12-08,fullsend,issue,closed,10189,"Background OIDC refresh gives up after one transient 503; assertion goes stale mid-run; agent dies with invalid_grant",https://github.com/fullsend-ai/fullsend/issues/10189
+2026-12-08,fullsend,issue,closed,10161,"cutting-releases skill: cover the runner image, agents repin, docs rebuild and carry-ins",https://github.com/fullsend-ai/fullsend/issues/10161
+2026-12-08,fullsend,issue,closed,10158,"issues: add Jira component discovery and mutation commands",https://github.com/fullsend-ai/fullsend/issues/10158
+2026-12-08,fullsend,issue,closed,10157,"issues add-label: support only-if-exists and creation metadata",https://github.com/fullsend-ai/fullsend/issues/10157
+2026-12-08,fullsend,issue,closed,9968,"gitlab: /fs-fix-stop didn't stop",https://github.com/fullsend-ai/fullsend/issues/9968
+2026-12-08,fullsend,issue,closed,9449,"parsePiStream: recognize oversized agent_end events instead of failing stream as incomplete",https://github.com/fullsend-ai/fullsend/issues/9449
+2026-12-08,fullsend,issue,closed,8722,"Add top-level preflight_check to Harness, running before pre_script and sandbox creation",https://github.com/fullsend-ai/fullsend/issues/8722
+2026-12-08,rfe-creator,pr,opened,345,"fix: allow_durable on the GCP credential host file",https://github.com/fullsend-ai/rfe-creator/pull/345
+2026-12-08,rfe-creator,pr,opened,344,"fix(#342): name the Outcome parent by PARENT_KEY_PREFIX",https://github.com/fullsend-ai/rfe-creator/pull/344
+2026-12-08,rfe-creator,pr,opened,340,"skills: evidence discipline, single-item shaping, outcome criteria and revision discipline (cap-evolve cand_0004)",https://github.com/fullsend-ai/rfe-creator/pull/340
+2026-12-08,rfe-creator,issue,opened,343,"rfe-creator.yaml binding values with a trailing newline pass the grammar: resolve prints two lines and launch-vars fails",https://github.com/fullsend-ai/rfe-creator/issues/343
+2026-12-08,rfe-creator,issue,opened,342,"Initiative family prose uses {PROJECT} where it means the Outcome parent's project",https://github.com/fullsend-ai/rfe-creator/issues/342
+2026-12-08,rfe-creator,issue,opened,341,"pipeline_state.py: the wave agents never get the BINDING_ENV prefix, and a malformed RFE_CREATOR_BINDING_* value is a traceback at the first wave",https://github.com/fullsend-ai/rfe-creator/issues/341
+2026-12-08,rfe-creator,issue,opened,339,"eval: generator support for the content-only quality judge (criterion labels, calibration slots, reward check) and a preserved first-review split verdict",https://github.com/fullsend-ai/rfe-creator/issues/339
+2026-12-08,agent-eval-harness,pr,opened,359,"feat(eval-run): prepare fullsend before batch-mode runs",https://github.com/fullsend-ai/agent-eval-harness/pull/359
+2026-12-08,agent-eval-harness,pr,opened,357,"fix(score): rubric score cross-check and judge request extra body",https://github.com/fullsend-ai/agent-eval-harness/pull/357
+2026-12-08,agent-eval-harness,pr,merged,353,"feat(eval-run): prepare fullsend before sequential runs",https://github.com/fullsend-ai/agent-eval-harness/pull/353
+2026-12-08,agent-eval-harness,issue,opened,358,"Run fullsend prepare for batch-mode runs",https://github.com/fullsend-ai/agent-eval-harness/issues/358
+2026-12-08,agent-eval-harness,issue,closed,352,"Run fullsend prepare for sequential and single-case runs",https://github.com/fullsend-ai/agent-eval-harness/issues/352
+2026-12-08,epic-creator,pr,opened,117,"fix(#116): add a docs-authoring self-check before completion",https://github.com/fullsend-ai/epic-creator/pull/117
+2026-12-08,epic-creator,pr,opened,115,"fix(#114): list Jira profile binaries as plain strings",https://github.com/fullsend-ai/epic-creator/pull/115
+2026-12-08,epic-creator,pr,opened,112,"fix(#110): clear stale epic files before re-decomposing",https://github.com/fullsend-ai/epic-creator/pull/112
+2026-12-08,epic-creator,pr,opened,111,"fix(#109): only skip the summary write when values are ints",https://github.com/fullsend-ai/epic-creator/pull/111
+2026-12-08,epic-creator,pr,opened,107,"fix(#105): keep overlapping HLRs in one epic",https://github.com/fullsend-ai/epic-creator/pull/107
+2026-12-08,epic-creator,pr,opened,106,"fix(#104): forbid executing wave work inline in dispatcher",https://github.com/fullsend-ai/epic-creator/pull/106
+2026-12-08,epic-creator,pr,merged,115,"fix(#114): list Jira profile binaries as plain strings",https://github.com/fullsend-ai/epic-creator/pull/115
+2026-12-08,epic-creator,pr,merged,107,"fix(#105): keep overlapping HLRs in one epic",https://github.com/fullsend-ai/epic-creator/pull/107
+2026-12-08,epic-creator,pr,merged,106,"fix(#104): forbid executing wave work inline in dispatcher",https://github.com/fullsend-ai/epic-creator/pull/106
+2026-12-08,epic-creator,pr,merged,94,"fix: write an empty run report when no strategies are selected",https://github.com/fullsend-ai/epic-creator/pull/94
+2026-12-08,epic-creator,pr,merged,76,"fix: correct the rule ranges the review prompt cites; make the priority split a must",https://github.com/fullsend-ai/epic-creator/pull/76
+2026-12-08,epic-creator,pr,merged,68,"fix: compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/pull/68
+2026-12-08,epic-creator,issue,opened,116,"case-006-offplatform-onboarding: artifact_contract / implementation_type_rules / mandated_acceptance_criteria fail — decompose-agent prompt-compliance flake",https://github.com/fullsend-ai/epic-creator/issues/116
+2026-12-08,epic-creator,issue,opened,114,".fullsend Jira profiles fail to load — binaries as maps; provider silently dropped in every run",https://github.com/fullsend-ai/epic-creator/issues/114
+2026-12-08,epic-creator,issue,opened,113,"Review prompt cites DAG construction rules by stale number ranges",https://github.com/fullsend-ai/epic-creator/issues/113
+2026-12-08,epic-creator,issue,opened,110,"Clear stale {ID}-E* epic files before a strategy is re-decomposed",https://github.com/fullsend-ai/epic-creator/issues/110
+2026-12-08,epic-creator,issue,opened,109,"compute_dag_metrics: only skip the summary write when the existing values are integers",https://github.com/fullsend-ai/epic-creator/issues/109
+2026-12-08,epic-creator,issue,opened,108,"Compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/issues/108
+2026-12-08,epic-creator,issue,opened,105,"case-015-redundant-hlrs fails decomposition_quality: scope-duplication trap hit in consecutive runs",https://github.com/fullsend-ai/epic-creator/issues/105
+2026-12-08,epic-creator,issue,opened,104,"Dispatcher intermittently executes wave work inline instead of dispatching an Agent call",https://github.com/fullsend-ai/epic-creator/issues/104
+2026-12-08,epic-creator,issue,opened,103,"Route zero-strategy runs to REPORT in pipeline_state.py instead of SKILL.md instructions",https://github.com/fullsend-ai/epic-creator/issues/103
+2026-12-08,epic-creator,issue,closed,114,".fullsend Jira profiles fail to load — binaries as maps; provider silently dropped in every run",https://github.com/fullsend-ai/epic-creator/issues/114
+2026-12-08,epic-creator,issue,closed,113,"Review prompt cites DAG construction rules by stale number ranges",https://github.com/fullsend-ai/epic-creator/issues/113
+2026-12-08,epic-creator,issue,closed,108,"Compute epic_count and critical_path_length from the epic files",https://github.com/fullsend-ai/epic-creator/issues/108
+2026-12-08,epic-creator,issue,closed,105,"case-015-redundant-hlrs fails decomposition_quality: scope-duplication trap hit in consecutive runs",https://github.com/fullsend-ai/epic-creator/issues/105
+2026-12-08,epic-creator,issue,closed,93,"Generate a valid run report when all strategies are skipped",https://github.com/fullsend-ai/epic-creator/issues/93
+2026-12-08,agents,pr,opened,2370,"fix(eval): read behavioral thresholds from OTel telemetry, not metrics.json",https://github.com/fullsend-ai/agents/pull/2370
+2026-12-08,agents,pr,opened,2361,"fix(#2350): route triage component changes through fullsend CLI",https://github.com/fullsend-ai/agents/pull/2361
+2026-12-08,agents,pr,opened,2358,"fix(#2349): use fullsend label modes in triage and retro",https://github.com/fullsend-ai/agents/pull/2358
+2026-12-08,agents,pr,opened,2352,"fix(#2332): keep finding ids on their own concern across re-reviews",https://github.com/fullsend-ai/agents/pull/2352
+2026-12-08,agents,pr,opened,2351,"fix(#2348): resolve Jira endpoints from connections.jira in prioritize/retro",https://github.com/fullsend-ai/agents/pull/2351
+2026-12-08,agents,pr,merged,2361,"fix(#2350): route triage component changes through fullsend CLI",https://github.com/fullsend-ai/agents/pull/2361
+2026-12-08,agents,pr,merged,2358,"fix(#2349): use fullsend label modes in triage and retro",https://github.com/fullsend-ai/agents/pull/2358
+2026-12-08,agents,pr,merged,2324,"fix(#2314): use fullsend CLI for triage and retro issue writes",https://github.com/fullsend-ai/agents/pull/2324
+2026-12-08,agents,pr,merged,2265,"fix(#2264): hand the fix agent the whole /fs-fix instruction",https://github.com/fullsend-ai/agents/pull/2265
+2026-12-08,agents,pr,merged,2259,"fix(#1922)!: stage issue images in pre-code and drop the agent image access",https://github.com/fullsend-ai/agents/pull/2259
+2026-12-08,agents,pr,merged,2248,"fix(#2239): persist review PR metadata and body to files",https://github.com/fullsend-ai/agents/pull/2248
+2026-12-08,agents,issue,opened,2369,"Add ingress trigger authorization verification for privileged workflows to security review persona",https://github.com/fullsend-ai/agents/issues/2369
+2026-12-08,agents,issue,opened,2368,"Instruct correctness review persona against rationalizing away observed filter exclusions and omissions",https://github.com/fullsend-ai/agents/issues/2368
+2026-12-08,agents,issue,opened,2367,"Duplicated pinned-fullsend install step in lint.yml and release.yml",https://github.com/fullsend-ai/agents/issues/2367
+2026-12-08,agents,issue,opened,2366,"Harness lint gate: GitLab forge overlays are never linted (auto-detect resolves to github in Actions)",https://github.com/fullsend-ai/agents/issues/2366
+2026-12-08,agents,issue,opened,2365,"Drop the /tmp fallback write for risk-tier1-signals.env when RUNNER_TEMP is unset",https://github.com/fullsend-ai/agents/issues/2365
+2026-12-08,agents,issue,opened,2364,"Harden Tier 1 risk signals: DEPENDENCY_FILES_CHANGED carries PR-author-controlled paths into the LLM",https://github.com/fullsend-ai/agents/issues/2364
+2026-12-08,agents,issue,opened,2363,"docs-currency: distinguish ADR immutability from amendment requirements when code changes architectural contracts",https://github.com/fullsend-ai/agents/issues/2363
+2026-12-08,agents,issue,opened,2362,"docs-currency: search implementation scripts and code docstrings for stale citations when governance or specification rules move",https://github.com/fullsend-ai/agents/issues/2362
+2026-12-08,agents,issue,opened,2360,"risk-assessment procedure: verbatim-score rule conflicts with re-review prior-score preservation",https://github.com/fullsend-ai/agents/issues/2360
+2026-12-08,agents,issue,opened,2359,"pr-risk-assessment SKILL.md retains three worked examples against the #1804 two-example limit",https://github.com/fullsend-ai/agents/issues/2359
+2026-12-08,agents,issue,opened,2357,"README.md: update the lint.yml workflows-table row for fullsend harness linting",https://github.com/fullsend-ai/agents/issues/2357
+2026-12-08,agents,issue,opened,2356,"fullsend-lint: scribe harness not covered by the lint gate",https://github.com/fullsend-ai/agents/issues/2356
+2026-12-08,agents,issue,opened,2355,"CONTRIBUTING.md: document the fullsend harness lint check",https://github.com/fullsend-ai/agents/issues/2355
+2026-12-08,agents,issue,opened,2354,"fullsend-lint: verify release assets against the publisher signature, not same-release checksums alone",https://github.com/fullsend-ai/agents/issues/2354
+2026-12-08,agents,issue,opened,2353,"fullsend-lint: go.mod pin extraction breaks on grouped requirements and pseudo-versions",https://github.com/fullsend-ai/agents/issues/2353
+2026-12-08,agents,issue,opened,2350,"triage: route Jira component handling through the Fullsend CLI",https://github.com/fullsend-ai/agents/issues/2350
+2026-12-08,agents,issue,opened,2349,"triage/retro: use Fullsend label modes for proposed and managed labels",https://github.com/fullsend-ai/agents/issues/2349
+2026-12-08,agents,issue,opened,2348,"Jira prioritize/retro: remove direct configuration reads and preserve migration behavior",https://github.com/fullsend-ai/agents/issues/2348
+2026-12-08,agents,issue,opened,2347,"Instruct review agents not to suggest unconstrained word wildcards in remediation advice for negation and exclusion regexes",https://github.com/fullsend-ai/agents/issues/2347
+2026-12-08,agents,issue,closed,2349,"triage/retro: use Fullsend label modes for proposed and managed labels",https://github.com/fullsend-ai/agents/issues/2349
+2026-12-08,agents,issue,closed,2314,"triage/retro: use Fullsend CLI for issue creation and labels",https://github.com/fullsend-ai/agents/issues/2314
+2026-12-08,agents,issue,closed,2264,"Fix agent can read a multi-line /fs-fix instruction as its first line only",https://github.com/fullsend-ai/agents/issues/2264
+2026-12-08,agents,issue,closed,2240,"triage/retro: allowed targets configured under connections are ignored",https://github.com/fullsend-ai/agents/issues/2240
+2026-12-08,agents,issue,closed,1922,"code: attachment downloads accept SVG and files from any commenter",https://github.com/fullsend-ai/agents/issues/1922
+2026-12-08,agents,issue,closed,1728,"Retro and Triage ignore issue-target permissions declared in config presets",https://github.com/fullsend-ai/agents/issues/1728
+2026-12-08,org,pr,opened,122,"feat(inference-gateway): allow fullsend-ai/mlflow-assessments",https://github.com/fullsend-ai/org/pull/122
+2026-12-08,org,pr,opened,119,"chore: reduce the admin set",https://github.com/fullsend-ai/org/pull/119
+2026-12-08,org,pr,merged,115,"chore: add more maintainers to devlake",https://github.com/fullsend-ai/org/pull/115
+2026-12-08,org,issue,opened,121,"Add fullsend-ai/mlflow-assessments to the inference gateway allowlist",https://github.com/fullsend-ai/org/issues/121
+2026-12-08,org,issue,opened,120,"Write request: tgeagle081",https://github.com/fullsend-ai/org/issues/120
+2026-12-08,org,issue,opened,118,"Maintainer nomination: [csoceanu]",https://github.com/fullsend-ai/org/issues/118
+2026-12-08,orgpulse,pr,opened,26,"feat(aisdlc): add RFE journey dashboard",https://github.com/fullsend-ai/orgpulse/pull/26
+2026-12-08,orgpulse,pr,opened,25,"fix(database): use INT for federated dashboard credentials FK",https://github.com/fullsend-ai/orgpulse/pull/25
+2026-12-08,orgpulse,pr,opened,24,"feat(federation): manage dashboard targets",https://github.com/fullsend-ai/orgpulse/pull/24
+2026-12-08,orgpulse,pr,merged,25,"fix(database): use INT for federated dashboard credentials FK",https://github.com/fullsend-ai/orgpulse/pull/25
+2026-12-08,orgpulse,pr,merged,24,"feat(federation): manage dashboard targets",https://github.com/fullsend-ai/orgpulse/pull/24
+2026-12-08,pi-vulnerability-management-workbench,pr,opened,59,"[#53] Keep failed verification candidates on their branch",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/59
+2026-12-08,pi-vulnerability-management-workbench,pr,opened,58,"[#55] Keep small fields in result-too-large adapter responses",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/58

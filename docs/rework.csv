@@ -2099,3 +2099,13 @@ date,bot,items_touched,items_reworked,rework_rate
 2026-12-07,qodo-code-review[bot],21,19,0.905
 2026-12-07,renovate-fullsend[bot],1,1,1.000
 2026-12-07,__aggregate__,293,230,0.785
+2026-12-08,codecov[bot],10,0,0.000
+2026-12-08,fullsend-ai-coder[bot],71,57,0.803
+2026-12-08,fullsend-ai-prioritize[bot],1,1,1.000
+2026-12-08,fullsend-ai-retro[bot],7,4,0.571
+2026-12-08,fullsend-ai-review[bot],70,67,0.957
+2026-12-08,fullsend-ai-triage[bot],72,65,0.903
+2026-12-08,github-actions[bot],45,30,0.667
+2026-12-08,github-merge-queue[bot],21,7,0.333
+2026-12-08,qodo-code-review[bot],19,19,1.000
+2026-12-08,__aggregate__,316,250,0.791
