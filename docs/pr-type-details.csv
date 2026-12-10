@@ -2905,3 +2905,12 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-08,agents,2265,fix(#2264): hand the fix agent the whole /fs-fix instruction,fix,core,2264,ascerra,https://github.com/fullsend-ai/agents/pull/2265
 2026-12-08,agents,2259,fix(#1922)!: stage issue images in pre-code and drop the agent image access,fix,core,1922,waynesun09,https://github.com/fullsend-ai/agents/pull/2259
 2026-12-08,agents,2248,fix(#2239): persist review PR metadata and body to files,fix,bot,2239,fullsend-ai-retro[bot],https://github.com/fullsend-ai/agents/pull/2248
+2026-12-09,fullsend,10231,fix(#10210): set explicit CPU requests and limits on runner VMs,fix,core,10210,ggallen,https://github.com/fullsend-ai/fullsend/pull/10231
+2026-12-09,fullsend,10122,docs(adr): adopt fs:<agent>:<purpose> default agent label convention,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10122
+2026-12-09,fullsend,9936,feat(journal): add protected repository-owned recovery primitives,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9936
+2026-12-09,fullsend,9898,feat(jirapoll)!: serve issues oldest first up to a per-cycle limit,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9898
+2026-12-09,fullsend,8990,fix(#8988): lock forge variants declared only in a base harness,fix,core,8988,waynesun09,https://github.com/fullsend-ai/fullsend/pull/8990
+2026-12-09,agents,2387,chore(harness): pin fleet images to the v0.59.0-rc.1 release builds,chore,,,,https://github.com/fullsend-ai/agents/pull/2387
+2026-12-09,agents,2378,fix(#2350): stage Jira components in pre-triage for the skill,fix,core,2350,ifireball,https://github.com/fullsend-ai/agents/pull/2378
+2026-12-09,agents,2325,"fix(#2321): merge review thread pages through stdin, not jq argv",fix,external,2321,durandom,https://github.com/fullsend-ai/agents/pull/2325
+2026-12-09,agents,2313,refactor(#1804): extract risk-scoring arithmetic into risk-score.sh,other,,,,https://github.com/fullsend-ai/agents/pull/2313
