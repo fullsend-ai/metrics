@@ -6000,3 +6000,221 @@ date,repo,type,event,number,actor,title,url
 2026-12-09,org,pr,reviewed_external,127,dhshah13,"feat(#124): add Benkapner to maintainers team",https://github.com/fullsend-ai/org/pull/127
 2026-12-09,org,pr,reviewed_external,126,dhshah13,"feat(#118): add csoceanu to maintainers team",https://github.com/fullsend-ai/org/pull/126
 2026-12-09,org,pr,reviewed_external,126,dhshah13,"feat(#118): add csoceanu to maintainers team",https://github.com/fullsend-ai/org/pull/126
+2026-12-10,fullsend,issue,opened_external,10321,jflowers,"ADR-0101: GitLab installer credential needs a registry-contract extension for Maintainer-level access",https://github.com/fullsend-ai/fullsend/issues/10321
+2026-12-10,fullsend,issue,opened_external,10320,jflowers,"ADR-0101: installer/read needs workflow/event binding and an accurate fork-exclusion statement",https://github.com/fullsend-ai/fullsend/issues/10320
+2026-12-10,fullsend,issue,opened_external,10319,jflowers,"ADR-0101: ""Workflows: read"" is not a valid GitHub App permission for installer/read",https://github.com/fullsend-ai/fullsend/issues/10319
+2026-12-10,fullsend,issue,opened_external,10298,jflowers,"repos install: keep comments and format when it writes repos.yaml",https://github.com/fullsend-ai/fullsend/issues/10298
+2026-12-10,fullsend,issue,opened_external,10292,jwm4,"MAINTAINERS.md does not mention the meeting host rotation",https://github.com/fullsend-ai/fullsend/issues/10292
+2026-12-10,fullsend,issue,opened_external,10290,csoceanu,"issues: validate the expected Jira site before performing operations",https://github.com/fullsend-ai/fullsend/issues/10290
+2026-12-10,fullsend,issue,opened_external,10285,csoceanu,"issues: return exit code 12 for Jira read permission denials",https://github.com/fullsend-ai/fullsend/issues/10285
+2026-12-10,fullsend,issue,opened_external,10283,ianw,"gitlab: consider pulling archive of fullsend config from main branch",https://github.com/fullsend-ai/fullsend/issues/10283
+2026-12-10,fullsend,issue,closed_other_external,10290,csoceanu,"issues: validate the expected Jira site before performing operations",https://github.com/fullsend-ai/fullsend/issues/10290
+2026-12-10,fullsend,issue,closed_via_pr_external,10285,csoceanu,"issues: return exit code 12 for Jira read permission denials",https://github.com/fullsend-ai/fullsend/issues/10285
+2026-12-10,fullsend,issue,closed_via_pr_external,10191,jflowers,"harness: base-inherited field-type findings fail consumer lint even when overridden",https://github.com/fullsend-ai/fullsend/issues/10191
+2026-12-10,fullsend,issue,closed_via_pr_external,10187,csoceanu,"issues: expose the context and duplicate lookup needed by Jira retro",https://github.com/fullsend-ai/fullsend/issues/10187
+2026-12-10,fullsend,issue,closed_via_pr_external,10184,jflowers,"`fullsend run` never prints the field-type diagnostic when file validation rejects a command-shaped `pre_script`",https://github.com/fullsend-ai/fullsend/issues/10184
+2026-12-10,fullsend,issue,closed_via_pr_external,10177,jflowers,"harness: fieldTypePathUnshaped flags conforming values — spaced host paths and pinned URLs",https://github.com/fullsend-ai/fullsend/issues/10177
+2026-12-10,fullsend,issue,closed_via_pr_external,10152,jflowers,"Control job templates state wrong GitLab default clone depth (20 for projects created on 14.7+, not 50)",https://github.com/fullsend-ai/fullsend/issues/10152
+2026-12-10,fullsend,pr,reviewed_external,10305,jflowers,"feat(#9534): filter Jira transitions by issue type",https://github.com/fullsend-ai/fullsend/pull/10305
+2026-12-10,fullsend,pr,reviewed_external,10305,jflowers,"feat(#9534): filter Jira transitions by issue type",https://github.com/fullsend-ai/fullsend/pull/10305
+2026-12-10,fullsend,pr,reviewed_external,10305,jflowers,"feat(#9534): filter Jira transitions by issue type",https://github.com/fullsend-ai/fullsend/pull/10305
+2026-12-10,fullsend,pr,reviewed_external,10305,jflowers,"feat(#9534): filter Jira transitions by issue type",https://github.com/fullsend-ai/fullsend/pull/10305
+2026-12-10,fullsend,pr,reviewed_external,10305,jflowers,"feat(#9534): filter Jira transitions by issue type",https://github.com/fullsend-ai/fullsend/pull/10305
+2026-12-10,fullsend,pr,reviewed_external,10289,csoceanu,"fix(#10287): vendor the fullsend binary gzip-compressed",https://github.com/fullsend-ai/fullsend/pull/10289
+2026-12-10,fullsend,pr,reviewed_external,10286,Benkapner,"fix(#10285): exit 12 when Jira refuses issues get or list-components",https://github.com/fullsend-ai/fullsend/pull/10286
+2026-12-10,fullsend,pr,reviewed_external,10284,amastbau,"feat(#10200): warn when GitLab control runner tags are a subset of agent tags",https://github.com/fullsend-ai/fullsend/pull/10284
+2026-12-10,fullsend,pr,reviewed_external,10284,amastbau,"feat(#10200): warn when GitLab control runner tags are a subset of agent tags",https://github.com/fullsend-ai/fullsend/pull/10284
+2026-12-10,fullsend,pr,reviewed_external,10284,amastbau,"feat(#10200): warn when GitLab control runner tags are a subset of agent tags",https://github.com/fullsend-ai/fullsend/pull/10284
+2026-12-10,fullsend,pr,reviewed_external,10284,amastbau,"feat(#10200): warn when GitLab control runner tags are a subset of agent tags",https://github.com/fullsend-ai/fullsend/pull/10284
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-10,fullsend,pr,reviewed_external,10247,csoceanu,"feat(#10186): add issues get-fields and set-fields for Jira",https://github.com/fullsend-ai/fullsend/pull/10247
+2026-12-10,fullsend,pr,reviewed_external,10247,csoceanu,"feat(#10186): add issues get-fields and set-fields for Jira",https://github.com/fullsend-ai/fullsend/pull/10247
+2026-12-10,fullsend,pr,reviewed_external,10247,csoceanu,"feat(#10186): add issues get-fields and set-fields for Jira",https://github.com/fullsend-ai/fullsend/pull/10247
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10137,jflowers,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-10,fullsend,pr,reviewed_external,10084,jflowers,"fix(#5705): mask private-key blocks that span JSON members or records",https://github.com/fullsend-ai/fullsend/pull/10084
+2026-12-10,fullsend,pr,reviewed_external,10084,jflowers,"fix(#5705): mask private-key blocks that span JSON members or records",https://github.com/fullsend-ai/fullsend/pull/10084
+2026-12-10,fullsend,pr,reviewed_external,10084,jflowers,"fix(#5705): mask private-key blocks that span JSON members or records",https://github.com/fullsend-ai/fullsend/pull/10084
+2026-12-10,fullsend,pr,reviewed_external,10084,jflowers,"fix(#5705): mask private-key blocks that span JSON members or records",https://github.com/fullsend-ai/fullsend/pull/10084
+2026-12-10,fullsend,pr,reviewed_external,10084,jflowers,"fix(#5705): mask private-key blocks that span JSON members or records",https://github.com/fullsend-ai/fullsend/pull/10084
+2026-12-10,fullsend,pr,reviewed_external,10084,jflowers,"fix(#5705): mask private-key blocks that span JSON members or records",https://github.com/fullsend-ai/fullsend/pull/10084
+2026-12-10,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,dhshah13,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9978,jflowers,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-10,fullsend,pr,reviewed_external,9339,jflowers,"fix(behaviourtest): guard the gateway API-key secret write by lease",https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-10,fullsend,pr,reviewed_external,9307,jflowers,"fix(harness)!: resolve URL-fetched api_servers[].script at its source",https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-10,rfe-creator,issue,closed_via_pr_external,334,nellyc,"pre-script leaves nested Git checkouts under .context/, which fullsend 0.58.0 rejects before upload",https://github.com/fullsend-ai/rfe-creator/issues/334
+2026-12-10,rfe-creator,issue,closed_via_pr_external,333,astefanutti,"rfe-creator.yaml in the working directory sets the default type and the project for interactive runs",https://github.com/fullsend-ai/rfe-creator/issues/333
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,349,astefanutti,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,reviewed_external,346,astefanutti,"feat: choose model and effort on the eval trigger workflow",https://github.com/fullsend-ai/rfe-creator/pull/346
+2026-12-10,rfe-creator,pr,reviewed_external,346,astefanutti,"feat: choose model and effort on the eval trigger workflow",https://github.com/fullsend-ai/rfe-creator/pull/346
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,337,astefanutti,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-10,agent-eval-harness,pr,reviewed_external,357,astefanutti,"fix(score): rubric score cross-check and judge request extra body",https://github.com/fullsend-ai/agent-eval-harness/pull/357
+2026-12-10,github-emulator,pr,reviewed_external,153,jctanner,"fix(#152): forward 127.0.0.1 too when CI_STACK_LISTEN_PORT differs",https://github.com/fullsend-ai/github-emulator/pull/153
+2026-12-10,github-emulator,pr,reviewed_external,153,jctanner,"fix(#152): forward 127.0.0.1 too when CI_STACK_LISTEN_PORT differs",https://github.com/fullsend-ai/github-emulator/pull/153
+2026-12-10,github-emulator,pr,reviewed_external,151,jctanner,"feat(#150): listen on CI_STACK_LISTEN_PORT and NAT CI_STACK_PORT to it",https://github.com/fullsend-ai/github-emulator/pull/151
+2026-12-10,github-emulator,pr,reviewed_external,151,jctanner,"feat(#150): listen on CI_STACK_LISTEN_PORT and NAT CI_STACK_PORT to it",https://github.com/fullsend-ai/github-emulator/pull/151
+2026-12-10,github-emulator,pr,reviewed_external,147,jctanner,"fix(#146): detect and retry when another process holds the port",https://github.com/fullsend-ai/github-emulator/pull/147
+2026-12-10,github-emulator,pr,reviewed_external,147,jctanner,"fix(#146): detect and retry when another process holds the port",https://github.com/fullsend-ai/github-emulator/pull/147
+2026-12-10,epic-creator,issue,opened_external,129,bcarmeli,"Step 8b names the epic body sections only loosely. With Claude Opus, docs and Investigation epics often rename ""Scope"", and the run fails `artifact_contract`.",https://github.com/fullsend-ai/epic-creator/issues/129
+2026-12-10,epic-creator,issue,opened_external,128,astefanutti,"CLAUDE.md describes a Jira write path that does not exist and misstates the real-tier key ranges and schema list",https://github.com/fullsend-ai/epic-creator/issues/128
+2026-12-10,epic-creator,issue,opened_external,127,astefanutti,"Review prompt: Criterion 4 gives contradictory verdicts for an Investigation dependency that is not a real gate",https://github.com/fullsend-ai/epic-creator/issues/127
+2026-12-10,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-10,epic-creator,pr,reviewed_external,119,astefanutti,"fix(#118): cross-check epic files against the Epic List",https://github.com/fullsend-ai/epic-creator/pull/119
+2026-12-10,epic-creator,pr,reviewed_external,112,astefanutti,"fix(#110): clear stale epic files before re-decomposing",https://github.com/fullsend-ai/epic-creator/pull/112
+2026-12-10,epic-creator,pr,reviewed_external,89,MichaelYochpaz,"fix(#85): stop, verify and seal before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/89
+2026-12-10,epic-creator,pr,reviewed_external,89,MichaelYochpaz,"fix(#85): stop, verify and seal before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/89
+2026-12-10,epic-creator,pr,reviewed_external,89,ravelley,"fix(#85): stop, verify and seal before the pipeline declares DONE",https://github.com/fullsend-ai/epic-creator/pull/89
+2026-12-10,epic-creator,pr,reviewed_external,78,astefanutti,"docs(CLAUDE.md): correct the Jira write path, key ranges, schema list",https://github.com/fullsend-ai/epic-creator/pull/78
+2026-12-10,epic-creator,pr,reviewed_external,78,astefanutti,"docs(CLAUDE.md): correct the Jira write path, key ranges, schema list",https://github.com/fullsend-ai/epic-creator/pull/78
+2026-12-10,epic-creator,pr,reviewed_external,78,astefanutti,"docs(CLAUDE.md): correct the Jira write path, key ranges, schema list",https://github.com/fullsend-ai/epic-creator/pull/78
+2026-12-10,epic-creator,pr,reviewed_external,78,astefanutti,"docs(CLAUDE.md): correct the Jira write path, key ranges, schema list",https://github.com/fullsend-ai/epic-creator/pull/78
+2026-12-10,epic-creator,pr,reviewed_external,77,astefanutti,"fix: resolve the review prompt's contradictory gated_by rules",https://github.com/fullsend-ai/epic-creator/pull/77
+2026-12-10,epic-creator,pr,reviewed_external,77,astefanutti,"fix: resolve the review prompt's contradictory gated_by rules",https://github.com/fullsend-ai/epic-creator/pull/77
+2026-12-10,epic-creator,pr,reviewed_external,77,astefanutti,"fix: resolve the review prompt's contradictory gated_by rules",https://github.com/fullsend-ai/epic-creator/pull/77
+2026-12-10,epic-creator,pr,reviewed_external,77,astefanutti,"fix: resolve the review prompt's contradictory gated_by rules",https://github.com/fullsend-ai/epic-creator/pull/77
+2026-12-10,test-creator,issue,opened_external,115,fege,"In-sandbox Jira access is curl-only, so `fetch_issue.py` fails and runs pass only when the agent improvises",https://github.com/fullsend-ai/test-creator/issues/115
+2026-12-10,test-creator,issue,closed_via_pr_external,115,fege,"In-sandbox Jira access is curl-only, so `fetch_issue.py` fails and runs pass only when the agent improvises",https://github.com/fullsend-ai/test-creator/issues/115
+2026-12-10,test-creator,pr,reviewed_external,116,fege,"fix(test-plan): bind the jira profile via a local provider",https://github.com/fullsend-ai/test-creator/pull/116
+2026-12-10,agents,issue,opened_external,2435,jflowers,"Authorize scripts/post-code-test.sh SIGPIPE-control padding change (PR #2434)",https://github.com/fullsend-ai/agents/issues/2435
+2026-12-10,agents,issue,opened_external,2431,jflowers,"Update stale risk-tier1.sh comment references in risk-score.sh and risk-score-test.sh",https://github.com/fullsend-ai/agents/issues/2431
+2026-12-10,agents,issue,opened_external,2427,csoceanu,"Triage comments link cross-repository PRs/issues to the current repository",https://github.com/fullsend-ai/agents/issues/2427
+2026-12-10,agents,issue,opened_external,2423,jflowers,"risk-score-test.sh: scope the ""No pre-rounding"" test comment to the bare band functions",https://github.com/fullsend-ai/agents/issues/2423
+2026-12-10,agents,issue,opened_external,2422,jflowers,"compose-subagent-prompt.sh: diagnostics interpolate raw untrusted values around sanitized ones (SH-010)",https://github.com/fullsend-ai/agents/issues/2422
+2026-12-10,agents,issue,opened_external,2421,jflowers,"compose-subagent-prompt.sh: failed output writes still report success (probe truncates destination; final cat/mv unchecked before exit 0)",https://github.com/fullsend-ai/agents/issues/2421
+2026-12-10,agents,issue,opened_external,2420,jflowers,"compose-subagent-prompt.sh: challenger prompt hard-codes pr-diff.txt instead of reading sections.diff_path",https://github.com/fullsend-ai/agents/issues/2420
+2026-12-10,agents,issue,opened_external,2419,jflowers,"compose-subagent-prompt.sh: malformed manifest types accepted rather than rejected (personas substring match; pr and sections fields unchecked)",https://github.com/fullsend-ai/agents/issues/2419
+2026-12-10,agents,issue,opened_external,2418,jflowers,"compose-subagent-prompt.sh: agent validation checks file existence only, not roster membership or charset",https://github.com/fullsend-ai/agents/issues/2418
+2026-12-10,agents,issue,opened_external,2417,jflowers,"compose-subagent-prompt.sh: per-cell jq calls reparsing the manifest make renderer cost quadratic in file count",https://github.com/fullsend-ai/agents/issues/2417
+2026-12-10,agents,issue,opened_external,2416,jflowers,"compose-subagent-prompt.sh: predictable .tmp sidecar for prompt delivery (umask-readable; symlink followed before rename)",https://github.com/fullsend-ai/agents/issues/2416
+2026-12-10,agents,issue,opened_external,2415,jflowers,"compose-subagent-prompt.sh: findings_to_challenge per-entry bound can fail a within-budget batch and skip adjudication",https://github.com/fullsend-ai/agents/issues/2415
+2026-12-10,agents,issue,opened_external,2414,jflowers,"compose-subagent-prompt.sh: excerpt cap unit mismatch can disable security triage (>2,000-char reject vs caller line cap)",https://github.com/fullsend-ai/agents/issues/2414
+2026-12-10,agents,issue,opened_external,2413,jflowers,"pr-review step 4 passes the composed prompt as `prompt`; legacy Codex V1 spawn_agent needs `message`",https://github.com/fullsend-ai/agents/issues/2413
+2026-12-10,agents,issue,opened_external,2412,jflowers,"compose-subagent-prompt.sh: cross_repo_context missing from composer schema while SKILL.md 3d directs supplying it",https://github.com/fullsend-ai/agents/issues/2412
+2026-12-10,agents,issue,closed_via_pr_external,1752,jflowers,"CI should block harness changes on fullsend lint SeverityError",https://github.com/fullsend-ai/agents/issues/1752
+2026-12-10,agents,pr,reviewed_external,2426,amastbau,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-10,agents,pr,reviewed_external,2426,amastbau,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-10,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-10,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-10,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-10,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,agents,pr,reviewed_external,2379,jflowers,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-10,org,issue,opened_external,129,gwenneg,"Triage request: gwenneg",https://github.com/fullsend-ai/org/issues/129
+2026-12-10,org,issue,opened_external,128,andrewevansrh,"Write request: andrewevansrh",https://github.com/fullsend-ai/org/issues/128
+2026-12-10,org,issue,closed_via_pr_external,129,gwenneg,"Triage request: gwenneg",https://github.com/fullsend-ai/org/issues/129
+2026-12-10,org,issue,closed_other_external,128,andrewevansrh,"Write request: andrewevansrh",https://github.com/fullsend-ai/org/issues/128

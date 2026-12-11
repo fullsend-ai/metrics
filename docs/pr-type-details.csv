@@ -2914,3 +2914,26 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-09,agents,2378,fix(#2350): stage Jira components in pre-triage for the skill,fix,core,2350,ifireball,https://github.com/fullsend-ai/agents/pull/2378
 2026-12-09,agents,2325,"fix(#2321): merge review thread pages through stdin, not jq argv",fix,external,2321,durandom,https://github.com/fullsend-ai/agents/pull/2325
 2026-12-09,agents,2313,refactor(#1804): extract risk-scoring arithmetic into risk-score.sh,other,,,,https://github.com/fullsend-ai/agents/pull/2313
+2026-12-10,fullsend,10312,ci(#10309): retry Cloudflare preview-mint deploy on API errors,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10312
+2026-12-10,fullsend,10311,fix(#10310): end behaviour waits at once on an exhausted org quota,fix,core,10310,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10311
+2026-12-10,fullsend,10286,fix(#10285): exit 12 when Jira refuses issues get or list-components,fix,external,10285,csoceanu,https://github.com/fullsend-ai/fullsend/pull/10286
+2026-12-10,fullsend,10284,feat(#10200): warn when GitLab control runner tags are a subset of agent tags,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10284
+2026-12-10,fullsend,10257,docs(#9726): correct the GitLab default clone depth in control job comments,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10257
+2026-12-10,fullsend,10248,feat(#10187): expose issue context and exact-title duplicate lookup,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10248
+2026-12-10,fullsend,10241,perf(#10213): check bot fix cap before dispatching GitLab fix,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10241
+2026-12-10,fullsend,10240,fix(#10211): converge existing runner VMs when setup.sh is re-run,fix,core,10211,ggallen,https://github.com/fullsend-ai/fullsend/pull/10240
+2026-12-10,fullsend,10237,fix(#10208): give sandbox create its own deadline,fix,core,10208,ggallen,https://github.com/fullsend-ai/fullsend/pull/10237
+2026-12-10,fullsend,10230,fix(#10218): stop retrying expected 404s in GitLab identity pin,fix,core,10218,ggallen,https://github.com/fullsend-ai/fullsend/pull/10230
+2026-12-10,fullsend,10229,fix(#10209): skip 10 s stop timeout in gitlab-runner-vm cleanup,fix,core,10209,ggallen,https://github.com/fullsend-ai/fullsend/pull/10229
+2026-12-10,fullsend,10205,fix(#10202): keep recently used runner images on GitLab runner VMs,fix,core,10202,ggallen,https://github.com/fullsend-ai/fullsend/pull/10205
+2026-12-10,fullsend,10203,docs(#10199): keep control_runner_tags off the sandbox runner tag,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10203
+2026-12-10,fullsend,10153,feat(#8723)!: flag non-path values in path-typed harness fields,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10153
+2026-12-10,fullsend,10082,fix(#5705): add structural JSON sanitizer primitives,fix,bot,5705,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-10,fullsend,9967,fix(deps): update module github.com/charmbracelet/lipgloss to v1.1.1,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9967
+2026-12-10,fullsend,9953,chore(deps): update ubi10 base images,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9953
+2026-12-10,fullsend,9924,chore(deps): update actions/create-github-app-token action to v3.4.0,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9924
+2026-12-10,fullsend,9918,docs(jira-poll): say what changes when an adopter upgrades the poller,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-10,fullsend,9917,ci(jira-poll): add a full-size batch check for the GitHub hand-off,ci,,,,https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-10,fullsend,9900,chore(deps): update dependency sigstore/cosign to v3.1.6,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9900
+2026-12-10,agents,2425,refactor(#2315)!: post triage comments through the fullsend CLI,other,,,,https://github.com/fullsend-ai/agents/pull/2425
+2026-12-10,agents,2320,ci(harness): block harness changes on fullsend lint errors,ci,,,,https://github.com/fullsend-ai/agents/pull/2320

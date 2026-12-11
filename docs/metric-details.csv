@@ -22444,3 +22444,149 @@ date,repo,type,event,number,title,url
 2026-12-09,org,issue,closed,121,"Add fullsend-ai/mlflow-assessments to the inference gateway allowlist",https://github.com/fullsend-ai/org/issues/121
 2026-12-09,org,issue,closed,118,"Maintainer nomination: csoceanu",https://github.com/fullsend-ai/org/issues/118
 2026-12-09,orgpulse,pr,merged,26,"feat(aisdlc): add RFE journey dashboard",https://github.com/fullsend-ai/orgpulse/pull/26
+2026-12-10,fullsend,pr,opened,10325,"fix(#10324): mark a fresh-repo github 404 during setup as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10325
+2026-12-10,fullsend,pr,opened,10317,"fix(#10206): retry gh's DNS lookup failure in GitHub pre-flight",https://github.com/fullsend-ai/fullsend/pull/10317
+2026-12-10,fullsend,pr,opened,10315,"ci(#10304): run the GitHub emulator on 9443 behind NAT from 443",https://github.com/fullsend-ai/fullsend/pull/10315
+2026-12-10,fullsend,pr,opened,10314,"docs(#10306): archive September roadmap and point roadmap page to board",https://github.com/fullsend-ai/fullsend/pull/10314
+2026-12-10,fullsend,pr,opened,10313,"ci(#10308): stop retrying rate-limited cloudflared quick tunnels",https://github.com/fullsend-ai/fullsend/pull/10313
+2026-12-10,fullsend,pr,opened,10312,"ci(#10309): retry Cloudflare preview-mint deploy on API errors",https://github.com/fullsend-ai/fullsend/pull/10312
+2026-12-10,fullsend,pr,opened,10311,"fix(#10310): end behaviour waits at once on an exhausted org quota",https://github.com/fullsend-ai/fullsend/pull/10311
+2026-12-10,fullsend,pr,opened,10305,"feat(#9534): filter Jira transitions by issue type",https://github.com/fullsend-ai/fullsend/pull/10305
+2026-12-10,fullsend,pr,opened,10303,"chore(deps): update docker.io/library/ubuntu:24.04 docker digest to 168a88c",https://github.com/fullsend-ai/fullsend/pull/10303
+2026-12-10,fullsend,pr,opened,10302,"fix(#10298): keep comments and format when install writes repos.yaml",https://github.com/fullsend-ai/fullsend/pull/10302
+2026-12-10,fullsend,pr,opened,10301,"fix(gitlab-runner-vm): remove abandoned image pulls in the Podman prune",https://github.com/fullsend-ai/fullsend/pull/10301
+2026-12-10,fullsend,pr,opened,10300,"feat(gitlab-runner-vm): add a read-only runner health check",https://github.com/fullsend-ai/fullsend/pull/10300
+2026-12-10,fullsend,pr,opened,10299,"fix(#8371): support live approvals in the e2e authorization CLI",https://github.com/fullsend-ai/fullsend/pull/10299
+2026-12-10,fullsend,pr,opened,10297,"fix(#10296): retry Jira cloud-ID lookup and connect failures",https://github.com/fullsend-ai/fullsend/pull/10297
+2026-12-10,fullsend,pr,opened,10295,"fix(#10287): build vendored binary without installer commands",https://github.com/fullsend-ai/fullsend/pull/10295
+2026-12-10,fullsend,pr,opened,10294,"docs(#10292): add meeting host rotation to maintainer duties",https://github.com/fullsend-ai/fullsend/pull/10294
+2026-12-10,fullsend,pr,opened,10291,"feat(#10290): validate an expected Jira site before issues operations",https://github.com/fullsend-ai/fullsend/pull/10291
+2026-12-10,fullsend,pr,opened,10289,"fix(#10287): vendor the fullsend binary gzip-compressed",https://github.com/fullsend-ai/fullsend/pull/10289
+2026-12-10,fullsend,pr,opened,10286,"fix(#10285): exit 12 when Jira refuses issues get or list-components",https://github.com/fullsend-ai/fullsend/pull/10286
+2026-12-10,fullsend,pr,opened,10284,"feat(#10200): warn when GitLab control runner tags are a subset of agent tags",https://github.com/fullsend-ai/fullsend/pull/10284
+2026-12-10,fullsend,pr,merged,10312,"ci(#10309): retry Cloudflare preview-mint deploy on API errors",https://github.com/fullsend-ai/fullsend/pull/10312
+2026-12-10,fullsend,pr,merged,10311,"fix(#10310): end behaviour waits at once on an exhausted org quota",https://github.com/fullsend-ai/fullsend/pull/10311
+2026-12-10,fullsend,pr,merged,10286,"fix(#10285): exit 12 when Jira refuses issues get or list-components",https://github.com/fullsend-ai/fullsend/pull/10286
+2026-12-10,fullsend,pr,merged,10284,"feat(#10200): warn when GitLab control runner tags are a subset of agent tags",https://github.com/fullsend-ai/fullsend/pull/10284
+2026-12-10,fullsend,pr,merged,10257,"docs(#9726): correct the GitLab default clone depth in control job comments",https://github.com/fullsend-ai/fullsend/pull/10257
+2026-12-10,fullsend,pr,merged,10248,"feat(#10187): expose issue context and exact-title duplicate lookup",https://github.com/fullsend-ai/fullsend/pull/10248
+2026-12-10,fullsend,pr,merged,10241,"perf(#10213): check bot fix cap before dispatching GitLab fix",https://github.com/fullsend-ai/fullsend/pull/10241
+2026-12-10,fullsend,pr,merged,10240,"fix(#10211): converge existing runner VMs when setup.sh is re-run",https://github.com/fullsend-ai/fullsend/pull/10240
+2026-12-10,fullsend,pr,merged,10237,"fix(#10208): give sandbox create its own deadline",https://github.com/fullsend-ai/fullsend/pull/10237
+2026-12-10,fullsend,pr,merged,10230,"fix(#10218): stop retrying expected 404s in GitLab identity pin",https://github.com/fullsend-ai/fullsend/pull/10230
+2026-12-10,fullsend,pr,merged,10229,"fix(#10209): skip 10 s stop timeout in gitlab-runner-vm cleanup",https://github.com/fullsend-ai/fullsend/pull/10229
+2026-12-10,fullsend,pr,merged,10205,"fix(#10202): keep recently used runner images on GitLab runner VMs",https://github.com/fullsend-ai/fullsend/pull/10205
+2026-12-10,fullsend,pr,merged,10203,"docs(#10199): keep control_runner_tags off the sandbox runner tag",https://github.com/fullsend-ai/fullsend/pull/10203
+2026-12-10,fullsend,pr,merged,10153,"feat(#8723)!: flag non-path values in path-typed harness fields",https://github.com/fullsend-ai/fullsend/pull/10153
+2026-12-10,fullsend,pr,merged,10082,"fix(#5705): add structural JSON sanitizer primitives",https://github.com/fullsend-ai/fullsend/pull/10082
+2026-12-10,fullsend,pr,merged,9967,"fix(deps): update module github.com/charmbracelet/lipgloss to v1.1.1",https://github.com/fullsend-ai/fullsend/pull/9967
+2026-12-10,fullsend,pr,merged,9953,"chore(deps): update ubi10 base images",https://github.com/fullsend-ai/fullsend/pull/9953
+2026-12-10,fullsend,pr,merged,9924,"chore(deps): update actions/create-github-app-token action to v3.4.0",https://github.com/fullsend-ai/fullsend/pull/9924
+2026-12-10,fullsend,pr,merged,9918,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-12-10,fullsend,pr,merged,9917,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-12-10,fullsend,pr,merged,9900,"chore(deps): update dependency sigstore/cosign to v3.1.6",https://github.com/fullsend-ai/fullsend/pull/9900
+2026-12-10,fullsend,pr,closed,10291,"feat(#10290): validate an expected Jira site before issues operations",https://github.com/fullsend-ai/fullsend/pull/10291
+2026-12-10,fullsend,pr,closed,10289,"fix(#10287): vendor the fullsend binary gzip-compressed",https://github.com/fullsend-ai/fullsend/pull/10289
+2026-12-10,fullsend,pr,closed,10204,"feat(#10201): skip sandbox setup in prepare.sh for control-plane jobs",https://github.com/fullsend-ai/fullsend/pull/10204
+2026-12-10,fullsend,issue,opened,10324,"behaviour: mark a GitHub 404 from git data or secrets during setup of a fresh pool repo as infrastructure",https://github.com/fullsend-ai/fullsend/issues/10324
+2026-12-10,fullsend,issue,opened,10323,"fix(runtime): OpenCode runtime, CI and docs follow-ups from #8852",https://github.com/fullsend-ai/fullsend/issues/10323
+2026-12-10,fullsend,issue,opened,10322,"test(runtime): OpenCode test hygiene follow-ups from #8852",https://github.com/fullsend-ai/fullsend/issues/10322
+2026-12-10,fullsend,issue,opened,10321,"ADR-0101: GitLab installer credential needs a registry-contract extension for Maintainer-level access",https://github.com/fullsend-ai/fullsend/issues/10321
+2026-12-10,fullsend,issue,opened,10320,"ADR-0101: installer/read needs workflow/event binding and an accurate fork-exclusion statement",https://github.com/fullsend-ai/fullsend/issues/10320
+2026-12-10,fullsend,issue,opened,10319,"ADR-0101: ""Workflows: read"" is not a valid GitHub App permission for installer/read",https://github.com/fullsend-ai/fullsend/issues/10319
+2026-12-10,fullsend,issue,opened,10318,"ci(sandbox): prune run-scoped merge-queue image tags",https://github.com/fullsend-ai/fullsend/issues/10318
+2026-12-10,fullsend,issue,opened,10316,"statuscomment: include trigger attribution in agent start and completion status comments",https://github.com/fullsend-ai/fullsend/issues/10316
+2026-12-10,fullsend,issue,opened,10310,"behaviour: end a workflow-run wait at once when the pool org's quota is exhausted, instead of hitting the 45-minute suite timeout",https://github.com/fullsend-ai/fullsend/issues/10310
+2026-12-10,fullsend,issue,opened,10309,"behaviour/playback: retry the Cloudflare preview-mint deploy on API errors such as [code: 10013]",https://github.com/fullsend-ai/fullsend/issues/10309
+2026-12-10,fullsend,issue,opened,10308,"behaviour: stop retrying a Cloudflare quick tunnel on rate limit 1015 and classify it as infrastructure",https://github.com/fullsend-ai/fullsend/issues/10308
+2026-12-10,fullsend,issue,opened,10307,"Onboarding: require only the repository name and derive inference WIF settings",https://github.com/fullsend-ai/fullsend/issues/10307
+2026-12-10,fullsend,issue,opened,10306,"Archive the September roadmap and point its current URL to the project board",https://github.com/fullsend-ai/fullsend/issues/10306
+2026-12-10,fullsend,issue,opened,10304,"behaviour-github-emulator: run the emulator on 9443 behind NAT and move to the github-emulator release with the port fixes",https://github.com/fullsend-ai/fullsend/issues/10304
+2026-12-10,fullsend,issue,opened,10298,"repos install: keep comments and format when it writes repos.yaml",https://github.com/fullsend-ai/fullsend/issues/10298
+2026-12-10,fullsend,issue,opened,10296,"jira client: one dropped connection fails the whole run (cloud-ID discovery not retried, comment POST lost)",https://github.com/fullsend-ai/fullsend/issues/10296
+2026-12-10,fullsend,issue,opened,10292,"MAINTAINERS.md does not mention the meeting host rotation",https://github.com/fullsend-ai/fullsend/issues/10292
+2026-12-10,fullsend,issue,opened,10290,"issues: validate the expected Jira site before performing operations",https://github.com/fullsend-ai/fullsend/issues/10290
+2026-12-10,fullsend,issue,opened,10288,"Add a PR-time size budget check for the vendored linux/amd64 binary so growth fails before the merge queue",https://github.com/fullsend-ai/fullsend/issues/10288
+2026-12-10,fullsend,issue,opened,10287,"Vendored fullsend binary upload must not depend on the GitHub blob API size ceiling (regression of #7581)",https://github.com/fullsend-ai/fullsend/issues/10287
+2026-12-10,fullsend,issue,opened,10285,"issues: return exit code 12 for Jira read permission denials",https://github.com/fullsend-ai/fullsend/issues/10285
+2026-12-10,fullsend,issue,opened,10283,"gitlab: consider pulling archive of fullsend config from main branch",https://github.com/fullsend-ai/fullsend/issues/10283
+2026-12-10,fullsend,issue,closed,10318,"ci(sandbox): prune run-scoped merge-queue image tags",https://github.com/fullsend-ai/fullsend/issues/10318
+2026-12-10,fullsend,issue,closed,10309,"behaviour/playback: retry the Cloudflare preview-mint deploy on API errors such as [code: 10013]",https://github.com/fullsend-ai/fullsend/issues/10309
+2026-12-10,fullsend,issue,closed,10290,"issues: validate the expected Jira site before performing operations",https://github.com/fullsend-ai/fullsend/issues/10290
+2026-12-10,fullsend,issue,closed,10285,"issues: return exit code 12 for Jira read permission denials",https://github.com/fullsend-ai/fullsend/issues/10285
+2026-12-10,fullsend,issue,closed,10218,"gitlab scaffold: pin-ci-job-identity.sh retries expected 404s (~13 s on every job)",https://github.com/fullsend-ai/fullsend/issues/10218
+2026-12-10,fullsend,issue,closed,10213,"fix routing: check the bot iteration cap before dispatching a fix pipeline",https://github.com/fullsend-ai/fullsend/issues/10213
+2026-12-10,fullsend,issue,closed,10211,"gitlab-runner-vm: existing VMs drift from current setup (executor timeouts, os-update drain fix, shutdown_timeout); re-running setup.sh should converge them",https://github.com/fullsend-ai/fullsend/issues/10211
+2026-12-10,fullsend,issue,closed,10209,"gitlab-runner-vm: every job's container stop waits the full 10 s timeout (PID 1 is `sleep infinity`)",https://github.com/fullsend-ai/fullsend/issues/10209
+2026-12-10,fullsend,issue,closed,10208,"sandbox: first create attempt is always killed at timeout+10s, and the retry then fails with ""already exists""",https://github.com/fullsend-ai/fullsend/issues/10208
+2026-12-10,fullsend,issue,closed,10202,"gitlab-runner-vm: the job's runner image is pruned after every job, so each job re-pulls ~2 GB; keep recently used release images",https://github.com/fullsend-ai/fullsend/issues/10202
+2026-12-10,fullsend,issue,closed,10201,"gitlab-runner-vm: skip or refuse sandbox setup in prepare.sh for non-agent jobs",https://github.com/fullsend-ai/fullsend/issues/10201
+2026-12-10,fullsend,issue,closed,10200,"repos: warn when gitlab.control_runner_tags overlaps agent_runner_tags",https://github.com/fullsend-ai/fullsend/issues/10200
+2026-12-10,fullsend,issue,closed,10199,"docs(gitlab): say control_runner_tags must not use the sandbox runner tag",https://github.com/fullsend-ai/fullsend/issues/10199
+2026-12-10,fullsend,issue,closed,10191,"harness: base-inherited field-type findings fail consumer lint even when overridden",https://github.com/fullsend-ai/fullsend/issues/10191
+2026-12-10,fullsend,issue,closed,10187,"issues: expose the context and duplicate lookup needed by Jira retro",https://github.com/fullsend-ai/fullsend/issues/10187
+2026-12-10,fullsend,issue,closed,10184,"`fullsend run` never prints the field-type diagnostic when file validation rejects a command-shaped `pre_script`",https://github.com/fullsend-ai/fullsend/issues/10184
+2026-12-10,fullsend,issue,closed,10177,"harness: fieldTypePathUnshaped flags conforming values — spaced host paths and pinned URLs",https://github.com/fullsend-ai/fullsend/issues/10177
+2026-12-10,fullsend,issue,closed,10152,"Control job templates state wrong GitLab default clone depth (20 for projects created on 14.7+, not 50)",https://github.com/fullsend-ai/fullsend/issues/10152
+2026-12-10,fullsend,issue,closed,5705,"Output sanitizer should validate JSON structural integrity after redaction",https://github.com/fullsend-ai/fullsend/issues/5705
+2026-12-10,rfe-creator,pr,opened,350,"fix: version-aware selection of the architecture context corpus",https://github.com/fullsend-ai/rfe-creator/pull/350
+2026-12-10,rfe-creator,pr,merged,349,"fix: fetch context dependencies into a per-run temp dir (#334)",https://github.com/fullsend-ai/rfe-creator/pull/349
+2026-12-10,rfe-creator,pr,merged,337,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-10,rfe-creator,issue,closed,334,"pre-script leaves nested Git checkouts under .context/, which fullsend 0.58.0 rejects before upload",https://github.com/fullsend-ai/rfe-creator/issues/334
+2026-12-10,rfe-creator,issue,closed,333,"rfe-creator.yaml in the working directory sets the default type and the project for interactive runs",https://github.com/fullsend-ai/rfe-creator/issues/333
+2026-12-10,github-emulator,pr,opened,153,"fix(#152): forward 127.0.0.1 too when CI_STACK_LISTEN_PORT differs",https://github.com/fullsend-ai/github-emulator/pull/153
+2026-12-10,github-emulator,pr,opened,151,"feat(#150): listen on CI_STACK_LISTEN_PORT and NAT CI_STACK_PORT to it",https://github.com/fullsend-ai/github-emulator/pull/151
+2026-12-10,github-emulator,pr,merged,151,"feat(#150): listen on CI_STACK_LISTEN_PORT and NAT CI_STACK_PORT to it",https://github.com/fullsend-ai/github-emulator/pull/151
+2026-12-10,github-emulator,pr,merged,147,"fix(#146): detect and retry when another process holds the port",https://github.com/fullsend-ai/github-emulator/pull/147
+2026-12-10,github-emulator,issue,opened,152,"ci-stack.sh: forward 127.0.0.1 too when CI_STACK_LISTEN_PORT differs, since curl resolves *.localhost to loopback",https://github.com/fullsend-ai/github-emulator/issues/152
+2026-12-10,github-emulator,issue,opened,150,"ci-stack.sh: listen on another port and NAT 443 to it, so a process holding 443 can't stop the start",https://github.com/fullsend-ai/github-emulator/issues/150
+2026-12-10,github-emulator,issue,closed,150,"ci-stack.sh: listen on another port and NAT 443 to it, so a process holding 443 can't stop the start",https://github.com/fullsend-ai/github-emulator/issues/150
+2026-12-10,github-emulator,issue,closed,146,"Emulator exits at startup when port 443 is already in use on the CI runner",https://github.com/fullsend-ai/github-emulator/issues/146
+2026-12-10,strat-creator,pr,opened,162,"fix: rank a bare rhoai-X.Y GA corpus above its -ea.N siblings",https://github.com/fullsend-ai/strat-creator/pull/162
+2026-12-10,epic-creator,pr,opened,131,"fix: version-aware selection of the architecture context corpus",https://github.com/fullsend-ai/epic-creator/pull/131
+2026-12-10,epic-creator,pr,opened,130,"fix(#85): wave completion by agent process exit (SubagentStop receipts + timeout) — competes with #89",https://github.com/fullsend-ai/epic-creator/pull/130
+2026-12-10,epic-creator,pr,opened,126,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-10,epic-creator,issue,opened,129,"Step 8b names the epic body sections only loosely. With Claude Opus, docs and Investigation epics often rename ""Scope"", and the run fails `artifact_contract`.",https://github.com/fullsend-ai/epic-creator/issues/129
+2026-12-10,epic-creator,issue,opened,128,"CLAUDE.md describes a Jira write path that does not exist and misstates the real-tier key ranges and schema list",https://github.com/fullsend-ai/epic-creator/issues/128
+2026-12-10,epic-creator,issue,opened,127,"Review prompt: Criterion 4 gives contradictory verdicts for an Investigation dependency that is not a real gate",https://github.com/fullsend-ai/epic-creator/issues/127
+2026-12-10,test-creator,pr,opened,116,"fix(test-plan): bind the jira profile via a local provider",https://github.com/fullsend-ai/test-creator/pull/116
+2026-12-10,test-creator,pr,merged,116,"fix(test-plan): bind the jira profile via a local provider",https://github.com/fullsend-ai/test-creator/pull/116
+2026-12-10,test-creator,issue,opened,115,"In-sandbox Jira access is curl-only, so `fetch_issue.py` fails and runs pass only when the agent improvises",https://github.com/fullsend-ai/test-creator/issues/115
+2026-12-10,test-creator,issue,closed,115,"In-sandbox Jira access is curl-only, so `fetch_issue.py` fails and runs pass only when the agent improvises",https://github.com/fullsend-ai/test-creator/issues/115
+2026-12-10,agents,pr,opened,2434,"test(scripts): make the head -1 SIGPIPE control deterministic",https://github.com/fullsend-ai/agents/pull/2434
+2026-12-10,agents,pr,opened,2428,"fix(#2427): have triage qualify cross-repository references",https://github.com/fullsend-ai/agents/pull/2428
+2026-12-10,agents,pr,opened,2426,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-10,agents,pr,opened,2425,"refactor(#2315)!: post triage comments through the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2425
+2026-12-10,agents,pr,opened,2411,"refactor(pr-review): extract sub-agent spawn-prompt assembly into compose-subagent-prompt.sh",https://github.com/fullsend-ai/agents/pull/2411
+2026-12-10,agents,pr,merged,2425,"refactor(#2315)!: post triage comments through the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2425
+2026-12-10,agents,pr,merged,2320,"ci(harness): block harness changes on fullsend lint errors",https://github.com/fullsend-ai/agents/pull/2320
+2026-12-10,agents,issue,opened,2435,"Authorize scripts/post-code-test.sh SIGPIPE-control padding change (PR #2434)",https://github.com/fullsend-ai/agents/issues/2435
+2026-12-10,agents,issue,opened,2433,"Instruct review correctness persona to check GitHub Actions active-run probes for self-matching deadlocks and workflow_dispatch branch semantics",https://github.com/fullsend-ai/agents/issues/2433
+2026-12-10,agents,issue,opened,2432,"Support CODE_DEFAULT_CLOSES_ISSUE in code harness and strip or rewrite closing directives from agent commit messages",https://github.com/fullsend-ai/agents/issues/2432
+2026-12-10,agents,issue,opened,2431,"Update stale risk-tier1.sh comment references in risk-score.sh and risk-score-test.sh",https://github.com/fullsend-ai/agents/issues/2431
+2026-12-10,agents,issue,opened,2430,"Correctness review subagent: detect vacuous assertions, unobservable test clauses, and pseudo-idempotency in pure-function tests",https://github.com/fullsend-ai/agents/issues/2430
+2026-12-10,agents,issue,opened,2429,"Add catastrophic backtracking (ReDoS) and regex complexity checks to review agent personas",https://github.com/fullsend-ai/agents/issues/2429
+2026-12-10,agents,issue,opened,2427,"Triage comments link cross-repository PRs/issues to the current repository",https://github.com/fullsend-ai/agents/issues/2427
+2026-12-10,agents,issue,opened,2424,"Fix agent must process every actionable finding from the review payload, not only findings with inline threads",https://github.com/fullsend-ai/agents/issues/2424
+2026-12-10,agents,issue,opened,2423,"risk-score-test.sh: scope the ""No pre-rounding"" test comment to the bare band functions",https://github.com/fullsend-ai/agents/issues/2423
+2026-12-10,agents,issue,opened,2422,"compose-subagent-prompt.sh: diagnostics interpolate raw untrusted values around sanitized ones (SH-010)",https://github.com/fullsend-ai/agents/issues/2422
+2026-12-10,agents,issue,opened,2421,"compose-subagent-prompt.sh: failed output writes still report success (probe truncates destination; final cat/mv unchecked before exit 0)",https://github.com/fullsend-ai/agents/issues/2421
+2026-12-10,agents,issue,opened,2420,"compose-subagent-prompt.sh: challenger prompt hard-codes pr-diff.txt instead of reading sections.diff_path",https://github.com/fullsend-ai/agents/issues/2420
+2026-12-10,agents,issue,opened,2419,"compose-subagent-prompt.sh: malformed manifest types accepted rather than rejected (personas substring match; pr and sections fields unchecked)",https://github.com/fullsend-ai/agents/issues/2419
+2026-12-10,agents,issue,opened,2418,"compose-subagent-prompt.sh: agent validation checks file existence only, not roster membership or charset",https://github.com/fullsend-ai/agents/issues/2418
+2026-12-10,agents,issue,opened,2417,"compose-subagent-prompt.sh: per-cell jq calls reparsing the manifest make renderer cost quadratic in file count",https://github.com/fullsend-ai/agents/issues/2417
+2026-12-10,agents,issue,opened,2416,"compose-subagent-prompt.sh: predictable .tmp sidecar for prompt delivery (umask-readable; symlink followed before rename)",https://github.com/fullsend-ai/agents/issues/2416
+2026-12-10,agents,issue,opened,2415,"compose-subagent-prompt.sh: findings_to_challenge per-entry bound can fail a within-budget batch and skip adjudication",https://github.com/fullsend-ai/agents/issues/2415
+2026-12-10,agents,issue,opened,2414,"compose-subagent-prompt.sh: excerpt cap unit mismatch can disable security triage (>2,000-char reject vs caller line cap)",https://github.com/fullsend-ai/agents/issues/2414
+2026-12-10,agents,issue,opened,2413,"pr-review step 4 passes the composed prompt as `prompt`; legacy Codex V1 spawn_agent needs `message`",https://github.com/fullsend-ai/agents/issues/2413
+2026-12-10,agents,issue,opened,2412,"compose-subagent-prompt.sh: cross_repo_context missing from composer schema while SKILL.md 3d directs supplying it",https://github.com/fullsend-ai/agents/issues/2412
+2026-12-10,agents,issue,closed,1752,"CI should block harness changes on fullsend lint SeverityError",https://github.com/fullsend-ai/agents/issues/1752
+2026-12-10,org,pr,opened,130,"chore(#129): add gwenneg to fullsend-triagers team",https://github.com/fullsend-ai/org/pull/130
+2026-12-10,org,pr,merged,130,"chore(#129): add gwenneg to fullsend-triagers team",https://github.com/fullsend-ai/org/pull/130
+2026-12-10,org,issue,opened,129,"Triage request: gwenneg",https://github.com/fullsend-ai/org/issues/129
+2026-12-10,org,issue,opened,128,"Write request: andrewevansrh",https://github.com/fullsend-ai/org/issues/128
+2026-12-10,org,issue,closed,129,"Triage request: gwenneg",https://github.com/fullsend-ai/org/issues/129
+2026-12-10,org,issue,closed,128,"Write request: andrewevansrh",https://github.com/fullsend-ai/org/issues/128
+2026-12-10,orgpulse,pr,opened,27,"fix(ui): improve federated dashboard layout",https://github.com/fullsend-ai/orgpulse/pull/27
+2026-12-10,pi-vulnerability-management-workbench,issue,opened,60,"Go modules have no ecosystem driver",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/60
+2026-12-10,architecture-context-agent,pr,opened,6,"docs: helper symlinks removed from the data repository",https://github.com/fullsend-ai/architecture-context-agent/pull/6
