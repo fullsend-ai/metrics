@@ -2937,3 +2937,25 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-10,fullsend,9900,chore(deps): update dependency sigstore/cosign to v3.1.6,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9900
 2026-12-10,agents,2425,refactor(#2315)!: post triage comments through the fullsend CLI,other,,,,https://github.com/fullsend-ai/agents/pull/2425
 2026-12-10,agents,2320,ci(harness): block harness changes on fullsend lint errors,ci,,,,https://github.com/fullsend-ai/agents/pull/2320
+2026-12-11,fullsend,10350,"fix(#10346): retry the fork request on 403 ""already being forked""",fix,core,10346,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10350
+2026-12-11,fullsend,10336,ci(#10334): classify sandbox DNS pre-flight failure as infrastructure,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10336
+2026-12-11,fullsend,10325,fix(#10324): mark a fresh-repo github 404 during setup as infrastructure,fix,core,10324,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10325
+2026-12-11,fullsend,10317,fix(#10206): retry gh's DNS lookup failure in GitHub pre-flight,fix,bot,10206,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10317
+2026-12-11,fullsend,10315,ci(#10304): run the GitHub emulator on 9443 behind NAT from 443,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10315
+2026-12-11,fullsend,10313,ci(#10308): stop retrying rate-limited cloudflared quick tunnels,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10313
+2026-12-11,fullsend,10295,fix(#10287): build vendored binary without installer commands,fix,bot,10287,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10295
+2026-12-11,fullsend,10238,perf(#10219): upload harness skills as one archive,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10238
+2026-12-11,fullsend,10236,perf(#10225): label runner builds/cache once instead of :z per job,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10236
+2026-12-11,fullsend,10235,perf(#10227): tear the GitLab runner gateway down once per job,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10235
+2026-12-11,fullsend,10234,perf(#10226): cache gateway provenance results by image digest,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10234
+2026-12-11,fullsend,10233,fix(#10214): bound the agents ref lookup and resolve it without the REST API rate limit,fix,core,10214,ggallen,https://github.com/fullsend-ai/fullsend/pull/10233
+2026-12-11,fullsend,10232,perf(#10228): stage gitlab-runner-vm build scripts in one podman exec,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10232
+2026-12-11,fullsend,9978,feat(jirapoll): make the backfill window's length a setting,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-11,fullsend,9963,"chore: describe the <details> layout, not its producer",chore,,,,https://github.com/fullsend-ai/fullsend/pull/9963
+2026-12-11,fullsend,9339,fix(behaviourtest): guard the gateway API-key secret write by lease,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9339
+2026-12-11,fullsend,9307,fix(harness)!: resolve URL-fetched api_servers[].script at its source,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/9307
+2026-12-11,agents,2398,fix(#2372): round Tier 2 per-file averages half-up before banding,fix,external,2372,jflowers,https://github.com/fullsend-ai/agents/pull/2398
+2026-12-11,agents,2279,fix(#2278)!: stop telling Jira users to type a command,fix,external,2278,dhshah13,https://github.com/fullsend-ai/agents/pull/2279
+2026-12-11,agents,2258,fix(#2257): don't stop a label-started Jira code run for the removed label,fix,external,2257,dhshah13,https://github.com/fullsend-ai/agents/pull/2258
+2026-12-11,agents,2177,fix(#2176): keep GitLab REPO setup lines past the SSRF hook,fix,external,2176,gklein,https://github.com/fullsend-ai/agents/pull/2177
+2026-12-11,agents,2126,feat(#1927): apply PR template guidance in HTML comments for code and fix agents,feat,,,,https://github.com/fullsend-ai/agents/pull/2126
