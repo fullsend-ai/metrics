@@ -2959,3 +2959,45 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-11,agents,2258,fix(#2257): don't stop a label-started Jira code run for the removed label,fix,external,2257,dhshah13,https://github.com/fullsend-ai/agents/pull/2258
 2026-12-11,agents,2177,fix(#2176): keep GitLab REPO setup lines past the SSRF hook,fix,external,2176,gklein,https://github.com/fullsend-ai/agents/pull/2177
 2026-12-11,agents,2126,feat(#1927): apply PR template guidance in HTML comments for code and fix agents,feat,,,,https://github.com/fullsend-ai/agents/pull/2126
+2026-12-12,fullsend,10425,"feat(#10223): add Kerberos headers, JDK/Maven, ruff, mypy to code image",feat,,,,https://github.com/fullsend-ai/fullsend/pull/10425
+2026-12-12,fullsend,10416,refactor(#9746): add a GitHub record dispatcher for the Jira poller,other,,,,https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,10415,test(jirapoll): add a behaviour scenario for the per-cycle dispatch limit,test,,,,https://github.com/fullsend-ai/fullsend/pull/10415
+2026-12-12,fullsend,10412,perf(#10215): order image layers and publish zstd layers,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10412
+2026-12-12,fullsend,10402,perf(#10219): batch sandbox bootstrap uploads and skip gzip for binary,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10402
+2026-12-12,fullsend,10401,fix(#9231): deny session-scheduling tools in every Claude run,fix,bot,9231,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10401
+2026-12-12,fullsend,10400,fix(#9529): warn when GitLab control runner tags are unset,fix,external,9529,nellyc,https://github.com/fullsend-ai/fullsend/pull/10400
+2026-12-12,fullsend,10398,feat(#10364): retain recently used images from operator-listed repos,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10398
+2026-12-12,fullsend,10396,feat(#10220): log per-phase executor timings on GitLab runner VMs,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10396
+2026-12-12,fullsend,10391,feat(run)!: check the kill switch in fullsend run,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10391
+2026-12-12,fullsend,10390,feat(jirapoll)!: set the poller limits on connections.jira,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10390
+2026-12-12,fullsend,10389,test(#10375): skip Vault scenarios when the quick-tunnel service is down,test,,,,https://github.com/fullsend-ai/fullsend/pull/10389
+2026-12-12,fullsend,10365,ci(#10339): budget 100m behaviour jobs with a 3000s attempt-1 cap,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10365
+2026-12-12,fullsend,10361,docs(#9556): cover URL-fetched harnesses in the api_servers script docs,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10361
+2026-12-12,fullsend,10342,fix(gitlab-runner-vm): keep recently used sandbox images on runner VMs,fix,external,10348,tpouyer,https://github.com/fullsend-ai/fullsend/pull/10342
+2026-12-12,fullsend,10341,chore(#10340): record mint 401 reasons and bot-actor HTTP statuses,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10341
+2026-12-12,fullsend,10338,fix(#10337): stop quick-tunnel wait when cloudflared gets no tunnel ID,fix,core,10337,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10338
+2026-12-12,fullsend,10335,ci(#10333): retry transient 403 on GitHub release downloads,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10335
+2026-12-12,fullsend,10332,fix(jirapoll): use the config defaults in New() and say served in the no-match warning,fix,external,10327,dhshah13,https://github.com/fullsend-ai/fullsend/pull/10332
+2026-12-12,fullsend,10314,docs(#10306): archive September roadmap and point roadmap page to board,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10314
+2026-12-12,fullsend,10305,feat(#9534): filter Jira transitions by issue type,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10305
+2026-12-12,fullsend,10303,chore(deps): update docker.io/library/ubuntu:24.04 docker digest to 168a88c,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10303
+2026-12-12,fullsend,10301,fix(gitlab-runner-vm): remove abandoned image pulls in the Podman prune,fix,external,10347,tpouyer,https://github.com/fullsend-ai/fullsend/pull/10301
+2026-12-12,fullsend,10300,feat(gitlab-runner-vm): add a read-only runner health check,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10300
+2026-12-12,fullsend,10297,fix(#10296): retry Jira cloud-ID lookup and connect failures,fix,core,10296,ggallen,https://github.com/fullsend-ai/fullsend/pull/10297
+2026-12-12,fullsend,10254,docs(#9818): generate platform compatibility matrix from behaviour tests,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10254
+2026-12-12,fullsend,10247,feat(#10186): add issues get-fields and set-fields for Jira,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10247
+2026-12-12,fullsend,10239,perf(#10212): stagger GitLab poll schedule minutes per project,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10239
+2026-12-12,fullsend,10197,fix(#10196): cache verified release tags and report GitHub lookup failures,fix,core,10196,ggallen,https://github.com/fullsend-ai/fullsend/pull/10197
+2026-12-12,fullsend,10190,fix(#9274): retry OIDC token refresh on transient endpoint errors,fix,bot,9274,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10190
+2026-12-12,fullsend,10179,perf(#10174): skip CLI install for never-routed GitLab webhook events,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10179
+2026-12-12,fullsend,10095,feat(jira)!: stop starting agents from comments on Jira,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-12,fullsend,10088,docs(ADR-0101): apply repos.yaml on merge under a mint installer role,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10088
+2026-12-12,fullsend,10084,fix(#5705): mask private-key blocks that span JSON members or records,fix,bot,5705,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10084
+2026-12-12,fullsend,10070,fix(#9860)!: forward Jira credentials to forge-originated retro,fix,external,9860,andrewevansrh,https://github.com/fullsend-ai/fullsend/pull/10070
+2026-12-12,fullsend,10020,feat(jira)!: remove the request label when a Jira run starts,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10020
+2026-12-12,fullsend,8852,feat(#7824)!: add OpenCode sandbox hook adapter,feat,,,,https://github.com/fullsend-ai/fullsend/pull/8852
+2026-12-12,agents,2450,fix(#2437): ask for the ready-for-triage label on Jira split sub-issues,fix,external,2437,dhshah13,https://github.com/fullsend-ai/agents/pull/2450
+2026-12-12,agents,2449,test(#2446): run both overlay tests through the shared case loop,test,,,,https://github.com/fullsend-ai/agents/pull/2449
+2026-12-12,agents,2411,refactor(pr-review): extract sub-agent spawn-prompt assembly into compose-subagent-prompt.sh,other,,,,https://github.com/fullsend-ai/agents/pull/2411
+2026-12-12,agents,2376,perf(#2373): stage pr-review sub-agent prompts as files,perf,,,,https://github.com/fullsend-ai/agents/pull/2376
+2026-12-12,agents,2375,fix(#2374): disallow wake-up and scheduling tools in agent definitions,fix,core,2374,ggallen,https://github.com/fullsend-ai/agents/pull/2375

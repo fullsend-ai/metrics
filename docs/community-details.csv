@@ -6454,3 +6454,102 @@ date,repo,type,event,number,actor,title,url
 2026-12-11,agents,pr,reviewed_external,2037,jflowers,"fix(gitlab)!: post triage and prioritize results as new notes",https://github.com/fullsend-ai/agents/pull/2037
 2026-12-11,org,issue,opened_external,137,jwm4,"Decide whether teams need a GitHub team maintainer list, and who should be on it",https://github.com/fullsend-ai/org/issues/137
 2026-12-11,org,issue,opened_external,131,ianw,"Write request: ianw",https://github.com/fullsend-ai/org/issues/131
+2026-12-12,coverport,issue,closed_other_external,201,psturc,"Bump the CLI and e2e toolchain to Go 1.27.4",https://github.com/fullsend-ai/coverport/issues/201
+2026-12-12,coverport,pr,reviewed_external,191,psturc,"chore(deps): bump golang.org/x/net from 0.38.0 to 0.55.0 in /cli",https://github.com/fullsend-ai/coverport/pull/191
+2026-12-12,fullsend,issue,opened_external,10393,dhshah13,"kill_switch does not stop a GitHub run that is already dispatched",https://github.com/fullsend-ai/fullsend/issues/10393
+2026-12-12,fullsend,issue,opened_external,10392,dhshah13,"Jira tests: build the label-added test events from a normative example",https://github.com/fullsend-ai/fullsend/issues/10392
+2026-12-12,fullsend,issue,closed_via_pr_external,10349,tpouyer,"gitlab-runner-vm: add a read-only health check for runner VMs",https://github.com/fullsend-ai/fullsend/issues/10349
+2026-12-12,fullsend,issue,closed_via_pr_external,10348,tpouyer,"gitlab-runner-vm: the agent sandbox image is pruned after every job, so sandbox creation re-pulls ~5 GB and outlasts the ready timeout",https://github.com/fullsend-ai/fullsend/issues/10348
+2026-12-12,fullsend,issue,closed_via_pr_external,10347,tpouyer,"gitlab-runner-vm: abandoned image pulls in /var/tmp fill the disk; nothing removes them until reboot",https://github.com/fullsend-ai/fullsend/issues/10347
+2026-12-12,fullsend,issue,closed_via_pr_external,10327,dhshah13,"jirapoll: use the config defaults in New() and say served in the no-match warning",https://github.com/fullsend-ai/fullsend/issues/10327
+2026-12-12,fullsend,issue,closed_via_pr_external,10195,dhshah13,"Jira poller: add a behaviour scenario for the per-cycle limit",https://github.com/fullsend-ai/fullsend/issues/10195
+2026-12-12,fullsend,issue,closed_via_pr_external,10192,dhshah13,"Jira poller: a connections.jira configuration can't set the per-cycle limit or the backfill window",https://github.com/fullsend-ai/fullsend/issues/10192
+2026-12-12,fullsend,issue,closed_other_external,10185,dhshah13,"Jira poller: make the test and doc changes from the ADR 0085 PR reviews",https://github.com/fullsend-ai/fullsend/issues/10185
+2026-12-12,fullsend,issue,closed_via_pr_external,10094,dhshah13,"Jira: comments no longer start agents (ADR 0096)",https://github.com/fullsend-ai/fullsend/issues/10094
+2026-12-12,fullsend,issue,closed_via_pr_external,10019,dhshah13,"Jira: remove the label that started a run when the run starts (ADR 0096)",https://github.com/fullsend-ai/fullsend/issues/10019
+2026-12-12,fullsend,issue,closed_via_pr_external,9818,jasonawant,"docs: Generate platform compatibility matrix on fullsend.sh directly from behavior tests",https://github.com/fullsend-ai/fullsend/issues/9818
+2026-12-12,fullsend,issue,closed_other_external,9556,tpouyer,"harness: tests and doc tidy-ups for URL-fetched api_servers[].script",https://github.com/fullsend-ai/fullsend/issues/9556
+2026-12-12,fullsend,issue,closed_via_pr_external,9529,nellyc,"scaffold: GitLab upgrade drops runner tags from dispatcher and poller jobs",https://github.com/fullsend-ai/fullsend/issues/9529
+2026-12-12,fullsend,issue,closed_via_pr_external,7824,yvonnedevlinrh,"feat(runtime/opencode): implement hook adapter plugin for sandbox security enforcement",https://github.com/fullsend-ai/fullsend/issues/7824
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10426,jflowers,"feat(jira)!: remove the label of a refused Jira request",https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10416,jflowers,"refactor(#9746): add a GitHub record dispatcher for the Jira poller",https://github.com/fullsend-ai/fullsend/pull/10416
+2026-12-12,fullsend,pr,reviewed_external,10415,jflowers,"test(jirapoll): add a behaviour scenario for the per-cycle dispatch limit",https://github.com/fullsend-ai/fullsend/pull/10415
+2026-12-12,fullsend,pr,reviewed_external,10415,jflowers,"test(jirapoll): add a behaviour scenario for the per-cycle dispatch limit",https://github.com/fullsend-ai/fullsend/pull/10415
+2026-12-12,fullsend,pr,reviewed_external,10415,jflowers,"test(jirapoll): add a behaviour scenario for the per-cycle dispatch limit",https://github.com/fullsend-ai/fullsend/pull/10415
+2026-12-12,fullsend,pr,reviewed_external,10415,jflowers,"test(jirapoll): add a behaviour scenario for the per-cycle dispatch limit",https://github.com/fullsend-ai/fullsend/pull/10415
+2026-12-12,fullsend,pr,reviewed_external,10415,jflowers,"test(jirapoll): add a behaviour scenario for the per-cycle dispatch limit",https://github.com/fullsend-ai/fullsend/pull/10415
+2026-12-12,fullsend,pr,reviewed_external,10415,jflowers,"test(jirapoll): add a behaviour scenario for the per-cycle dispatch limit",https://github.com/fullsend-ai/fullsend/pull/10415
+2026-12-12,fullsend,pr,reviewed_external,10411,dhshah13,"docs(#10406): describe the cycle-time-limit failure in the Jira guide",https://github.com/fullsend-ai/fullsend/pull/10411
+2026-12-12,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-12,fullsend,pr,reviewed_external,10391,jflowers,"feat(run)!: check the kill switch in fullsend run",https://github.com/fullsend-ai/fullsend/pull/10391
+2026-12-12,fullsend,pr,reviewed_external,10391,jflowers,"feat(run)!: check the kill switch in fullsend run",https://github.com/fullsend-ai/fullsend/pull/10391
+2026-12-12,fullsend,pr,reviewed_external,10391,jflowers,"feat(run)!: check the kill switch in fullsend run",https://github.com/fullsend-ai/fullsend/pull/10391
+2026-12-12,fullsend,pr,reviewed_external,10391,jflowers,"feat(run)!: check the kill switch in fullsend run",https://github.com/fullsend-ai/fullsend/pull/10391
+2026-12-12,fullsend,pr,reviewed_external,10391,jflowers,"feat(run)!: check the kill switch in fullsend run",https://github.com/fullsend-ai/fullsend/pull/10391
+2026-12-12,fullsend,pr,reviewed_external,10391,jflowers,"feat(run)!: check the kill switch in fullsend run",https://github.com/fullsend-ai/fullsend/pull/10391
+2026-12-12,fullsend,pr,reviewed_external,10391,jflowers,"feat(run)!: check the kill switch in fullsend run",https://github.com/fullsend-ai/fullsend/pull/10391
+2026-12-12,fullsend,pr,reviewed_external,10390,jflowers,"feat(jirapoll)!: set the poller limits on connections.jira",https://github.com/fullsend-ai/fullsend/pull/10390
+2026-12-12,fullsend,pr,reviewed_external,10390,jflowers,"feat(jirapoll)!: set the poller limits on connections.jira",https://github.com/fullsend-ai/fullsend/pull/10390
+2026-12-12,fullsend,pr,reviewed_external,10390,jflowers,"feat(jirapoll)!: set the poller limits on connections.jira",https://github.com/fullsend-ai/fullsend/pull/10390
+2026-12-12,fullsend,pr,reviewed_external,10390,jflowers,"feat(jirapoll)!: set the poller limits on connections.jira",https://github.com/fullsend-ai/fullsend/pull/10390
+2026-12-12,fullsend,pr,reviewed_external,10390,jflowers,"feat(jirapoll)!: set the poller limits on connections.jira",https://github.com/fullsend-ai/fullsend/pull/10390
+2026-12-12,fullsend,pr,reviewed_external,10390,jflowers,"feat(jirapoll)!: set the poller limits on connections.jira",https://github.com/fullsend-ai/fullsend/pull/10390
+2026-12-12,fullsend,pr,reviewed_external,10390,jflowers,"feat(jirapoll)!: set the poller limits on connections.jira",https://github.com/fullsend-ai/fullsend/pull/10390
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-12,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-12,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-12,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-12,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-12,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-12,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-12,fullsend,pr,reviewed_external,10095,jflowers,"feat(jira)!: stop starting agents from comments on Jira",https://github.com/fullsend-ai/fullsend/pull/10095
+2026-12-12,fullsend,pr,reviewed_external,10088,gwenneg,"docs(ADR-0101): apply repos.yaml on merge under a mint installer role",https://github.com/fullsend-ai/fullsend/pull/10088
+2026-12-12,epic-creator,pr,reviewed_external,84,Benkapner,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-12,agents,issue,opened_external,2452,jflowers,"compose-subagent-prompt-test.sh: remove unused helpers compose_fail, make_manifest, make_manifest_raw",https://github.com/fullsend-ai/agents/issues/2452
+2026-12-12,agents,issue,closed_via_pr_external,2446,dhshah13,"triggertest: run both overlay tests through the shared case loop",https://github.com/fullsend-ai/agents/issues/2446
+2026-12-12,agents,issue,closed_via_pr_external,2437,dhshah13,"Jira: a split's sub-issues are not triaged on their own, and the split comment does not say so",https://github.com/fullsend-ai/agents/issues/2437
+2026-12-12,agents,issue,closed_via_pr_external,1805,jflowers,"review: extract sub-agent spawn-prompt assembly into compose-subagent-prompt.sh",https://github.com/fullsend-ai/agents/issues/1805
+2026-12-12,agents,pr,reviewed_external,2450,jflowers,"fix(#2437): ask for the ready-for-triage label on Jira split sub-issues",https://github.com/fullsend-ai/agents/pull/2450
+2026-12-12,agents,pr,reviewed_external,2449,jflowers,"test(#2446): run both overlay tests through the shared case loop",https://github.com/fullsend-ai/agents/pull/2449
+2026-12-12,agents,pr,reviewed_external,2449,jflowers,"test(#2446): run both overlay tests through the shared case loop",https://github.com/fullsend-ai/agents/pull/2449
+2026-12-12,agents,pr,reviewed_external,2411,dhshah13,"refactor(pr-review): extract sub-agent spawn-prompt assembly into compose-subagent-prompt.sh",https://github.com/fullsend-ai/agents/pull/2411
