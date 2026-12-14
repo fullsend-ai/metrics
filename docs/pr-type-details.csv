@@ -3001,3 +3001,21 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-12,agents,2411,refactor(pr-review): extract sub-agent spawn-prompt assembly into compose-subagent-prompt.sh,other,,,,https://github.com/fullsend-ai/agents/pull/2411
 2026-12-12,agents,2376,perf(#2373): stage pr-review sub-agent prompts as files,perf,,,,https://github.com/fullsend-ai/agents/pull/2376
 2026-12-12,agents,2375,fix(#2374): disallow wake-up and scheduling tools in agent definitions,fix,core,2374,ggallen,https://github.com/fullsend-ai/agents/pull/2375
+2026-12-13,fullsend,10456,fix(#10455): disambiguate Jira custom fields by explicit type,fix,external,10455,csoceanu,https://github.com/fullsend-ai/fullsend/pull/10456
+2026-12-13,fullsend,10454,chore(#10452): expose repo commands to Pi via .pi/prompts,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10454
+2026-12-13,fullsend,10450,fix(#10448): log unexpected GitLab inline-discussion fallback errors,fix,external,10448,gklein,https://github.com/fullsend-ai/fullsend/pull/10450
+2026-12-13,fullsend,10447,ci(mint): declare prod deployment environment,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10447
+2026-12-13,fullsend,10446,docs(#7402): document silent-fallback error swallowing,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10446
+2026-12-13,fullsend,10440,docs(#10439): point GitLab runner hub links at fullsend-ai,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10440
+2026-12-13,fullsend,10438,fix(#10437): make runner systemd units world-readable,fix,core,10437,ggallen,https://github.com/fullsend-ai/fullsend/pull/10438
+2026-12-13,fullsend,10433,feat(#10186): add GitLab backend for issues get-fields and set-fields,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10433
+2026-12-13,fullsend,10432,feat(#10186): add GitHub backend for issues get-fields and set-fields,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10432
+2026-12-13,fullsend,10431,chore(deps): update dependency go to v1.27.5,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10431
+2026-12-13,fullsend,10427,fix(#10395): confirm Jira writes after a post-send failure,fix,core,10395,ggallen,https://github.com/fullsend-ai/fullsend/pull/10427
+2026-12-13,fullsend,10418,feat(#2711): retry GitLab agent pipelines that fail before the job runs,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10418
+2026-12-13,fullsend,10328,fix(#10244)!: run the lease ownership check under the step's context,fix,external,10244,tpouyer,https://github.com/fullsend-ai/fullsend/pull/10328
+2026-12-13,fullsend,10115,feat(jira): add grant and service-account commands for the Jira gateway,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-13,fullsend,10106,chore(runner-vm): add virtctl secret-store maintenance tools,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10106
+2026-12-13,fullsend,8717,chore(deps): update dependency @anthropic-ai/claude-code to v2.1.346,chore,,,,https://github.com/fullsend-ai/fullsend/pull/8717
+2026-12-13,agents,2458,fix(post-code): keep PR title within gitlint title-max-length,fix,external,2457,gklein,https://github.com/fullsend-ai/agents/pull/2458
+2026-12-13,agents,2428,fix(#2427): have triage qualify cross-repository references,fix,external,2427,csoceanu,https://github.com/fullsend-ai/agents/pull/2428

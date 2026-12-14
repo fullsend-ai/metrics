@@ -22892,3 +22892,125 @@ date,repo,type,event,number,title,url
 2026-12-12,agents,issue,closed,1805,"review: extract sub-agent spawn-prompt assembly into compose-subagent-prompt.sh",https://github.com/fullsend-ai/agents/issues/1805
 2026-12-12,react-shopping-cart,pr,opened,148,"chore: initialize fullsend per-repo installation",https://github.com/fullsend-ai/react-shopping-cart/pull/148
 2026-12-12,orgpulse,pr,merged,28,"feat(federation): bootstrap gateway session early",https://github.com/fullsend-ai/orgpulse/pull/28
+2026-12-13,coverport,pr,merged,208,"chore(deps): bump github.com/go-openapi/swag/yamlutils from 0.25.4 to 0.27.1 in /cli",https://github.com/fullsend-ai/coverport/pull/208
+2026-12-13,coverport,pr,merged,207,"chore(deps): bump oras.land/oras-go/v2 from 2.6.0 to 2.7.1 in /cli",https://github.com/fullsend-ai/coverport/pull/207
+2026-12-13,coverport,pr,merged,205,"chore(deps): bump actions/setup-go from 6.5.0 to 7.1.0",https://github.com/fullsend-ai/coverport/pull/205
+2026-12-13,coverport,pr,merged,204,"chore(deps): bump the actions-minor-patch group with 2 updates",https://github.com/fullsend-ai/coverport/pull/204
+2026-12-13,coverport,pr,merged,203,"chore(deps): update base64 requirement from 0.22 to 0.23 in /instrumentation/rust",https://github.com/fullsend-ai/coverport/pull/203
+2026-12-13,coverport,pr,merged,185,"chore(deps): bump actions/setup-python from 5.6.0 to 7.1.0",https://github.com/fullsend-ai/coverport/pull/185
+2026-12-13,coverport,pr,merged,136,"chore(deps): bump actions/checkout from 6.1.0 to 7.0.1",https://github.com/fullsend-ai/coverport/pull/136
+2026-12-13,coverport,pr,closed,182,"ci(e2e): fix E2E on ubuntu-26.04 runners",https://github.com/fullsend-ai/coverport/pull/182
+2026-12-13,coverport,pr,closed,181,"chore(deps): update actions/setup-python action to v7",https://github.com/fullsend-ai/coverport/pull/181
+2026-12-13,coverport,pr,closed,176,"fix(deps): update rust crate base64 to 0.23",https://github.com/fullsend-ai/coverport/pull/176
+2026-12-13,coverport,pr,closed,175,"chore(deps): update registry.access.redhat.com/ubi9/go-toolset docker tag to v9.9-1794518352",https://github.com/fullsend-ai/coverport/pull/175
+2026-12-13,coverport,pr,closed,174,"chore(deps): update fullsend-ai/fullsend action to v0.55.0",https://github.com/fullsend-ai/coverport/pull/174
+2026-12-13,coverport,pr,closed,173,"chore(deps): update dependency golangci/golangci-lint to v2.15.0",https://github.com/fullsend-ai/coverport/pull/173
+2026-12-13,coverport,pr,closed,169,"chore(deps): update module golang.org/x/text to v0.41.0 [security]",https://github.com/fullsend-ai/coverport/pull/169
+2026-12-13,coverport,pr,closed,168,"chore(deps): update module golang.org/x/sys to v0.44.0 [security]",https://github.com/fullsend-ai/coverport/pull/168
+2026-12-13,coverport,pr,closed,167,"chore(deps): update module golang.org/x/net to v0.62.0 [security]",https://github.com/fullsend-ai/coverport/pull/167
+2026-12-13,coverport,pr,closed,166,"fix(deps): update module oras.land/oras-go/v2 to v2.6.2 [security]",https://github.com/fullsend-ai/coverport/pull/166
+2026-12-13,coverport,pr,closed,128,"chore(deps): update actions/setup-go action to v7",https://github.com/fullsend-ai/coverport/pull/128
+2026-12-13,coverport,pr,closed,125,"ci(#108): drop Dependabot gomod scope in favor of MintMaker",https://github.com/fullsend-ai/coverport/pull/125
+2026-12-13,coverport,pr,closed,124,"ci(#103): add Renovate rule blocking invalid gopkg.in major bumps",https://github.com/fullsend-ai/coverport/pull/124
+2026-12-13,coverport,pr,closed,93,"chore(deps): update dependency go to 1.27",https://github.com/fullsend-ai/coverport/pull/93
+2026-12-13,coverport,pr,closed,87,"fix(deps): update kubernetes monorepo to v0.37.2",https://github.com/fullsend-ai/coverport/pull/87
+2026-12-13,coverport,pr,closed,79,"chore(deps): update actions/checkout action to v7",https://github.com/fullsend-ai/coverport/pull/79
+2026-12-13,coverport,pr,closed,76,"chore(deps): update codecov/codecov-action action to v7",https://github.com/fullsend-ai/coverport/pull/76
+2026-12-13,coverport,pr,closed,35,"chore(deps): update konflux references",https://github.com/fullsend-ai/coverport/pull/35
+2026-12-13,coverport,issue,opened,209,"Replace stale @konflux-ci/konflux-devprod-team in CODEOWNERS after the transfer to fullsend-ai",https://github.com/fullsend-ai/coverport/issues/209
+2026-12-13,coverport,issue,closed,172,"Enable MintMaker automerge for patch-level indirect dependency bumps",https://github.com/fullsend-ai/coverport/issues/172
+2026-12-13,coverport,issue,closed,171,"Add toolchain directive to cli/go.mod to prevent bot-driven Go version bumps",https://github.com/fullsend-ai/coverport/issues/171
+2026-12-13,coverport,issue,closed,170,"Add Renovate Go version constraint to prevent go directive bumps",https://github.com/fullsend-ai/coverport/issues/170
+2026-12-13,coverport,issue,closed,103,"Add Renovate packageRules to prevent structurally invalid gopkg.in major version update PRs",https://github.com/fullsend-ai/coverport/issues/103
+2026-12-13,fullsend,pr,opened,10458,"feat(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-13,fullsend,pr,opened,10456,"fix(#10455): disambiguate Jira custom fields by explicit type",https://github.com/fullsend-ai/fullsend/pull/10456
+2026-12-13,fullsend,pr,opened,10457,"test(#10453): remove legacy org-lock bridge from live GitHub drivers",https://github.com/fullsend-ai/fullsend/pull/10457
+2026-12-13,fullsend,pr,opened,10454,"chore(#10452): expose repo commands to Pi via .pi/prompts",https://github.com/fullsend-ai/fullsend/pull/10454
+2026-12-13,fullsend,pr,opened,10450,"fix(#10448): log unexpected GitLab inline-discussion fallback errors",https://github.com/fullsend-ai/fullsend/pull/10450
+2026-12-13,fullsend,pr,opened,10449,"fix(#10448): log unexpected errors before GitLab note fallback",https://github.com/fullsend-ai/fullsend/pull/10449
+2026-12-13,fullsend,pr,opened,10447,"ci(mint): declare prod deployment environment",https://github.com/fullsend-ai/fullsend/pull/10447
+2026-12-13,fullsend,pr,opened,10446,"docs(#7402): document silent-fallback error swallowing",https://github.com/fullsend-ai/fullsend/pull/10446
+2026-12-13,fullsend,pr,opened,10442,"feat(#10441): add --from-url to the single-issue issues commands",https://github.com/fullsend-ai/fullsend/pull/10442
+2026-12-13,fullsend,pr,opened,10440,"docs(#10439): point GitLab runner hub links at fullsend-ai",https://github.com/fullsend-ai/fullsend/pull/10440
+2026-12-13,fullsend,pr,opened,10438,"fix(#10437): make runner systemd units world-readable",https://github.com/fullsend-ai/fullsend/pull/10438
+2026-12-13,fullsend,pr,opened,10436,"docs(#839): document single-file lint and type-check commands",https://github.com/fullsend-ai/fullsend/pull/10436
+2026-12-13,fullsend,pr,opened,10435,"chore: expand .gitignore with missing patterns (#841)",https://github.com/fullsend-ai/fullsend/pull/10435
+2026-12-13,fullsend,pr,opened,10433,"feat(#10186): add GitLab backend for issues get-fields and set-fields",https://github.com/fullsend-ai/fullsend/pull/10433
+2026-12-13,fullsend,pr,opened,10432,"feat(#10186): add GitHub backend for issues get-fields and set-fields",https://github.com/fullsend-ai/fullsend/pull/10432
+2026-12-13,fullsend,pr,opened,10431,"chore(deps): update dependency go to v1.27.5",https://github.com/fullsend-ai/fullsend/pull/10431
+2026-12-13,fullsend,pr,opened,10430,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-13,fullsend,pr,merged,10456,"fix(#10455): disambiguate Jira custom fields by explicit type",https://github.com/fullsend-ai/fullsend/pull/10456
+2026-12-13,fullsend,pr,merged,10454,"chore(#10452): expose repo commands to Pi via .pi/prompts",https://github.com/fullsend-ai/fullsend/pull/10454
+2026-12-13,fullsend,pr,merged,10450,"fix(#10448): log unexpected GitLab inline-discussion fallback errors",https://github.com/fullsend-ai/fullsend/pull/10450
+2026-12-13,fullsend,pr,merged,10447,"ci(mint): declare prod deployment environment",https://github.com/fullsend-ai/fullsend/pull/10447
+2026-12-13,fullsend,pr,merged,10446,"docs(#7402): document silent-fallback error swallowing",https://github.com/fullsend-ai/fullsend/pull/10446
+2026-12-13,fullsend,pr,merged,10440,"docs(#10439): point GitLab runner hub links at fullsend-ai",https://github.com/fullsend-ai/fullsend/pull/10440
+2026-12-13,fullsend,pr,merged,10438,"fix(#10437): make runner systemd units world-readable",https://github.com/fullsend-ai/fullsend/pull/10438
+2026-12-13,fullsend,pr,merged,10433,"feat(#10186): add GitLab backend for issues get-fields and set-fields",https://github.com/fullsend-ai/fullsend/pull/10433
+2026-12-13,fullsend,pr,merged,10432,"feat(#10186): add GitHub backend for issues get-fields and set-fields",https://github.com/fullsend-ai/fullsend/pull/10432
+2026-12-13,fullsend,pr,merged,10431,"chore(deps): update dependency go to v1.27.5",https://github.com/fullsend-ai/fullsend/pull/10431
+2026-12-13,fullsend,pr,merged,10427,"fix(#10395): confirm Jira writes after a post-send failure",https://github.com/fullsend-ai/fullsend/pull/10427
+2026-12-13,fullsend,pr,merged,10418,"feat(#2711): retry GitLab agent pipelines that fail before the job runs",https://github.com/fullsend-ai/fullsend/pull/10418
+2026-12-13,fullsend,pr,merged,10328,"fix(#10244)!: run the lease ownership check under the step's context",https://github.com/fullsend-ai/fullsend/pull/10328
+2026-12-13,fullsend,pr,merged,10115,"feat(jira): add grant and service-account commands for the Jira gateway",https://github.com/fullsend-ai/fullsend/pull/10115
+2026-12-13,fullsend,pr,merged,10106,"chore(runner-vm): add virtctl secret-store maintenance tools",https://github.com/fullsend-ai/fullsend/pull/10106
+2026-12-13,fullsend,pr,merged,8717,"chore(deps): update dependency @anthropic-ai/claude-code to v2.1.346",https://github.com/fullsend-ai/fullsend/pull/8717
+2026-12-13,fullsend,pr,closed,9405,"feat(#6864): behaviour tests on single-org ephemeral repos + lock pool (ADR 0163/0164)",https://github.com/fullsend-ai/fullsend/pull/9405
+2026-12-13,fullsend,pr,closed,6875,"ci(#6864): use ephemeral repo slots for behaviour tests",https://github.com/fullsend-ai/fullsend/pull/6875
+2026-12-13,fullsend,issue,opened,10455,"issues: use explicit types to disambiguate Jira custom-field names",https://github.com/fullsend-ai/fullsend/issues/10455
+2026-12-13,fullsend,issue,opened,10453,"test(behaviour): remove legacy org-lock compatibility bridge from live GitHub drivers",https://github.com/fullsend-ai/fullsend/issues/10453
+2026-12-13,fullsend,issue,opened,10452,"feat: make repository slash commands available in Pi",https://github.com/fullsend-ai/fullsend/issues/10452
+2026-12-13,fullsend,issue,opened,10451,"The preferred-marker path hinges on the agentName comparison here and the reviewMarker constant. Review-order tests duplicate the marker literal instead of sharing the constant, and the wiring has...",https://github.com/fullsend-ai/fullsend/issues/10451
+2026-12-13,fullsend,issue,opened,10448,"fix(gitlab): postInlineComments silently drops non-transient unexpected errors before note fallback",https://github.com/fullsend-ai/fullsend/issues/10448
+2026-12-13,fullsend,issue,opened,10445,"Enable automatic PROD promotion after the manual cutover",https://github.com/fullsend-ai/fullsend/issues/10445
+2026-12-13,fullsend,issue,opened,10444,"Provision the temporary GCP-backed pre-prod mint",https://github.com/fullsend-ai/fullsend/issues/10444
+2026-12-13,fullsend,issue,opened,10443,"Declare the prod GitHub Environment in a separate safe-settings PR",https://github.com/fullsend-ai/fullsend/issues/10443
+2026-12-13,fullsend,issue,opened,10441,"issues: add --from-url with configured-instance validation",https://github.com/fullsend-ai/fullsend/issues/10441
+2026-12-13,fullsend,issue,opened,10439,"docs(gitlab): runner hub links point to a GitLab.com project that doesn't exist",https://github.com/fullsend-ai/fullsend/issues/10439
+2026-12-13,fullsend,issue,opened,10437,"gitlab-runner-vm: setup.sh writes root-only systemd unit files under the inherited umask 077",https://github.com/fullsend-ai/fullsend/issues/10437
+2026-12-13,fullsend,issue,opened,10434,"CEL route notice should identify when the skip came from the repo's agents[].trigger, not the harness",https://github.com/fullsend-ai/fullsend/issues/10434
+2026-12-13,fullsend,issue,opened,10429,"GitLab poller: accept run-status markers only from fullsend identities",https://github.com/fullsend-ai/fullsend/issues/10429
+2026-12-13,fullsend,issue,opened,10428,"jiramock: apply label edits so tests can check an issue's labels",https://github.com/fullsend-ai/fullsend/issues/10428
+2026-12-13,fullsend,issue,closed,10455,"issues: use explicit types to disambiguate Jira custom-field names",https://github.com/fullsend-ai/fullsend/issues/10455
+2026-12-13,fullsend,issue,closed,10452,"feat: make repository slash commands available in Pi",https://github.com/fullsend-ai/fullsend/issues/10452
+2026-12-13,fullsend,issue,closed,10448,"fix(gitlab): postInlineComments silently drops non-transient unexpected errors before note fallback",https://github.com/fullsend-ai/fullsend/issues/10448
+2026-12-13,fullsend,issue,closed,10443,"Declare the prod GitHub Environment in a separate safe-settings PR",https://github.com/fullsend-ai/fullsend/issues/10443
+2026-12-13,fullsend,issue,closed,10439,"docs(gitlab): runner hub links point to a GitLab.com project that doesn't exist",https://github.com/fullsend-ai/fullsend/issues/10439
+2026-12-13,fullsend,issue,closed,10437,"gitlab-runner-vm: setup.sh writes root-only systemd unit files under the inherited umask 077",https://github.com/fullsend-ai/fullsend/issues/10437
+2026-12-13,fullsend,issue,closed,10395,"jira client: retry writes that may already have been applied (comment, transition, issue creation) without duplicating them",https://github.com/fullsend-ai/fullsend/issues/10395
+2026-12-13,fullsend,issue,closed,10363,"ADR 0101 L160: ""The mint cannot see these settings"" is imprecise about environment protection",https://github.com/fullsend-ai/fullsend/issues/10363
+2026-12-13,fullsend,issue,closed,10278,"Guide promises a missing merge",https://github.com/fullsend-ai/fullsend/issues/10278
+2026-12-13,fullsend,issue,closed,10277,"Overlapping runs stamp one run's result with another's status",https://github.com/fullsend-ai/fullsend/issues/10277
+2026-12-13,fullsend,issue,closed,10276,"Gitlab completion can time out",https://github.com/fullsend-ai/fullsend/issues/10276
+2026-12-13,fullsend,issue,closed,10275,"Jira tags results it never updates",https://github.com/fullsend-ai/fullsend/issues/10275
+2026-12-13,fullsend,issue,closed,10273,"Folding unverified on gitlab and jira",https://github.com/fullsend-ai/fullsend/issues/10273
+2026-12-13,fullsend,issue,closed,10244,"Run the lease ownership check under the step's context",https://github.com/fullsend-ai/fullsend/issues/10244
+2026-12-13,fullsend,issue,closed,10186,"issues: add shared field operations for agent workflows",https://github.com/fullsend-ai/fullsend/issues/10186
+2026-12-13,fullsend,issue,closed,10172,"ADR 0101: cite ADR 0124 where installer/write grants control-plane scopes",https://github.com/fullsend-ai/fullsend/issues/10172
+2026-12-13,fullsend,issue,closed,10171,"ADR 0101: ""It does not make credentials"" conflicts with the repos install trace-signing lifecycle",https://github.com/fullsend-ai/fullsend/issues/10171
+2026-12-13,fullsend,issue,closed,7402,"Codify the silent-fallback error-swallowing anti-pattern in docs/contributing/go-code.md",https://github.com/fullsend-ai/fullsend/issues/7402
+2026-12-13,fullsend,issue,closed,7201,"Generate production App keys and populate the prod environment secrets",https://github.com/fullsend-ai/fullsend/issues/7201
+2026-12-13,fullsend,issue,closed,6864,"ci: migrate behaviour tests to single-org ephemeral repos",https://github.com/fullsend-ai/fullsend/issues/6864
+2026-12-13,fullsend,issue,closed,2711,"gitlab: detect agent pipelines that fail before the job runs, notify, and retry up to twice",https://github.com/fullsend-ai/fullsend/issues/2711
+2026-12-13,fullsend,issue,closed,2511,"Address review findings from ADR-0045 Phase 4 PR 2 (#2447)",https://github.com/fullsend-ai/fullsend/issues/2511
+2026-12-13,fullsend,issue,closed,1626,"Code agent should enforce gitlint title-length limit before pushing",https://github.com/fullsend-ai/fullsend/issues/1626
+2026-12-13,rfe-creator,issue,opened,353,"first_review_expectation: a first-review split later revised passes a `revise` label",https://github.com/fullsend-ai/rfe-creator/issues/353
+2026-12-13,agent-eval-harness,issue,opened,362,"Judge score integrity: rationale cross-check (score_from_rationale) and judge request extra body",https://github.com/fullsend-ai/agent-eval-harness/issues/362
+2026-12-13,agents,pr,opened,2461,"fix(#2460): match GitLab prioritize marker at any line start",https://github.com/fullsend-ai/agents/pull/2461
+2026-12-13,agents,pr,opened,2459,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-13,agents,pr,opened,2458,"fix(post-code): keep PR title within gitlint title-max-length",https://github.com/fullsend-ai/agents/pull/2458
+2026-12-13,agents,pr,merged,2458,"fix(post-code): keep PR title within gitlint title-max-length",https://github.com/fullsend-ai/agents/pull/2458
+2026-12-13,agents,pr,merged,2428,"fix(#2427): have triage qualify cross-repository references",https://github.com/fullsend-ai/agents/pull/2428
+2026-12-13,agents,issue,opened,2460,"Undisclosed GitLab change: agents' `startswith(marker)` lookup no longer finds merged triage/prioritize notes",https://github.com/fullsend-ai/agents/issues/2460
+2026-12-13,agents,issue,opened,2457,"post-code: injected issue scope can push PR title past gitlint title-max-length",https://github.com/fullsend-ai/agents/issues/2457
+2026-12-13,agents,issue,closed,2457,"post-code: injected issue scope can push PR title past gitlint title-max-length",https://github.com/fullsend-ai/agents/issues/2457
+2026-12-13,agents,issue,closed,2427,"Triage comments link cross-repository PRs/issues to the current repository",https://github.com/fullsend-ai/agents/issues/2427
+2026-12-13,agents,issue,closed,1602,"Run the functional-eval contract checks on dummy-playback",https://github.com/fullsend-ai/agents/issues/1602
+2026-12-13,org,pr,opened,139,"feat(inference-gateway): serve the Sol tier, not a pinned version",https://github.com/fullsend-ai/org/pull/139
+2026-12-13,org,pr,merged,139,"feat(inference-gateway): serve the Sol tier, not a pinned version",https://github.com/fullsend-ai/org/pull/139
+2026-12-13,org,issue,opened,138,"Let the inference gateway serve the Sol tier so a model version change needs no gateway deploy",https://github.com/fullsend-ai/org/issues/138
+2026-12-13,org,issue,closed,138,"Let the inference gateway serve the Sol tier so a model version change needs no gateway deploy",https://github.com/fullsend-ai/org/issues/138
+2026-12-13,jira-gateway,pr,merged,5,"fix: Updating the GRANTS_PROPERTY_KEY default",https://github.com/fullsend-ai/jira-gateway/pull/5
+2026-12-13,jira-gateway,pr,merged,4,"feat: read dynamic grants as a map keyed by repository",https://github.com/fullsend-ai/jira-gateway/pull/4
+2026-12-13,jira-gateway,issue,opened,6,"CI vuln job fails: Go 1.27.4 standard-library vulnerabilities, bump to 1.27.5",https://github.com/fullsend-ai/jira-gateway/issues/6
+2026-12-13,jira-gateway,issue,closed,6,"CI vuln job fails: Go 1.27.4 standard-library vulnerabilities, bump to 1.27.5",https://github.com/fullsend-ai/jira-gateway/issues/6
