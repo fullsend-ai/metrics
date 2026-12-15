@@ -6658,3 +6658,321 @@ date,repo,type,event,number,actor,title,url
 2026-12-13,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
 2026-12-13,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
 2026-12-13,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-14,fullsend,issue,opened_external,10503,ianw,"fullsend-control has no :latest tag",https://github.com/fullsend-ai/fullsend/issues/10503
+2026-12-14,fullsend,issue,opened_external,10502,smoparth,"Retro runs after a PR closes even when enabled: false",https://github.com/fullsend-ai/fullsend/issues/10502
+2026-12-14,fullsend,issue,opened_external,10487,jwm4,"docs: role request instructions in LADDER.md do not point to ""Making your case""",https://github.com/fullsend-ai/fullsend/issues/10487
+2026-12-14,fullsend,issue,opened_external,10486,jwm4,"Test fixtures with fake tokens are reported as secrets by gitleaks 7 based pre-commit scanners",https://github.com/fullsend-ai/fullsend/issues/10486
+2026-12-14,fullsend,issue,opened_external,10479,tarun-etikala,"Improve the generated GitHub Actions workflows for per-repo installs",https://github.com/fullsend-ai/fullsend/issues/10479
+2026-12-14,fullsend,issue,opened_external,10478,csoceanu,"issues post-comment: support GitLab merge-request targets",https://github.com/fullsend-ai/fullsend/issues/10478
+2026-12-14,fullsend,issue,opened_external,10477,csoceanu,"issues transition: support GitHub close reasons",https://github.com/fullsend-ai/fullsend/issues/10477
+2026-12-14,fullsend,issue,opened_external,10474,ravelley,"Agent dispatch jobs fail outright when a sandbox cannot resolve api.github.com",https://github.com/fullsend-ai/fullsend/issues/10474
+2026-12-14,fullsend,issue,opened_external,10469,Benkapner,"TEST: dummy issue for fullsend issues move (delete/close after)",https://github.com/fullsend-ai/fullsend/issues/10469
+2026-12-14,fullsend,issue,opened_external,10460,csoceanu,"issues: preserve single-select field validation when migrating Jira Confidence writes to the CLI",https://github.com/fullsend-ai/fullsend/issues/10460
+2026-12-14,fullsend,issue,closed_via_pr_external,10460,csoceanu,"issues: preserve single-select field validation when migrating Jira Confidence writes to the CLI",https://github.com/fullsend-ai/fullsend/issues/10460
+2026-12-14,fullsend,issue,closed_via_pr_external,10441,csoceanu,"issues: add --from-url with configured-instance validation",https://github.com/fullsend-ai/fullsend/issues/10441
+2026-12-14,fullsend,issue,closed_other_external,10090,jwm4,"Track the contributor ladder rework across repositories",https://github.com/fullsend-ai/fullsend/issues/10090
+2026-12-14,fullsend,issue,closed_via_pr_external,9930,ianw,"jira poller: duplicate triage pipelines started",https://github.com/fullsend-ai/fullsend/issues/9930
+2026-12-14,fullsend,issue,closed_via_pr_external,9254,eshulman2,"Support exact native Pi extension tool selections",https://github.com/fullsend-ai/fullsend/issues/9254
+2026-12-14,fullsend,pr,reviewed_external,10489,jwm4,"docs(#10487): point role requests to Making your case",https://github.com/fullsend-ai/fullsend/pull/10489
+2026-12-14,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-14,fullsend,pr,reviewed_external,10476,ravelley,"fix(#10474): replace the sandbox after a DNS pre-flight failure",https://github.com/fullsend-ai/fullsend/pull/10476
+2026-12-14,fullsend,pr,reviewed_external,10470,jflowers,"ci(#545): install only wrangler in the site deploy job",https://github.com/fullsend-ai/fullsend/pull/10470
+2026-12-14,fullsend,pr,reviewed_external,10470,jflowers,"ci(#545): install only wrangler in the site deploy job",https://github.com/fullsend-ai/fullsend/pull/10470
+2026-12-14,fullsend,pr,reviewed_external,10470,jflowers,"ci(#545): install only wrangler in the site deploy job",https://github.com/fullsend-ai/fullsend/pull/10470
+2026-12-14,fullsend,pr,reviewed_external,10470,jflowers,"ci(#545): install only wrangler in the site deploy job",https://github.com/fullsend-ai/fullsend/pull/10470
+2026-12-14,fullsend,pr,reviewed_external,10470,jflowers,"ci(#545): install only wrangler in the site deploy job",https://github.com/fullsend-ai/fullsend/pull/10470
+2026-12-14,fullsend,pr,reviewed_external,10470,jflowers,"ci(#545): install only wrangler in the site deploy job",https://github.com/fullsend-ai/fullsend/pull/10470
+2026-12-14,fullsend,pr,reviewed_external,10470,jflowers,"ci(#545): install only wrangler in the site deploy job",https://github.com/fullsend-ai/fullsend/pull/10470
+2026-12-14,fullsend,pr,reviewed_external,10461,csoceanu,"fix(#10460): let set-fields require a single-select field",https://github.com/fullsend-ai/fullsend/pull/10461
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10458,jflowers,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-14,fullsend,pr,reviewed_external,10449,gklein,"fix(#10448): log unexpected errors before GitLab note fallback",https://github.com/fullsend-ai/fullsend/pull/10449
+2026-12-14,fullsend,pr,reviewed_external,10442,csoceanu,"feat(#10441): add --from-url to the single-issue issues commands",https://github.com/fullsend-ai/fullsend/pull/10442
+2026-12-14,fullsend,pr,reviewed_external,10442,csoceanu,"feat(#10441): add --from-url to the single-issue issues commands",https://github.com/fullsend-ai/fullsend/pull/10442
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746): send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-14,fullsend,pr,reviewed_external,10377,ravelley,"fix(#9317): retry transient GitHub OIDC failures in Vertex setup",https://github.com/fullsend-ai/fullsend/pull/10377
+2026-12-14,fullsend,pr,reviewed_external,10377,ravelley,"fix(#9317): retry transient GitHub OIDC failures in Vertex setup",https://github.com/fullsend-ai/fullsend/pull/10377
+2026-12-14,fullsend,pr,reviewed_external,10377,ravelley,"fix(#9317): retry transient GitHub OIDC failures in Vertex setup",https://github.com/fullsend-ai/fullsend/pull/10377
+2026-12-14,fullsend,pr,reviewed_external,10377,ravelley,"fix(#9317): retry transient GitHub OIDC failures in Vertex setup",https://github.com/fullsend-ai/fullsend/pull/10377
+2026-12-14,fullsend,pr,reviewed_external,10299,jflowers,"fix(#8371): support live approvals in the e2e authorization CLI",https://github.com/fullsend-ai/fullsend/pull/10299
+2026-12-14,fullsend,pr,reviewed_external,10299,jflowers,"fix(#8371): support live approvals in the e2e authorization CLI",https://github.com/fullsend-ai/fullsend/pull/10299
+2026-12-14,fullsend,pr,reviewed_external,10299,jflowers,"fix(#8371): support live approvals in the e2e authorization CLI",https://github.com/fullsend-ai/fullsend/pull/10299
+2026-12-14,fullsend,pr,reviewed_external,10294,jwm4,"docs(#10292): add meeting host rotation to maintainer duties",https://github.com/fullsend-ai/fullsend/pull/10294
+2026-12-14,fullsend,pr,reviewed_external,10249,csoceanu,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10249,jflowers,"feat(labels)!: accept canonical labels in dispatch and tooling",https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-14,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-14,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-14,fullsend,pr,reviewed_external,10088,ianw,"docs(ADR-0101): apply repos.yaml on merge under a mint installer role",https://github.com/fullsend-ai/fullsend/pull/10088
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,10085,jflowers,"fix(#5705)!: gate post-scripts and bound artifact reads",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-14,fullsend,pr,reviewed_external,9881,jflowers,"feat(jira): allow repositories to skip Jira actor authorization",https://github.com/fullsend-ai/fullsend/pull/9881
+2026-12-14,fullsend,pr,reviewed_external,9881,jflowers,"feat(jira): allow repositories to skip Jira actor authorization",https://github.com/fullsend-ai/fullsend/pull/9881
+2026-12-14,fullsend,pr,reviewed_external,9881,jflowers,"feat(jira): allow repositories to skip Jira actor authorization",https://github.com/fullsend-ai/fullsend/pull/9881
+2026-12-14,fullsend,pr,reviewed_external,9881,jflowers,"feat(jira): allow repositories to skip Jira actor authorization",https://github.com/fullsend-ai/fullsend/pull/9881
+2026-12-14,fullsend,pr,reviewed_external,9881,jflowers,"feat(jira): allow repositories to skip Jira actor authorization",https://github.com/fullsend-ai/fullsend/pull/9881
+2026-12-14,fullsend,pr,reviewed_external,9881,jflowers,"feat(jira): allow repositories to skip Jira actor authorization",https://github.com/fullsend-ai/fullsend/pull/9881
+2026-12-14,fullsend,pr,reviewed_external,9848,ravelley,"fix(#9843)!: reject in-repo CA paths at capture",https://github.com/fullsend-ai/fullsend/pull/9848
+2026-12-14,fullsend,pr,reviewed_external,9359,ravelley,"fix(#9358): answer 503 when the mint cannot fetch OIDC signing keys",https://github.com/fullsend-ai/fullsend/pull/9359
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via event inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-14,fullsend,pr,reviewed_external,6588,jflowers,"feat(harness): add a max_cost_usd budget cap for agent runs",https://github.com/fullsend-ai/fullsend/pull/6588
+2026-12-14,fullsend,pr,reviewed_external,6588,jflowers,"feat(harness): add a max_cost_usd budget cap for agent runs",https://github.com/fullsend-ai/fullsend/pull/6588
+2026-12-14,fullsend,pr,reviewed_external,6588,jflowers,"feat(harness): add a max_cost_usd budget cap for agent runs",https://github.com/fullsend-ai/fullsend/pull/6588
+2026-12-14,fullsend,pr,reviewed_external,6588,jflowers,"feat(harness): add a max_cost_usd budget cap for agent runs",https://github.com/fullsend-ai/fullsend/pull/6588
+2026-12-14,fullsend,pr,reviewed_external,6588,jflowers,"feat(harness): add a max_cost_usd budget cap for agent runs",https://github.com/fullsend-ai/fullsend/pull/6588
+2026-12-14,fullsend,pr,reviewed_external,6588,jflowers,"feat(harness): add a max_cost_usd budget cap for agent runs",https://github.com/fullsend-ai/fullsend/pull/6588
+2026-12-14,rfe-creator,issue,opened_external,356,astefanutti,"architecture_context_used ignores Bash reads of the context directory, so Opus 5.5 runs fail it while grounded",https://github.com/fullsend-ai/rfe-creator/issues/356
+2026-12-14,rfe-creator,issue,opened_external,354,astefanutti,"Sandbox image pins Claude Code 2.1.260, too old for Opus 5.5 (needs 2.1.280 or later)",https://github.com/fullsend-ai/rfe-creator/issues/354
+2026-12-14,rfe-creator,issue,closed_other_external,356,astefanutti,"architecture_context_used ignores Bash reads of the context directory, so Opus 5.5 runs fail it while grounded",https://github.com/fullsend-ai/rfe-creator/issues/356
+2026-12-14,rfe-creator,pr,reviewed_external,346,astefanutti,"feat: choose model and effort on the eval trigger workflow",https://github.com/fullsend-ai/rfe-creator/pull/346
+2026-12-14,rfe-creator,pr,reviewed_external,346,astefanutti,"feat: choose model and effort on the eval trigger workflow",https://github.com/fullsend-ai/rfe-creator/pull/346
+2026-12-14,rfe-creator,pr,reviewed_external,346,astefanutti,"feat: choose model and effort on the eval trigger workflow",https://github.com/fullsend-ai/rfe-creator/pull/346
+2026-12-14,rfe-creator,pr,reviewed_external,340,astefanutti,"skills: evidence discipline, single-item shaping, outcome criteria and revision discipline (cap-evolve cand_0004)",https://github.com/fullsend-ai/rfe-creator/pull/340
+2026-12-14,.fullsend,pr,opened_core,238,waynesun09,"chore(repos): switch fleet Gemini model to gemini-4-hydrogen (merge on/after Jan 1, 2027)",https://github.com/fullsend-ai/.fullsend/pull/238
+2026-12-14,agent-eval-harness,pr,reviewed_external,357,astefanutti,"feat(score): rubric score cross-check and judge request extra body",https://github.com/fullsend-ai/agent-eval-harness/pull/357
+2026-12-14,agent-eval-harness,pr,reviewed_external,357,astefanutti,"feat(score): rubric score cross-check and judge request extra body",https://github.com/fullsend-ai/agent-eval-harness/pull/357
+2026-12-14,agent-eval-harness,pr,reviewed_external,357,astefanutti,"feat(score): rubric score cross-check and judge request extra body",https://github.com/fullsend-ai/agent-eval-harness/pull/357
+2026-12-14,github-emulator,issue,closed_via_pr_external,154,jctanner,"CI: verify the CI_STACK_LISTEN_PORT loopback path with real iptables and a plain curl (no --connect-to)",https://github.com/fullsend-ai/github-emulator/issues/154
+2026-12-14,epic-creator,issue,opened_external,139,ravelley,"Consolidate the duplicated build_row across the trust boundary via a provisioned canonical copy",https://github.com/fullsend-ai/epic-creator/issues/139
+2026-12-14,epic-creator,issue,opened_external,137,astefanutti,"CLAUDE.md: remaining accuracy fixes after #78 (PII scanner scope, command list, artifact tree, read operations)",https://github.com/fullsend-ai/epic-creator/issues/137
+2026-12-14,epic-creator,issue,opened_external,135,astefanutti,"Review and revise prompts: finish the Criterion 4 gated_by follow-ups from #127",https://github.com/fullsend-ai/epic-creator/issues/135
+2026-12-14,epic-creator,issue,closed_other_external,128,astefanutti,"CLAUDE.md describes a Jira write path that does not exist and misstates the real-tier key ranges and schema list",https://github.com/fullsend-ai/epic-creator/issues/128
+2026-12-14,epic-creator,issue,closed_other_external,127,astefanutti,"Review prompt: Criterion 4 gives contradictory verdicts for an Investigation dependency that is not a real gate",https://github.com/fullsend-ai/epic-creator/issues/127
+2026-12-14,epic-creator,pr,reviewed_external,134,bcarmeli,"fix(#129): require literal epic body section headings",https://github.com/fullsend-ai/epic-creator/pull/134
+2026-12-14,epic-creator,pr,reviewed_external,84,jctanner,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-14,epic-creator,pr,reviewed_external,84,astefanutti,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-14,epic-creator,pr,reviewed_external,84,csoceanu,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-14,epic-creator,pr,reviewed_external,78,astefanutti,"docs(CLAUDE.md): correct the Jira write path, key ranges, schema list",https://github.com/fullsend-ai/epic-creator/pull/78
+2026-12-14,epic-creator,pr,reviewed_external,78,astefanutti,"docs(CLAUDE.md): correct the Jira write path, key ranges, schema list",https://github.com/fullsend-ai/epic-creator/pull/78
+2026-12-14,epic-creator,pr,reviewed_external,77,astefanutti,"fix: resolve the review prompt's contradictory gated_by rules",https://github.com/fullsend-ai/epic-creator/pull/77
+2026-12-14,epic-creator,pr,reviewed_external,77,astefanutti,"fix: resolve the review prompt's contradictory gated_by rules",https://github.com/fullsend-ai/epic-creator/pull/77
+2026-12-14,agents,issue,opened_external,2470,tpouyer,"`open_causes` and `ruled_out` stay optional here while fullsend's behaviour tests run against agents main; the PR notes a follow-up makes them required. What happens on a sufficient result that val...",https://github.com/fullsend-ai/agents/issues/2470
+2026-12-14,agents,issue,opened_external,2468,fege,"Jira attachment staging: reclaim per-job directories on persistent GitLab runners",https://github.com/fullsend-ai/agents/issues/2468
+2026-12-14,agents,issue,opened_external,2464,fege,"Jira attachments: flag documents older than the last description edit",https://github.com/fullsend-ai/agents/issues/2464
+2026-12-14,agents,issue,opened_external,2462,Benkapner,"triage: handle the move action with fullsend issues move",https://github.com/fullsend-ai/agents/issues/2462
+2026-12-14,agents,issue,closed_via_pr_external,2462,Benkapner,"triage: handle the move action with fullsend issues move",https://github.com/fullsend-ai/agents/issues/2462
+2026-12-14,agents,issue,closed_via_pr_external,2435,jflowers,"Authorize scripts/post-code-test.sh SIGPIPE-control padding change (PR #2434)",https://github.com/fullsend-ai/agents/issues/2435
+2026-12-14,agents,issue,closed_other_external,2348,csoceanu,"Jira prioritize/retro: remove direct configuration reads and preserve migration behavior",https://github.com/fullsend-ai/agents/issues/2348
+2026-12-14,agents,pr,reviewed_external,2463,Benkapner,"feat(#2462): handle the triage move action with fullsend issues move",https://github.com/fullsend-ai/agents/pull/2463
+2026-12-14,agents,pr,reviewed_external,2463,csoceanu,"feat(#2462): handle the triage move action with fullsend issues move",https://github.com/fullsend-ai/agents/pull/2463
+2026-12-14,agents,pr,reviewed_external,2463,Benkapner,"feat(#2462): handle the triage move action with fullsend issues move",https://github.com/fullsend-ai/agents/pull/2463
+2026-12-14,agents,pr,reviewed_external,2463,Benkapner,"feat(#2462): handle the triage move action with fullsend issues move",https://github.com/fullsend-ai/agents/pull/2463
+2026-12-14,agents,pr,reviewed_external,2463,Benkapner,"feat(#2462): handle the triage move action with fullsend issues move",https://github.com/fullsend-ai/agents/pull/2463
+2026-12-14,agents,pr,reviewed_external,2459,Benkapner,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,Benkapner,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,Benkapner,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,Benkapner,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2459,csoceanu,"fix(#2348): write Jira RICE fields through fullsend issues set-fields",https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,pr,reviewed_external,2456,jflowers,"refactor(#1806): extract findings merge into merge-findings.sh",https://github.com/fullsend-ai/agents/pull/2456
+2026-12-14,agents,pr,reviewed_external,2456,jflowers,"refactor(#1806): extract findings merge into merge-findings.sh",https://github.com/fullsend-ai/agents/pull/2456
+2026-12-14,agents,pr,reviewed_external,2456,jflowers,"refactor(#1806): extract findings merge into merge-findings.sh",https://github.com/fullsend-ai/agents/pull/2456
+2026-12-14,agents,pr,reviewed_external,2445,jflowers,"feat(scribe): populate Jira fields on issue creation [FRFLY-961]",https://github.com/fullsend-ai/agents/pull/2445
+2026-12-14,agents,pr,reviewed_external,2445,jflowers,"feat(scribe): populate Jira fields on issue creation [FRFLY-961]",https://github.com/fullsend-ai/agents/pull/2445
+2026-12-14,agents,pr,reviewed_external,2445,jflowers,"feat(scribe): populate Jira fields on issue creation [FRFLY-961]",https://github.com/fullsend-ai/agents/pull/2445
+2026-12-14,agents,pr,reviewed_external,2441,Aliciapet11,"feat(#2226): make the code agent's Jira parent-context depth configurable",https://github.com/fullsend-ai/agents/pull/2441
+2026-12-14,agents,pr,reviewed_external,2441,Aliciapet11,"feat(#2226): make the code agent's Jira parent-context depth configurable",https://github.com/fullsend-ai/agents/pull/2441
+2026-12-14,agents,pr,reviewed_external,2441,Aliciapet11,"feat(#2226): make the code agent's Jira parent-context depth configurable",https://github.com/fullsend-ai/agents/pull/2441
+2026-12-14,agents,pr,reviewed_external,2439,jflowers,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-14,agents,pr,reviewed_external,2439,jflowers,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-14,agents,pr,reviewed_external,2439,jflowers,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-14,agents,pr,reviewed_external,2439,jflowers,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-14,agents,pr,reviewed_external,2439,jflowers,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-14,agents,pr,reviewed_external,2439,jflowers,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-14,agents,pr,reviewed_external,2439,jflowers,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-14,agents,pr,reviewed_external,2439,jflowers,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-14,agents,pr,reviewed_external,2439,jflowers,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-14,agents,pr,reviewed_external,2434,jwm4,"test(scripts): make the head -1 SIGPIPE control deterministic",https://github.com/fullsend-ai/agents/pull/2434
+2026-12-14,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-14,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-14,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-14,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-14,agents,pr,reviewed_external,2426,csoceanu,"refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2426
+2026-12-14,agents,pr,reviewed_external,2393,jflowers,"fix: put the repo's declared Python on PATH before the pre-commit gate",https://github.com/fullsend-ai/agents/pull/2393
+2026-12-14,agents,pr,reviewed_external,2393,jflowers,"fix: put the repo's declared Python on PATH before the pre-commit gate",https://github.com/fullsend-ai/agents/pull/2393
+2026-12-14,agents,pr,reviewed_external,2393,jflowers,"fix: put the repo's declared Python on PATH before the pre-commit gate",https://github.com/fullsend-ai/agents/pull/2393
+2026-12-14,agents,pr,reviewed_external,2379,csoceanu,"feat(labels)!: accept canonical labels in default agents",https://github.com/fullsend-ai/agents/pull/2379
+2026-12-14,agents,pr,reviewed_external,2337,ianw,"fix(#2335): escape agent prose in the fix summary comment",https://github.com/fullsend-ai/agents/pull/2337
+2026-12-14,agents,pr,reviewed_external,2337,ianw,"fix(#2335): escape agent prose in the fix summary comment",https://github.com/fullsend-ai/agents/pull/2337
+2026-12-14,agents,pr,reviewed_external,2337,ianw,"fix(#2335): escape agent prose in the fix summary comment",https://github.com/fullsend-ai/agents/pull/2337
+2026-12-14,agents,pr,reviewed_external,2337,ianw,"fix(#2335): escape agent prose in the fix summary comment",https://github.com/fullsend-ai/agents/pull/2337
+2026-12-14,agents,pr,reviewed_external,2079,jflowers,"fix(triage)!: carry causes as structured state across re-triage runs",https://github.com/fullsend-ai/agents/pull/2079
+2026-12-14,agents,pr,reviewed_external,2079,jflowers,"fix(triage)!: carry causes as structured state across re-triage runs",https://github.com/fullsend-ai/agents/pull/2079
+2026-12-14,agents,pr,reviewed_external,2079,jflowers,"fix(triage)!: carry causes as structured state across re-triage runs",https://github.com/fullsend-ai/agents/pull/2079
+2026-12-14,agents,pr,reviewed_external,2079,jflowers,"fix(triage)!: carry causes as structured state across re-triage runs",https://github.com/fullsend-ai/agents/pull/2079
+2026-12-14,agents,pr,reviewed_external,1247,jflowers,"docs(review): correct the review trigger permission level",https://github.com/fullsend-ai/agents/pull/1247
+2026-12-14,agents,pr,reviewed_external,1245,jflowers,"feat(risk): security floor, tier-1-only fallback and risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-14,agents,pr,reviewed_external,1245,jflowers,"feat(risk): security floor, tier-1-only fallback and risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-14,agents,pr,reviewed_external,1245,jflowers,"feat(risk): security floor, tier-1-only fallback and risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-14,agents,pr,reviewed_external,1245,jflowers,"feat(risk): security floor, tier-1-only fallback and risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-14,agents,pr,reviewed_external,1245,jflowers,"feat(risk): security floor, tier-1-only fallback and risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-14,agents,pr,reviewed_external,1245,jflowers,"feat(risk): security floor, tier-1-only fallback and risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-14,agents,pr,reviewed_external,1245,jflowers,"feat(risk): security floor, tier-1-only fallback and risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-14,agents,pr,reviewed_external,1245,jflowers,"feat(risk): security floor, tier-1-only fallback and risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1008,jflowers,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-14,agents,pr,reviewed_external,1006,jflowers,"fix(review): keep a path from forging a diff heading, add a data rule and an injection eval",https://github.com/fullsend-ai/agents/pull/1006
+2026-12-14,agents,pr,reviewed_external,1006,jflowers,"fix(review): keep a path from forging a diff heading, add a data rule and an injection eval",https://github.com/fullsend-ai/agents/pull/1006
+2026-12-14,agents,pr,reviewed_external,1006,jflowers,"fix(review): keep a path from forging a diff heading, add a data rule and an injection eval",https://github.com/fullsend-ai/agents/pull/1006
+2026-12-14,agents,pr,reviewed_external,1006,jflowers,"fix(review): keep a path from forging a diff heading, add a data rule and an injection eval",https://github.com/fullsend-ai/agents/pull/1006
+2026-12-14,agents,pr,reviewed_external,1006,jflowers,"fix(review): keep a path from forging a diff heading, add a data rule and an injection eval",https://github.com/fullsend-ai/agents/pull/1006
+2026-12-14,agents,pr,reviewed_external,1006,jflowers,"fix(review): keep a path from forging a diff heading, add a data rule and an injection eval",https://github.com/fullsend-ai/agents/pull/1006
+2026-12-14,agents,pr,reviewed_external,1003,jflowers,"test(eval): measure review findings, not just review outcomes",https://github.com/fullsend-ai/agents/pull/1003
+2026-12-14,agents,pr,reviewed_external,1003,jflowers,"test(eval): measure review findings, not just review outcomes",https://github.com/fullsend-ai/agents/pull/1003
+2026-12-14,agents,pr,reviewed_external,1003,jflowers,"test(eval): measure review findings, not just review outcomes",https://github.com/fullsend-ai/agents/pull/1003
+2026-12-14,agents,pr,reviewed_external,1003,jflowers,"test(eval): measure review findings, not just review outcomes",https://github.com/fullsend-ai/agents/pull/1003
+2026-12-14,agents,pr,reviewed_external,1003,jflowers,"test(eval): measure review findings, not just review outcomes",https://github.com/fullsend-ai/agents/pull/1003
+2026-12-14,agents,pr,reviewed_external,1003,jflowers,"test(eval): measure review findings, not just review outcomes",https://github.com/fullsend-ai/agents/pull/1003
+2026-12-14,agents,pr,reviewed_external,1003,jflowers,"test(eval): measure review findings, not just review outcomes",https://github.com/fullsend-ai/agents/pull/1003
+2026-12-14,org,issue,opened_external,149,jwm4,"Role request forms do not ask requesters to explain their contributions the way LADDER.md does",https://github.com/fullsend-ai/org/issues/149
+2026-12-14,org,issue,opened_external,147,eshulman2,"Write request: eshulman2",https://github.com/fullsend-ai/org/issues/147
+2026-12-14,org,issue,opened_external,145,eshulman2,"Triage request: eshulman2",https://github.com/fullsend-ai/org/issues/145
+2026-12-14,org,issue,opened_external,144,mfrancisc,"Write request: mfrancisc",https://github.com/fullsend-ai/org/issues/144
+2026-12-14,org,issue,opened_external,143,michaelkleinhenz,"Maintainer nomination: mkleinhe",https://github.com/fullsend-ai/org/issues/143
+2026-12-14,org,issue,opened_external,142,gklein,"Maintainer nomination: gklein",https://github.com/fullsend-ai/org/issues/142
+2026-12-14,org,issue,opened_external,141,eshulman2,"Maintainer nomination: eshulman2",https://github.com/fullsend-ai/org/issues/141
+2026-12-14,org,issue,closed_other_external,149,jwm4,"Role request forms do not ask requesters to explain their contributions the way LADDER.md does",https://github.com/fullsend-ai/org/issues/149
+2026-12-14,org,issue,closed_via_pr_external,147,eshulman2,"Write request: eshulman2",https://github.com/fullsend-ai/org/issues/147
+2026-12-14,org,issue,closed_via_pr_external,145,eshulman2,"Triage request: eshulman2",https://github.com/fullsend-ai/org/issues/145
+2026-12-14,org,issue,closed_via_pr_external,131,ianw,"Write request: ianw",https://github.com/fullsend-ai/org/issues/131
+2026-12-14,org,issue,closed_other_external,120,tgeagle081,"Write request: tgeagle081",https://github.com/fullsend-ai/org/issues/120
+2026-12-14,org,pr,reviewed_external,152,jwm4,"chore(#120): grant tgeagle081 write access",https://github.com/fullsend-ai/org/pull/152
+2026-12-14,org,pr,reviewed_external,152,jwm4,"chore(#120): grant tgeagle081 write access",https://github.com/fullsend-ai/org/pull/152
+2026-12-14,org,pr,reviewed_external,152,jwm4,"chore(#120): grant tgeagle081 write access",https://github.com/fullsend-ai/org/pull/152
+2026-12-14,org,pr,reviewed_external,151,jwm4,"chore(#131): grant ianw write access",https://github.com/fullsend-ai/org/pull/151
+2026-12-14,org,pr,reviewed_external,150,jwm4,"docs(roles): ask requesters to explain each contribution",https://github.com/fullsend-ai/org/pull/150
+2026-12-14,org,pr,reviewed_external,148,jwm4,"chore(#147): grant eshulman2 write access",https://github.com/fullsend-ai/org/pull/148
+2026-12-14,org,pr,reviewed_external,148,jwm4,"chore(#147): grant eshulman2 write access",https://github.com/fullsend-ai/org/pull/148
+2026-12-14,org,pr,reviewed_external,146,jwm4,"chore(#145): add eshulman2 to fullsend-triagers team",https://github.com/fullsend-ai/org/pull/146
+2026-12-14,pi-vulnerability-management-workbench,issue,opened_external,63,durandom,"examples: simulated first-user conversation with a real model (onboarding to first run)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/63
+2026-12-14,pi-vulnerability-management-workbench,issue,opened_external,62,durandom,"CI: name the check, test the engines minimum (Node 22.19 glob bug)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/62
+2026-12-14,pi-vulnerability-management-workbench,issue,closed_via_pr_external,62,durandom,"CI: name the check, test the engines minimum (Node 22.19 glob bug)",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/62
+2026-12-14,pi-vulnerability-management-workbench,issue,closed_via_pr_external,55,durandom,"Pi adapter: result-too-large must keep execution status, error code and gate digest",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/55
+2026-12-14,pi-vulnerability-management-workbench,issue,closed_via_pr_external,53,durandom,"Engine: a failed verification leaves the checkout dirty and stops the unattended pass",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/53
+2026-12-14,pi-vulnerability-management-workbench,pr,reviewed_external,59,durandom,"[#53] Keep failed verification candidates on their branch",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/59

@@ -3019,3 +3019,28 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-13,fullsend,8717,chore(deps): update dependency @anthropic-ai/claude-code to v2.1.346,chore,,,,https://github.com/fullsend-ai/fullsend/pull/8717
 2026-12-13,agents,2458,fix(post-code): keep PR title within gitlint title-max-length,fix,external,2457,gklein,https://github.com/fullsend-ai/agents/pull/2458
 2026-12-13,agents,2428,fix(#2427): have triage qualify cross-repository references,fix,external,2427,csoceanu,https://github.com/fullsend-ai/agents/pull/2428
+2026-12-14,fullsend,10496,ci(#10491): verify published images and publish runner and control images together,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10496
+2026-12-14,fullsend,10493,fix(#9930): start one jira poll run per agent per issue per cycle,fix,external,9930,ianw,https://github.com/fullsend-ai/fullsend/pull/10493
+2026-12-14,fullsend,10492,fix(#10485): end empty-matrix harness waits early and cap waits by suite deadline,fix,core,10485,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10492
+2026-12-14,fullsend,10483,fix(#10482): retry StillOwns read-after-create 404 on recent lease,fix,core,10482,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10483
+2026-12-14,fullsend,10472,fix(#10471): treat Cloudflare error pages from preview mints as infra,fix,core,10471,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10472
+2026-12-14,fullsend,10461,fix(#10460): let set-fields require a single-select field,fix,external,10460,csoceanu,https://github.com/fullsend-ai/fullsend/pull/10461
+2026-12-14,fullsend,10457,test(#10453): remove legacy org-lock bridge from live GitHub drivers,test,,,,https://github.com/fullsend-ai/fullsend/pull/10457
+2026-12-14,fullsend,10442,feat(#10441): add --from-url to the single-issue issues commands,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10442
+2026-12-14,fullsend,10420,test(#10404): cover Run search failure and paged search properties,test,,,,https://github.com/fullsend-ai/fullsend/pull/10420
+2026-12-14,fullsend,10419,test(#10409): check batch-check case names against harness,test,,,,https://github.com/fullsend-ai/fullsend/pull/10419
+2026-12-14,fullsend,10414,perf(#9527)!: run GitLab control jobs on a slim control image,perf,,,,https://github.com/fullsend-ai/fullsend/pull/10414
+2026-12-14,fullsend,10377,fix(#9317): retry transient GitHub OIDC failures in Vertex setup,fix,bot,9317,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10377
+2026-12-14,fullsend,10374,test(#10370): pace outsider fork retries within the CI attempt,test,,,,https://github.com/fullsend-ai/fullsend/pull/10374
+2026-12-14,fullsend,10249,feat(labels)!: accept canonical labels in dispatch and tooling,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10249
+2026-12-14,fullsend,10137,feat(issues): move issues between GitHub and GitLab repositories,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-14,fullsend,10026,chore: let writers approve and unify the role request process,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10026
+2026-12-14,fullsend,9265,feat(runtime)!: select exact vetted Pi extension tools,feat,,,,https://github.com/fullsend-ai/fullsend/pull/9265
+2026-12-14,agents,2463,feat(#2462): handle the triage move action with fullsend issues move,feat,,,,https://github.com/fullsend-ai/agents/pull/2463
+2026-12-14,agents,2459,fix(#2348): write Jira RICE fields through fullsend issues set-fields,fix,external,2348,csoceanu,https://github.com/fullsend-ai/agents/pull/2459
+2026-12-14,agents,2434,test(scripts): make the head -1 SIGPIPE control deterministic,test,,,,https://github.com/fullsend-ai/agents/pull/2434
+2026-12-14,agents,2426,refactor(#2315)!: move Jira retro reads and checks onto the fullsend CLI,other,,,,https://github.com/fullsend-ai/agents/pull/2426
+2026-12-14,agents,2393,fix: put the repo's declared Python on PATH before the pre-commit gate,fix,unlinked,,,https://github.com/fullsend-ai/agents/pull/2393
+2026-12-14,agents,2392,"fix(post-code,post-fix)!: pin the target branch from a fresh fetch",fix,unlinked,,,https://github.com/fullsend-ai/agents/pull/2392
+2026-12-14,agents,2379,feat(labels)!: accept canonical labels in default agents,feat,,,,https://github.com/fullsend-ai/agents/pull/2379
+2026-12-14,agents,2255,chore: let writers approve pull requests,chore,,,,https://github.com/fullsend-ai/agents/pull/2255
