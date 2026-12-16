@@ -6976,3 +6976,274 @@ date,repo,type,event,number,actor,title,url
 2026-12-14,pi-vulnerability-management-workbench,issue,closed_via_pr_external,55,durandom,"Pi adapter: result-too-large must keep execution status, error code and gate digest",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/55
 2026-12-14,pi-vulnerability-management-workbench,issue,closed_via_pr_external,53,durandom,"Engine: a failed verification leaves the checkout dirty and stops the unattended pass",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/issues/53
 2026-12-14,pi-vulnerability-management-workbench,pr,reviewed_external,59,durandom,"[#53] Keep failed verification candidates on their branch",https://github.com/fullsend-ai/pi-vulnerability-management-workbench/pull/59
+2026-12-15,fullsend,issue,opened_external,10557,ianw,"gitlab: clarify inference.service_account account checks",https://github.com/fullsend-ai/fullsend/issues/10557
+2026-12-15,fullsend,issue,opened_external,10556,jflowers,"repos status ignores `ActualSensitive` and prints masked GitLab variable values",https://github.com/fullsend-ai/fullsend/issues/10556
+2026-12-15,fullsend,issue,opened_external,10555,jflowers,"FakeClient.CreateOrUpdateRepoVariable drops masked metadata that live GitLab preserves across updates",https://github.com/fullsend-ai/fullsend/issues/10555
+2026-12-15,fullsend,issue,opened_external,10553,jflowers,"Multiline variable values can break dry-run output and workflow summaries",https://github.com/fullsend-ai/fullsend/issues/10553
+2026-12-15,fullsend,issue,opened_external,10552,jflowers,"Dry-run previews can republish fleet values through the advisory workflow",https://github.com/fullsend-ai/fullsend/issues/10552
+2026-12-15,fullsend,issue,opened_external,10551,jflowers,"docs: dry-run value preview documentation overstates coverage",https://github.com/fullsend-ai/fullsend/issues/10551
+2026-12-15,fullsend,issue,opened_external,10550,jflowers,"Dry runs can expose credentials embedded in FULLSEND_MINT_URL values",https://github.com/fullsend-ai/fullsend/issues/10550
+2026-12-15,fullsend,issue,opened_external,10549,alexeykazakov,"Shim drops slash commands whose comment body starts with whitespace",https://github.com/fullsend-ai/fullsend/issues/10549
+2026-12-15,fullsend,issue,opened_external,10540,mprpic,"Closed-PR routing reads config from the PR's stale base SHA, and the startup-failure reporter exits 1 in recommended private-repo settings",https://github.com/fullsend-ai/fullsend/issues/10540
+2026-12-15,fullsend,issue,opened_external,10537,ravelley,"prepare: pre-pull public sandbox images instead of skipping the local pull",https://github.com/fullsend-ai/fullsend/issues/10537
+2026-12-15,fullsend,issue,opened_external,10535,Benkapner,"agent update: re-pin the default sandbox image of a harness that agent new created",https://github.com/fullsend-ai/fullsend/issues/10535
+2026-12-15,fullsend,issue,opened_external,10534,Benkapner,"agent update: accept a tag, and update every agent in one run",https://github.com/fullsend-ai/fullsend/issues/10534
+2026-12-15,fullsend,issue,opened_external,10533,Benkapner,"agent list: add --json output",https://github.com/fullsend-ai/fullsend/issues/10533
+2026-12-15,fullsend,issue,opened_external,10532,Benkapner,"repos install: select only the repositories whose configuration changed",https://github.com/fullsend-ai/fullsend/issues/10532
+2026-12-15,fullsend,issue,opened_external,10529,Benkapner,"repos install: add --json output, also for --dry-run",https://github.com/fullsend-ai/fullsend/issues/10529
+2026-12-15,fullsend,issue,opened_external,10528,Benkapner,"repos install: the update PR body does not say what the PR changes",https://github.com/fullsend-ai/fullsend/issues/10528
+2026-12-15,fullsend,issue,opened_external,10527,Benkapner,"Proposal: on a PR that moves fullsend_ref, report what the releases change for this repository's configuration",https://github.com/fullsend-ai/fullsend/issues/10527
+2026-12-15,fullsend,issue,opened_external,10525,jwm4,"LADDER.md: count an objection withdrawal whenever it is posted, including in or after the `/fs-code` comment",https://github.com/fullsend-ai/fullsend/issues/10525
+2026-12-15,fullsend,issue,opened_external,10523,csoceanu,"jira: triage-added ready-to-code label does not hand off to code under actor authorization",https://github.com/fullsend-ai/fullsend/issues/10523
+2026-12-15,fullsend,issue,opened_external,10521,Benkapner,"test(issues): cover Jira move review seams from #10481",https://github.com/fullsend-ai/fullsend/issues/10521
+2026-12-15,fullsend,issue,opened_external,10519,csoceanu,"Jira comment creation fails with HTTP 400 for Fullsend marker properties",https://github.com/fullsend-ai/fullsend/issues/10519
+2026-12-15,fullsend,issue,opened_external,10518,kami619,"post-review.sh fails with jq parse error on agent-result.json although the review agent succeeded (exit 0, validation passed) — review silently dropped",https://github.com/fullsend-ai/fullsend/issues/10518
+2026-12-15,fullsend,issue,opened_external,10517,gklein,"site-deploy: wrangler version check prints the raw lockfile value in its ::error:: workflow command",https://github.com/fullsend-ai/fullsend/issues/10517
+2026-12-15,fullsend,issue,opened_external,10516,gklein,"site-deploy: wrangler version check exits with a raw TypeError when wrangler is missing from the lockfile",https://github.com/fullsend-ai/fullsend/issues/10516
+2026-12-15,fullsend,issue,opened_external,10515,gklein,"site-deploy: wrangler version check writes the lockfile value to GITHUB_OUTPUT without validating it",https://github.com/fullsend-ai/fullsend/issues/10515
+2026-12-15,fullsend,issue,opened_external,10513,kami619,"Burst of concurrent dispatches: several review sandboxes fail the GitHub API pre-flight check at once (latest release v0.59.0 predates the #10317 retry)",https://github.com/fullsend-ai/fullsend/issues/10513
+2026-12-15,fullsend,issue,opened_external,10512,ianw,"fullsend_ref pin on a GitLab-only install fails hard: try an anonymous upstream read before reporting the schema unknown",https://github.com/fullsend-ai/fullsend/issues/10512
+2026-12-15,fullsend,issue,closed_via_pr_external,10519,csoceanu,"Jira comment creation fails with HTTP 400 for Fullsend marker properties",https://github.com/fullsend-ai/fullsend/issues/10519
+2026-12-15,fullsend,issue,closed_via_pr_external,10503,ianw,"fullsend-control has no :latest tag",https://github.com/fullsend-ai/fullsend/issues/10503
+2026-12-15,fullsend,issue,closed_via_pr_external,10487,jwm4,"docs: role request instructions in LADDER.md do not point to ""Making your case""",https://github.com/fullsend-ai/fullsend/issues/10487
+2026-12-15,fullsend,issue,closed_via_pr_external,10392,dhshah13,"Jira tests: build the label-added test events from a normative example",https://github.com/fullsend-ai/fullsend/issues/10392
+2026-12-15,fullsend,issue,closed_via_pr_external,9746,jwm4,"jira-poll on GitHub: a hand-off that does not reach the dispatch job loses the whole batch, and the run stays green",https://github.com/fullsend-ai/fullsend/issues/9746
+2026-12-15,fullsend,issue,closed_via_pr_external,9389,jwm4,"ADR: let a bot-added label start agents on Jira",https://github.com/fullsend-ai/fullsend/issues/9389
+2026-12-15,fullsend,issue,closed_via_pr_external,841,dhshah13,"Expand .gitignore with missing language-specific patterns",https://github.com/fullsend-ai/fullsend/issues/841
+2026-12-15,fullsend,pr,opened_core,10530,ifireball,"ci(e2e): wire named Cloudflare tunnel credentials",https://github.com/fullsend-ai/fullsend/pull/10530
+2026-12-15,fullsend,pr,reviewed_external,10558,ianw,"fix(#10557): name the rule a GitLab service account email breaks",https://github.com/fullsend-ai/fullsend/pull/10558
+2026-12-15,fullsend,pr,reviewed_external,10558,ianw,"fix(#10557): name the rule a GitLab service account email breaks",https://github.com/fullsend-ai/fullsend/pull/10558
+2026-12-15,fullsend,pr,reviewed_external,10558,ianw,"fix(#10557): name the rule a GitLab service account email breaks",https://github.com/fullsend-ai/fullsend/pull/10558
+2026-12-15,fullsend,pr,reviewed_external,10538,ravelley,"fix(#10537): pull public sandbox images in fullsend prepare",https://github.com/fullsend-ai/fullsend/pull/10538
+2026-12-15,fullsend,pr,reviewed_external,10538,ravelley,"fix(#10537): pull public sandbox images in fullsend prepare",https://github.com/fullsend-ai/fullsend/pull/10538
+2026-12-15,fullsend,pr,reviewed_external,10538,ravelley,"fix(#10537): pull public sandbox images in fullsend prepare",https://github.com/fullsend-ai/fullsend/pull/10538
+2026-12-15,fullsend,pr,reviewed_external,10538,ravelley,"fix(#10537): pull public sandbox images in fullsend prepare",https://github.com/fullsend-ai/fullsend/pull/10538
+2026-12-15,fullsend,pr,reviewed_external,10538,ravelley,"fix(#10537): pull public sandbox images in fullsend prepare",https://github.com/fullsend-ai/fullsend/pull/10538
+2026-12-15,fullsend,pr,reviewed_external,10536,gklein,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,reviewed_external,10530,jflowers,"ci(e2e): wire named Cloudflare tunnel credentials",https://github.com/fullsend-ai/fullsend/pull/10530
+2026-12-15,fullsend,pr,reviewed_external,10530,jflowers,"ci(e2e): wire named Cloudflare tunnel credentials",https://github.com/fullsend-ai/fullsend/pull/10530
+2026-12-15,fullsend,pr,reviewed_external,10530,jflowers,"ci(e2e): wire named Cloudflare tunnel credentials",https://github.com/fullsend-ai/fullsend/pull/10530
+2026-12-15,fullsend,pr,reviewed_external,10530,jflowers,"ci(e2e): wire named Cloudflare tunnel credentials",https://github.com/fullsend-ai/fullsend/pull/10530
+2026-12-15,fullsend,pr,reviewed_external,10530,jflowers,"ci(e2e): wire named Cloudflare tunnel credentials",https://github.com/fullsend-ai/fullsend/pull/10530
+2026-12-15,fullsend,pr,reviewed_external,10526,jwm4,"docs(#10525): count objection withdrawals posted after /fs-code",https://github.com/fullsend-ai/fullsend/pull/10526
+2026-12-15,fullsend,pr,reviewed_external,10526,jwm4,"docs(#10525): count objection withdrawals posted after /fs-code",https://github.com/fullsend-ai/fullsend/pull/10526
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,reviewed_external,10522,jflowers,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,reviewed_external,10522,jflowers,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,reviewed_external,10522,jflowers,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,reviewed_external,10522,jflowers,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,reviewed_external,10522,jflowers,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,reviewed_external,10522,jflowers,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,reviewed_external,10522,jflowers,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,reviewed_external,10522,jflowers,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,reviewed_external,10522,gklein,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,reviewed_external,10520,csoceanu,"fix(#10519): send Jira write-ID property as a JSON object",https://github.com/fullsend-ai/fullsend/pull/10520
+2026-12-15,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-15,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-15,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-15,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-15,fullsend,pr,reviewed_external,10511,jflowers,"ci(#10304): move the emulator pin to 2026.12.15 and drop the loopback stopgap",https://github.com/fullsend-ai/fullsend/pull/10511
+2026-12-15,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-15,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-15,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-15,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-15,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-15,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-15,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-15,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-15,fullsend,pr,reviewed_external,10481,jflowers,"feat(issues): move issues between Jira projects",https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-15,fullsend,pr,reviewed_external,10459,ianw,"chore(deps): update ubi10 base images",https://github.com/fullsend-ai/fullsend/pull/10459
+2026-12-15,fullsend,pr,reviewed_external,10459,ianw,"chore(deps): update ubi10 base images",https://github.com/fullsend-ai/fullsend/pull/10459
+2026-12-15,fullsend,pr,reviewed_external,10459,ianw,"chore(deps): update ubi10 base images",https://github.com/fullsend-ai/fullsend/pull/10459
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10430,jflowers,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,reviewed_external,10424,ianw,"feat(#10283): add no-checkout groundwork for GitLab control jobs",https://github.com/fullsend-ai/fullsend/pull/10424
+2026-12-15,fullsend,pr,reviewed_external,10424,ianw,"feat(#10283): add no-checkout groundwork for GitLab control jobs",https://github.com/fullsend-ai/fullsend/pull/10424
+2026-12-15,fullsend,pr,reviewed_external,10411,dhshah13,"docs(#10406): describe the cycle-time-limit failure in the Jira guide",https://github.com/fullsend-ai/fullsend/pull/10411
+2026-12-15,fullsend,pr,reviewed_external,10368,jflowers,"fix(forge): fail lock replay on overlay-re-pinned list URLs",https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-15,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,pr,reviewed_external,10128,csoceanu,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,pr,reviewed_external,10110,jflowers,"docs(adr): 0179 resolve a work item's target branch before the sandbox",https://github.com/fullsend-ai/fullsend/pull/10110
+2026-12-15,fullsend,pr,reviewed_external,9212,jctanner,"fix(#9211): guard readonly_repo .git chown to root exec users",https://github.com/fullsend-ai/fullsend/pull/9212
+2026-12-15,rfe-creator,issue,opened_external,367,astefanutti,"Some rubric needs_attention flags are written without needs_attention_source (claude-opus-4-6, 2026-12-15 full run)",https://github.com/fullsend-ai/rfe-creator/issues/367
+2026-12-15,rfe-creator,issue,opened_external,366,nellyc,"submit: record which text a review scored so the interrupted-revision hold can accept a reviewed human revision",https://github.com/fullsend-ai/rfe-creator/issues/366
+2026-12-15,rfe-creator,issue,opened_external,363,astefanutti,"Stage-2 recall on a programme in RFE shape: case-027 is split instead of held in 2 of 7 runs, both at high effort",https://github.com/fullsend-ai/rfe-creator/issues/363
+2026-12-15,rfe-creator,issue,opened_external,359,astefanutti,"Review compares the title to the body only by chance: Opus 5.5 at medium missed case-029's foreign title",https://github.com/fullsend-ai/rfe-creator/issues/359
+2026-12-15,rfe-creator,issue,opened_external,358,astefanutti,"Intake re-admits items a human took back and advanced (Stakeholder review), and the split path closes them: RHAIRFE-4063",https://github.com/fullsend-ai/rfe-creator/issues/358
+2026-12-15,rfe-creator,issue,closed_other_external,359,astefanutti,"Review compares the title to the body only by chance: Opus 5.5 at medium missed case-029's foreign title",https://github.com/fullsend-ai/rfe-creator/issues/359
+2026-12-15,rfe-creator,pr,reviewed_external,365,astefanutti,"fix(#363): decide the filing before the review recommends a split",https://github.com/fullsend-ai/rfe-creator/pull/365
+2026-12-15,agent-eval-harness,issue,opened_external,363,ravelley,"Tool-trace attribution drops subagent sidechains — pipeline_protocol can't tell them from the dispatcher",https://github.com/fullsend-ai/agent-eval-harness/issues/363
+2026-12-15,github-emulator,issue,opened_external,167,jctanner,"Tests/CI: SQLite writer-contention 503s keep flaking the test job on main; find and fix the cause",https://github.com/fullsend-ai/github-emulator/issues/167
+2026-12-15,github-emulator,issue,opened_external,160,jctanner,"tests: replace fixed sleeps with explicit events in the concurrent-completion lock tests (test_runner_job_outputs)",https://github.com/fullsend-ai/github-emulator/issues/160
+2026-12-15,github-emulator,issue,opened_external,159,jctanner,"Expression functions: return false for non-primitive operands in contains/startsWith/endsWith string branches, matching Actions",https://github.com/fullsend-ai/github-emulator/issues/159
+2026-12-15,github-emulator,issue,opened_external,158,jctanner,"GraphQL: release createCommitOnBranch's repository lock per field, like updateRefs, so mixed mutations cannot deadlock",https://github.com/fullsend-ai/github-emulator/issues/158
+2026-12-15,github-emulator,issue,opened_external,157,jctanner,"CI: make the capabilities vm-ip probe's api.github.com check diagnosable (curl exit code + verbose diagnostics on failure)",https://github.com/fullsend-ai/github-emulator/issues/157
+2026-12-15,github-emulator,issue,closed_via_pr_external,160,jctanner,"tests: replace fixed sleeps with explicit events in the concurrent-completion lock tests (test_runner_job_outputs)",https://github.com/fullsend-ai/github-emulator/issues/160
+2026-12-15,github-emulator,issue,closed_via_pr_external,159,jctanner,"Expression functions: return false for non-primitive operands in contains/startsWith/endsWith string branches, matching Actions",https://github.com/fullsend-ai/github-emulator/issues/159
+2026-12-15,github-emulator,issue,closed_via_pr_external,158,jctanner,"GraphQL: release createCommitOnBranch's repository lock per field, like updateRefs, so mixed mutations cannot deadlock",https://github.com/fullsend-ai/github-emulator/issues/158
+2026-12-15,github-emulator,pr,reviewed_external,165,jctanner,"fix(#159): string functions are false for array or object operands",https://github.com/fullsend-ai/github-emulator/pull/165
+2026-12-15,github-emulator,pr,reviewed_external,165,jctanner,"fix(#159): string functions are false for array or object operands",https://github.com/fullsend-ai/github-emulator/pull/165
+2026-12-15,github-emulator,pr,reviewed_external,165,jctanner,"fix(#159): string functions are false for array or object operands",https://github.com/fullsend-ai/github-emulator/pull/165
+2026-12-15,github-emulator,pr,reviewed_external,164,jctanner,"fix(#87): log the upstream reason when action download info answers 502",https://github.com/fullsend-ai/github-emulator/pull/164
+2026-12-15,github-emulator,pr,reviewed_external,164,jctanner,"fix(#87): log the upstream reason when action download info answers 502",https://github.com/fullsend-ai/github-emulator/pull/164
+2026-12-15,github-emulator,pr,reviewed_external,164,jctanner,"fix(#87): log the upstream reason when action download info answers 502",https://github.com/fullsend-ai/github-emulator/pull/164
+2026-12-15,github-emulator,pr,reviewed_external,163,jctanner,"feat(#88): print job status, steps and log tail on smoke timeout",https://github.com/fullsend-ai/github-emulator/pull/163
+2026-12-15,github-emulator,pr,reviewed_external,163,jctanner,"feat(#88): print job status, steps and log tail on smoke timeout",https://github.com/fullsend-ai/github-emulator/pull/163
+2026-12-15,github-emulator,pr,reviewed_external,163,jctanner,"feat(#88): print job status, steps and log tail on smoke timeout",https://github.com/fullsend-ai/github-emulator/pull/163
+2026-12-15,github-emulator,pr,reviewed_external,162,jctanner,"fix(#158): release createCommitOnBranch's repository lock per field",https://github.com/fullsend-ai/github-emulator/pull/162
+2026-12-15,github-emulator,pr,reviewed_external,162,jctanner,"fix(#158): release createCommitOnBranch's repository lock per field",https://github.com/fullsend-ai/github-emulator/pull/162
+2026-12-15,github-emulator,pr,reviewed_external,162,jctanner,"fix(#158): release createCommitOnBranch's repository lock per field",https://github.com/fullsend-ai/github-emulator/pull/162
+2026-12-15,github-emulator,pr,reviewed_external,161,jctanner,"test(#160): wait on explicit events, not sleeps, in the lock tests",https://github.com/fullsend-ai/github-emulator/pull/161
+2026-12-15,github-emulator,pr,reviewed_external,149,jctanner,"chore(deps): Bump the frontend-minor-patch group in /src/frontend with 6 updates",https://github.com/fullsend-ai/github-emulator/pull/149
+2026-12-15,github-emulator,pr,reviewed_external,148,jctanner,"chore(deps): Bump astral-sh/setup-uv from 6.4.3 to 10.4.0",https://github.com/fullsend-ai/github-emulator/pull/148
+2026-12-15,github-emulator,pr,reviewed_external,145,jctanner,"chore(deps-dev): Bump minimatch from 11.0.9 to 11.0.10 in /src/frontend",https://github.com/fullsend-ai/github-emulator/pull/145
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,github-emulator,pr,reviewed_external,77,jctanner,"Let a job token revoke itself; serve a finished job's uploaded step logs",https://github.com/fullsend-ai/github-emulator/pull/77
+2026-12-15,epic-creator,issue,opened_external,145,astefanutti,"Repository-mode release selection: follow-ups after #144 (stale hint key, mapping header, CLI arg handling, UTF-8 names, ready message)",https://github.com/fullsend-ai/epic-creator/issues/145
+2026-12-15,epic-creator,issue,opened_external,143,astefanutti,"fetch-architecture-context.sh: follow-ups after #131 (stale comment, checkout assertion, suffix pattern, degraded-listing tests)",https://github.com/fullsend-ai/epic-creator/issues/143
+2026-12-15,epic-creator,issue,opened_external,141,astefanutti,"human-review-guide: follow-ups after #79 (target-version statements, section heading, repository-mode triage clause)",https://github.com/fullsend-ai/epic-creator/issues/141
+2026-12-15,epic-creator,issue,closed_other_external,132,jctanner,"Architecture-context corpus selection: GA corpora shadowed by their EA siblings",https://github.com/fullsend-ai/epic-creator/issues/132
+2026-12-15,epic-creator,pr,reviewed_external,144,astefanutti,"feat(#90): select the resolver's architecture release by shared rule",https://github.com/fullsend-ai/epic-creator/pull/144
+2026-12-15,epic-creator,pr,reviewed_external,144,astefanutti,"feat(#90): select the resolver's architecture release by shared rule",https://github.com/fullsend-ai/epic-creator/pull/144
+2026-12-15,epic-creator,pr,reviewed_external,131,astefanutti,"fix: version-aware selection of the architecture context corpus",https://github.com/fullsend-ai/epic-creator/pull/131
+2026-12-15,epic-creator,pr,reviewed_external,92,astefanutti,"feat(resolver): select the architecture release by pointer",https://github.com/fullsend-ai/epic-creator/pull/92
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,jctanner,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,84,danmacpherson,"AISDLC-61: pluggable planning workloads (descriptor-driven)",https://github.com/fullsend-ai/epic-creator/pull/84
+2026-12-15,epic-creator,pr,reviewed_external,79,astefanutti,"docs(human-review-guide): match the revise rule and below-threshold triage",https://github.com/fullsend-ai/epic-creator/pull/79
+2026-12-15,test-creator,issue,opened_external,117,fege,"Stop depending on the agent to write agent-result.json",https://github.com/fullsend-ai/test-creator/issues/117
+2026-12-15,agents,issue,opened_external,2500,jflowers,"Follow up the risk-tier1.sh removal: stale comments, CLI compatibility, and docs/review.md coverage",https://github.com/fullsend-ai/agents/issues/2500
+2026-12-15,agents,issue,opened_external,2499,jflowers,"Add shellcheck directive and inclusion guard to risk-tier1.lib.sh",https://github.com/fullsend-ai/agents/issues/2499
+2026-12-15,agents,issue,opened_external,2498,jflowers,"Scope the risk-tier1-signals.env host_files entry to forge.github",https://github.com/fullsend-ai/agents/issues/2498
+2026-12-15,agents,issue,opened_external,2489,jwm4,"Review agent should raise a finding when an existing human approval clearly no longer applies",https://github.com/fullsend-ai/agents/issues/2489
+2026-12-15,agents,issue,opened_external,2481,jflowers,"Document the Tier 1 signals-file contract for harness consumers (risk-tier1-signals.env)",https://github.com/fullsend-ai/agents/issues/2481
+2026-12-15,agents,issue,opened_external,2480,jflowers,"no unit tests cover the host-side Tier 1 collection block in pre-review-test.sh",https://github.com/fullsend-ai/agents/issues/2480
+2026-12-15,agents,issue,opened_external,2479,jflowers,"pre-review writes the Tier 1 signals file with a plain redirection under set -euo pipefail",https://github.com/fullsend-ai/agents/issues/2479
+2026-12-15,agents,issue,opened_external,2478,jflowers,"risk-assessment step 1 fallback block is not wrapped in an if",https://github.com/fullsend-ai/agents/issues/2478
+2026-12-15,agents,issue,opened_external,2474,ianw,"fix-result-contract SKILL.md sits at 94% of the context budget; de-duplicate three redundant passages",https://github.com/fullsend-ai/agents/issues/2474
+2026-12-15,agents,issue,opened_external,2471,ianw,"fix-result contract is under-specified: specify the Markdown dialect instead of escaping agent prose at render time",https://github.com/fullsend-ai/agents/issues/2471
+2026-12-15,agents,issue,closed_other_external,2498,jflowers,"Scope the risk-tier1-signals.env host_files entry to forge.github",https://github.com/fullsend-ai/agents/issues/2498
+2026-12-15,agents,issue,closed_via_pr_external,2438,dhshah13,"Jira docs: drop the fullsend#10095 condition after it merges",https://github.com/fullsend-ai/agents/issues/2438
+2026-12-15,agents,issue,closed_via_pr_external,1806,jflowers,"review: extract findings merge into merge-findings.sh and single-source the category table",https://github.com/fullsend-ai/agents/issues/1806
+2026-12-15,agents,pr,opened_core,2494,ralphbean,"ci(e2e): log runner DNS before OpenShell starts",https://github.com/fullsend-ai/agents/pull/2494
+2026-12-15,agents,pr,opened_core,2492,ralphbean,"test(eval): align review label expectations with re-review policy",https://github.com/fullsend-ai/agents/pull/2492
+2026-12-15,agents,pr,opened_core,2485,ascerra,"fix(#2316): start review sub-agents with a pointer to the prompt file",https://github.com/fullsend-ai/agents/pull/2485
+2026-12-15,agents,pr,reviewed_external,2492,jflowers,"test(eval): align review label expectations with re-review policy",https://github.com/fullsend-ai/agents/pull/2492
+2026-12-15,agents,pr,reviewed_external,2485,jflowers,"fix(#2316): start review sub-agents with a pointer to the prompt file",https://github.com/fullsend-ai/agents/pull/2485
+2026-12-15,agents,pr,reviewed_external,2485,jflowers,"fix(#2316): start review sub-agents with a pointer to the prompt file",https://github.com/fullsend-ai/agents/pull/2485
+2026-12-15,agents,pr,reviewed_external,2485,jflowers,"fix(#2316): start review sub-agents with a pointer to the prompt file",https://github.com/fullsend-ai/agents/pull/2485
+2026-12-15,agents,pr,reviewed_external,2485,jflowers,"fix(#2316): start review sub-agents with a pointer to the prompt file",https://github.com/fullsend-ai/agents/pull/2485
+2026-12-15,agents,pr,reviewed_external,2476,ianw,"docs(#2474): de-duplicate fix-result-contract skill passages",https://github.com/fullsend-ai/agents/pull/2476
+2026-12-15,agents,pr,reviewed_external,2473,ianw,"fix(#2471): specify Markdown in the fix-result contract",https://github.com/fullsend-ai/agents/pull/2473
+2026-12-15,agents,pr,reviewed_external,2473,ianw,"fix(#2471): specify Markdown in the fix-result contract",https://github.com/fullsend-ai/agents/pull/2473
+2026-12-15,agents,pr,reviewed_external,2473,ianw,"fix(#2471): specify Markdown in the fix-result contract",https://github.com/fullsend-ai/agents/pull/2473
+2026-12-15,agents,pr,reviewed_external,2473,ianw,"fix(#2471): specify Markdown in the fix-result contract",https://github.com/fullsend-ai/agents/pull/2473
+2026-12-15,agents,pr,reviewed_external,2473,ianw,"fix(#2471): specify Markdown in the fix-result contract",https://github.com/fullsend-ai/agents/pull/2473
+2026-12-15,agents,pr,reviewed_external,2473,ianw,"fix(#2471): specify Markdown in the fix-result contract",https://github.com/fullsend-ai/agents/pull/2473
+2026-12-15,agents,pr,reviewed_external,2473,ianw,"fix(#2471): specify Markdown in the fix-result contract",https://github.com/fullsend-ai/agents/pull/2473
+2026-12-15,agents,pr,reviewed_external,2473,ianw,"fix(#2471): specify Markdown in the fix-result contract",https://github.com/fullsend-ai/agents/pull/2473
+2026-12-15,agents,pr,reviewed_external,2453,dhshah13,"docs(#2438): drop the fullsend#10095 condition from Jira notes",https://github.com/fullsend-ai/agents/pull/2453
+2026-12-15,agents,pr,reviewed_external,2445,jflowers,"feat(scribe): populate Jira fields on issue creation [FRFLY-961]",https://github.com/fullsend-ai/agents/pull/2445
+2026-12-15,agents,pr,reviewed_external,2445,jflowers,"feat(scribe): populate Jira fields on issue creation [FRFLY-961]",https://github.com/fullsend-ai/agents/pull/2445
+2026-12-15,agents,pr,reviewed_external,2445,jflowers,"feat(scribe): populate Jira fields on issue creation [FRFLY-961]",https://github.com/fullsend-ai/agents/pull/2445
+2026-12-15,agents,pr,reviewed_external,2445,jflowers,"feat(scribe): populate Jira fields on issue creation [FRFLY-961]",https://github.com/fullsend-ai/agents/pull/2445
+2026-12-15,agents,pr,reviewed_external,2445,jflowers,"feat(scribe): populate Jira fields on issue creation [FRFLY-961]",https://github.com/fullsend-ai/agents/pull/2445
+2026-12-15,agents,pr,reviewed_external,2439,Aliciapet11,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-15,agents,pr,reviewed_external,2439,Aliciapet11,"feat(#2244): read Jira document attachments in Jira-sourced code runs",https://github.com/fullsend-ai/agents/pull/2439
+2026-12-15,agents,pr,reviewed_external,2337,ianw,"fix(#2335): escape agent prose in the fix summary comment",https://github.com/fullsend-ai/agents/pull/2337
+2026-12-15,agents,pr,reviewed_external,1006,jflowers,"fix(review): keep a path from forging a diff heading, add a data rule and an injection eval",https://github.com/fullsend-ai/agents/pull/1006
+2026-12-15,agents,pr,reviewed_external,1006,jflowers,"fix(review): keep a path from forging a diff heading, add a data rule and an injection eval",https://github.com/fullsend-ai/agents/pull/1006
+2026-12-15,org,issue,opened_external,157,jwm4,"AGENTS.md: count an objection withdrawal whenever it is posted",https://github.com/fullsend-ai/org/issues/157
+2026-12-15,org,issue,opened_external,154,danmacpherson,"Triage request: danmacpherson",https://github.com/fullsend-ai/org/issues/154
+2026-12-15,org,issue,closed_via_pr_external,157,jwm4,"AGENTS.md: count an objection withdrawal whenever it is posted",https://github.com/fullsend-ai/org/issues/157
+2026-12-15,org,issue,closed_via_pr_external,154,danmacpherson,"Triage request: danmacpherson",https://github.com/fullsend-ai/org/issues/154
+2026-12-15,org,issue,closed_via_pr_external,91,MichaelYochpaz,"Write request: MichaelYochpaz",https://github.com/fullsend-ai/org/issues/91
+2026-12-15,org,pr,reviewed_external,158,jwm4,"docs(#157): count objection withdrawals whenever posted",https://github.com/fullsend-ai/org/pull/158
+2026-12-15,org,pr,reviewed_external,155,jwm4,"chore(#154): grant danmacpherson triage access",https://github.com/fullsend-ai/org/pull/155
+2026-12-15,org,pr,reviewed_external,153,jwm4,"chore(#91): grant MichaelYochpaz write access",https://github.com/fullsend-ai/org/pull/153
+2026-12-15,org,pr,reviewed_external,153,jwm4,"chore(#91): grant MichaelYochpaz write access",https://github.com/fullsend-ai/org/pull/153
+2026-12-15,org,pr,reviewed_external,153,jwm4,"chore(#91): grant MichaelYochpaz write access",https://github.com/fullsend-ai/org/pull/153
+2026-12-15,org,pr,reviewed_external,153,jwm4,"chore(#91): grant MichaelYochpaz write access",https://github.com/fullsend-ai/org/pull/153
+2026-12-15,org,pr,reviewed_external,153,jwm4,"chore(#91): grant MichaelYochpaz write access",https://github.com/fullsend-ai/org/pull/153
+2026-12-15,org,pr,reviewed_external,153,jwm4,"chore(#91): grant MichaelYochpaz write access",https://github.com/fullsend-ai/org/pull/153

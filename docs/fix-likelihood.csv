@@ -125,3 +125,9 @@ week,repo,band,merged_prs,fixed_prs,unjudged_candidates,fix_rate,small_up_to,mid
 2026-11-02,fullsend,higher,25,3,0,0.1200,46,323
 2026-11-02,fullsend,lower,36,0,0,0.0000,46,323
 2026-11-02,fullsend,middle,14,0,0,0.0000,46,323
+2026-11-09,agents,higher,5,0,0,0.0000,24,230
+2026-11-09,agents,lower,21,1,0,0.0476,24,230
+2026-11-09,agents,middle,4,1,0,0.2500,24,230
+2026-11-09,fullsend,higher,16,1,0,0.0625,47,333
+2026-11-09,fullsend,lower,52,0,0,0.0000,47,333
+2026-11-09,fullsend,middle,39,0,0,0.0000,47,333

@@ -3044,3 +3044,23 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-14,agents,2392,"fix(post-code,post-fix)!: pin the target branch from a fresh fetch",fix,unlinked,,,https://github.com/fullsend-ai/agents/pull/2392
 2026-12-14,agents,2379,feat(labels)!: accept canonical labels in default agents,feat,,,,https://github.com/fullsend-ai/agents/pull/2379
 2026-12-14,agents,2255,chore: let writers approve pull requests,chore,,,,https://github.com/fullsend-ai/agents/pull/2255
+2026-12-15,fullsend,10520,fix(#10519): send Jira write-ID property as a JSON object,fix,external,10519,csoceanu,https://github.com/fullsend-ai/fullsend/pull/10520
+2026-12-15,fullsend,10504,fix(#10503): run runner:latest in control jobs until control:latest exists,fix,external,10503,ianw,https://github.com/fullsend-ai/fullsend/pull/10504
+2026-12-15,fullsend,10497,fix(runtime): keep agent CLI debug output and stderr redacted,fix,core,10495,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10497
+2026-12-15,fullsend,10489,docs(#10487): point role requests to Making your case,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10489
+2026-12-15,fullsend,10470,ci(#545): install only wrangler in the site deploy job,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10470
+2026-12-15,fullsend,10435,chore: expand .gitignore with missing patterns (#841),chore,,,,https://github.com/fullsend-ai/fullsend/pull/10435
+2026-12-15,fullsend,10430,fix(#9746)!: send each Jira poll record as a workflow_dispatch event,fix,external,9746,jwm4,https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,10422,test(#10403): move jirapoll time-limit tests and fake their clock,test,,,,https://github.com/fullsend-ai/fullsend/pull/10422
+2026-12-15,fullsend,10421,test(#10392): build Jira label-added test events from an example,test,,,,https://github.com/fullsend-ai/fullsend/pull/10421
+2026-12-15,fullsend,10411,docs(#10406): describe the cycle-time-limit failure in the Jira guide,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10411
+2026-12-15,fullsend,10128,feat(#9885): add repos migrate-tracker for legacy tracker settings,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,9999,build(#9997): bump pi-inference-gateway to v0.3.1 in the sandbox image,other,,,,https://github.com/fullsend-ai/fullsend/pull/9999
+2026-12-15,fullsend,9390,"docs(#9389): ADR 0172, let bot-added labels start agents on Jira",docs,,,,https://github.com/fullsend-ai/fullsend/pull/9390
+2026-12-15,agents,2494,ci(e2e): log runner DNS before OpenShell starts,ci,,,,https://github.com/fullsend-ai/agents/pull/2494
+2026-12-15,agents,2492,test(eval): align review label expectations with re-review policy,test,,,,https://github.com/fullsend-ai/agents/pull/2492
+2026-12-15,agents,2488,refactor(pr-review): build review prompts and risk file lists from workspace files,other,,,,https://github.com/fullsend-ai/agents/pull/2488
+2026-12-15,agents,2456,refactor(#1806): extract findings merge into merge-findings.sh,other,,,,https://github.com/fullsend-ai/agents/pull/2456
+2026-12-15,agents,2453,docs(#2438): drop the fullsend#10095 condition from Jira notes,docs,,,,https://github.com/fullsend-ai/agents/pull/2453
+2026-12-15,agents,2439,feat(#2244): read Jira document attachments in Jira-sourced code runs,feat,,,,https://github.com/fullsend-ai/agents/pull/2439
+2026-12-15,agents,2370,"fix(eval): read behavioral thresholds from OTel telemetry, not metrics.json",fix,unlinked,,,https://github.com/fullsend-ai/agents/pull/2370
