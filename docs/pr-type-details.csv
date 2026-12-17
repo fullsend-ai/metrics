@@ -3064,3 +3064,29 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-15,agents,2453,docs(#2438): drop the fullsend#10095 condition from Jira notes,docs,,,,https://github.com/fullsend-ai/agents/pull/2453
 2026-12-15,agents,2439,feat(#2244): read Jira document attachments in Jira-sourced code runs,feat,,,,https://github.com/fullsend-ai/agents/pull/2439
 2026-12-15,agents,2370,"fix(eval): read behavioral thresholds from OTel telemetry, not metrics.json",fix,unlinked,,,https://github.com/fullsend-ai/agents/pull/2370
+2026-12-16,fullsend,10565,feat(labels)!: emit canonical stop labels and document migration,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10565
+2026-12-16,fullsend,10558,fix(#10557): name the rule a GitLab service account email breaks,fix,external,10557,ianw,https://github.com/fullsend-ai/fullsend/pull/10558
+2026-12-16,fullsend,10547,feat(#9886): warn about legacy tracker configuration on every load,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10547
+2026-12-16,fullsend,10544,"fix(scaffold)!: clear git TLS, helper and trace settings in GitLab jobs",fix,core,10546,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10544
+2026-12-16,fullsend,10543,fix(action)!: install jsonschema where an isolated python3 can import it,fix,core,10542,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10543
+2026-12-16,fullsend,10541,fix(#10539): treat unreadable GitLab fork sources as fork MRs,fix,core,10539,ggallen,https://github.com/fullsend-ai/fullsend/pull/10541
+2026-12-16,fullsend,10538,fix(#10537): pull public sandbox images in fullsend prepare,fix,external,10537,ravelley,https://github.com/fullsend-ai/fullsend/pull/10538
+2026-12-16,fullsend,10531,test(#10376): reach OpenBao through a per-run named Cloudflare tunnel,test,,,,https://github.com/fullsend-ai/fullsend/pull/10531
+2026-12-16,fullsend,10526,docs(#10525): count objection withdrawals posted after /fs-code,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10526
+2026-12-16,fullsend,10511,ci(#10304): move the emulator pin to 2026.12.15 and drop the loopback stopgap,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10511
+2026-12-16,fullsend,10501,fix(#10500): push GitLab scaffold branch upstream for Developer+,fix,core,10500,ggallen,https://github.com/fullsend-ai/fullsend/pull/10501
+2026-12-16,fullsend,10499,feat(#10498): allow GitLab fast path beside non-admitting protected branches,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10499
+2026-12-16,fullsend,10488,feat(#10477): support GitHub close reasons in issues transition,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10488
+2026-12-16,fullsend,10484,feat(#10478): post-comment on GitLab merge requests,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10484
+2026-12-16,fullsend,10481,feat(issues): move issues between Jira projects,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10481
+2026-12-16,fullsend,10426,feat(jira)!: remove the label of a refused Jira request,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10426
+2026-12-16,fullsend,10423,fix(#10154): drop Jira comments before the event cap and role lookups,fix,external,10154,dhshah13,https://github.com/fullsend-ai/fullsend/pull/10423
+2026-12-16,fullsend,10368,fix(forge): fail lock replay on overlay-re-pinned list URLs,fix,external,10367,tpouyer,https://github.com/fullsend-ai/fullsend/pull/10368
+2026-12-16,fullsend,9054,fix(#9043): use the job's host for action release lookups and clones,fix,external,9043,jctanner,https://github.com/fullsend-ai/fullsend/pull/9054
+2026-12-16,agents,2505,feat(triage): move issues between Jira projects,feat,,,,https://github.com/fullsend-ai/agents/pull/2505
+2026-12-16,agents,2504,feat(labels)!: emit canonical default-agent labels,feat,,,,https://github.com/fullsend-ai/agents/pull/2504
+2026-12-16,agents,2486,feat(#2464): record Jira description edit times for staged attachments,feat,,,,https://github.com/fullsend-ai/agents/pull/2486
+2026-12-16,agents,2485,fix(#2316): start review sub-agents with a pointer to the prompt file,fix,bot,2316,fullsend-ai-retro[bot],https://github.com/fullsend-ai/agents/pull/2485
+2026-12-16,agents,2476,docs(#2474): de-duplicate fix-result-contract skill passages,docs,,,,https://github.com/fullsend-ai/agents/pull/2476
+2026-12-16,agents,2473,fix(#2471): specify Markdown in the fix-result contract,fix,external,2471,ianw,https://github.com/fullsend-ai/agents/pull/2473
+2026-12-16,agents,2441,feat(#2226): make the code agent's Jira parent-context depth configurable,feat,,,,https://github.com/fullsend-ai/agents/pull/2441
