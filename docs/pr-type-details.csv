@@ -3090,3 +3090,31 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-16,agents,2476,docs(#2474): de-duplicate fix-result-contract skill passages,docs,,,,https://github.com/fullsend-ai/agents/pull/2476
 2026-12-16,agents,2473,fix(#2471): specify Markdown in the fix-result contract,fix,external,2471,ianw,https://github.com/fullsend-ai/agents/pull/2473
 2026-12-16,agents,2441,feat(#2226): make the code agent's Jira parent-context depth configurable,feat,,,,https://github.com/fullsend-ai/agents/pull/2441
+2026-12-17,fullsend,10627,refactor(#10572): pass Jira dispatch deadlines explicitly to GitLab,other,,,,https://github.com/fullsend-ai/fullsend/pull/10627
+2026-12-17,fullsend,10626,fix(#10625): skip excluded jobs' own variables in GitLab override scan,fix,core,10625,ggallen,https://github.com/fullsend-ai/fullsend/pull/10626
+2026-12-17,fullsend,10615,fix(#10614): retry GitHub App ID lookups on rate limits,fix,core,10614,ifireball,https://github.com/fullsend-ai/fullsend/pull/10615
+2026-12-17,fullsend,10611,feat(#10528): describe what the repos install update PR changes,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10611
+2026-12-17,fullsend,10606,fix(#10572): pace GitLab pipeline creation in the Jira output driver,fix,core,10572,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10606
+2026-12-17,fullsend,10568,ci(mint): deploy tested mint to configurable hostname,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10568
+2026-12-17,fullsend,10566,feat(#10533): add --json output to agent list,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10566
+2026-12-17,fullsend,10564,feat(#9726): add gitlab.control_runner_variables for control jobs,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10564
+2026-12-17,fullsend,10548,feat(repos): show variable values in the install dry run,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10548
+2026-12-17,fullsend,10536,feat(#10529): add --json output to repos install,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,10475,chore(deps): update dependency vue to v3.5.47,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10475
+2026-12-17,fullsend,10468,docs(#10462): define the role attestation v1 protocol,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10468
+2026-12-17,fullsend,10413,fix(#10194): bound Jira pipeline dispatch time on GitLab,fix,external,10194,dhshah13,https://github.com/fullsend-ai/fullsend/pull/10413
+2026-12-17,fullsend,10330,chore(deps): update dependency @types/node to v22.20.8,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10330
+2026-12-17,fullsend,10111,fix(#10104): write injected CLAUDE.md with a real trailing newline,fix,external,10104,rdiscala,https://github.com/fullsend-ai/fullsend/pull/10111
+2026-12-17,fullsend,10001,fix(#5793): keep GitHub's message on policy token errors,fix,core,5793,ralphbean,https://github.com/fullsend-ai/fullsend/pull/10001
+2026-12-17,fullsend,9684,fix(#9683)!: fail lock --all when config agent discovery fails,fix,external,9683,Benkapner,https://github.com/fullsend-ai/fullsend/pull/9684
+2026-12-17,fullsend,9565,fix(#9564): keep inherited agent settings out of agent set writes,fix,external,9564,Benkapner,https://github.com/fullsend-ai/fullsend/pull/9565
+2026-12-17,fullsend,9198,fix(#9197)!: fail scan context when requested files are unreadable,fix,external,9197,Benkapner,https://github.com/fullsend-ai/fullsend/pull/9198
+2026-12-17,agents,2506,refactor(#2315): reset pre-triage labels through the fullsend CLI,other,,,,https://github.com/fullsend-ai/agents/pull/2506
+2026-12-17,agents,2482,refactor(#1807): extract challenger validation into validate-challenger.sh,other,,,,https://github.com/fullsend-ai/agents/pull/2482
+2026-12-17,agents,2352,fix(#2332): keep finding ids on their own concern across re-reviews,fix,external,2332,Benkapner,https://github.com/fullsend-ai/agents/pull/2352
+2026-12-17,agents,2311,refactor(#1016): port the prioritize harness from forge to overlays,other,,,,https://github.com/fullsend-ai/agents/pull/2311
+2026-12-17,agents,2305,ci(#1738): check skill env vars against released sandbox env contract,ci,,,,https://github.com/fullsend-ai/agents/pull/2305
+2026-12-17,agents,2243,fix(#2174): time-budget checks survive separate tool calls,fix,bot,2174,fullsend-ai-retro[bot],https://github.com/fullsend-ai/agents/pull/2243
+2026-12-17,agents,2156,fix(#2155): pass non-ASCII changed paths to the pre-commit gate,fix,external,2155,Benkapner,https://github.com/fullsend-ai/agents/pull/2156
+2026-12-17,agents,2014,fix(#2011): fail release case selection when yq cannot read annotations,fix,external,2011,Benkapner,https://github.com/fullsend-ai/agents/pull/2014
+2026-12-17,agents,1895,fix(#1882): back off on sandbox permission denials in code/fix agents,fix,core,1882,ralphbean,https://github.com/fullsend-ai/agents/pull/1895

@@ -7587,3 +7587,401 @@ date,repo,type,event,number,actor,title,url
 2026-12-16,strat-creator-evals,pr,reviewed_external,5,danmacpherson,"Add GitHub Actions workflows for the public eval lane",https://github.com/fullsend-ai/strat-creator-evals/pull/5
 2026-12-16,strat-creator-evals,pr,reviewed_external,5,danmacpherson,"Add GitHub Actions workflows for the public eval lane",https://github.com/fullsend-ai/strat-creator-evals/pull/5
 2026-12-16,strat-creator-evals,pr,reviewed_external,5,danmacpherson,"Add GitHub Actions workflows for the public eval lane",https://github.com/fullsend-ai/strat-creator-evals/pull/5
+2026-12-17,coverport,pr,reviewed_external,213,psturc,"chore: update fullsend per-repo installation",https://github.com/fullsend-ai/coverport/pull/213
+2026-12-17,fullsend,issue,opened_external,10629,jflowers,"Apply a central repos.yaml to every repo it lists, with keys staying in the mint",https://github.com/fullsend-ai/fullsend/issues/10629
+2026-12-17,fullsend,issue,opened_external,10623,andrewevansrh,"Resolve artifact-staging scope for PR #10085",https://github.com/fullsend-ai/fullsend/issues/10623
+2026-12-17,fullsend,issue,opened_external,10622,fege,"Follow up on GitHub draft-review routing from #10524",https://github.com/fullsend-ai/fullsend/issues/10622
+2026-12-17,fullsend,issue,opened_external,10620,andrewevansrh,"Track snapshot-based CI artifact uploads separately from #5705",https://github.com/fullsend-ai/fullsend/issues/10620
+2026-12-17,fullsend,issue,opened_external,10619,andrewevansrh,"Track per-file size limits for artifact staging separately from #5705",https://github.com/fullsend-ai/fullsend/issues/10619
+2026-12-17,fullsend,issue,opened_external,10612,martinhoyer,"GitLab: add-label and remove-label refuse every issue because web_url now uses /-/work_items/",https://github.com/fullsend-ai/fullsend/issues/10612
+2026-12-17,fullsend,issue,closed_via_pr_external,10533,Benkapner,"agent list: add --json output",https://github.com/fullsend-ai/fullsend/issues/10533
+2026-12-17,fullsend,issue,closed_via_pr_external,10528,Benkapner,"repos install: the update PR body does not say what the PR changes",https://github.com/fullsend-ai/fullsend/issues/10528
+2026-12-17,fullsend,issue,closed_via_pr_external,10373,jflowers,"repos install --dry-run: show the current and new value of each variable that changes",https://github.com/fullsend-ai/fullsend/issues/10373
+2026-12-17,fullsend,issue,closed_via_pr_external,10194,dhshah13,"Jira poller: pace GitLab pipeline creation and test the dispatch volume",https://github.com/fullsend-ai/fullsend/issues/10194
+2026-12-17,fullsend,issue,closed_via_pr_external,10104,rdiscala,"injectClaudeMDPointer writes a literal \\n instead of a trailing newline",https://github.com/fullsend-ai/fullsend/issues/10104
+2026-12-17,fullsend,issue,closed_via_pr_external,9726,ianw,"gitlab: allow setting variables for control/agent runners",https://github.com/fullsend-ai/fullsend/issues/9726
+2026-12-17,fullsend,issue,closed_via_pr_external,9683,Benkapner,"cli: lock --all deletes lock entries for config-registered agents when agent discovery fails",https://github.com/fullsend-ai/fullsend/issues/9683
+2026-12-17,fullsend,issue,closed_via_pr_external,9564,Benkapner,"agent set --effort writes an inherited model to config.yaml",https://github.com/fullsend-ai/fullsend/issues/9564
+2026-12-17,fullsend,issue,closed_via_pr_external,9197,Benkapner,"cli: scan context reports ""All context files clean"" when requested files cannot be read",https://github.com/fullsend-ai/fullsend/issues/9197
+2026-12-17,fullsend,issue,closed_other_external,8723,jflowers,"Harness.Lint() should flag values that violate their declared field type",https://github.com/fullsend-ai/fullsend/issues/8723
+2026-12-17,fullsend,pr,reviewed_external,10627,jflowers,"refactor(#10572): pass Jira dispatch deadlines explicitly to GitLab",https://github.com/fullsend-ai/fullsend/pull/10627
+2026-12-17,fullsend,pr,reviewed_external,10627,jflowers,"refactor(#10572): pass Jira dispatch deadlines explicitly to GitLab",https://github.com/fullsend-ai/fullsend/pull/10627
+2026-12-17,fullsend,pr,reviewed_external,10627,jflowers,"refactor(#10572): pass Jira dispatch deadlines explicitly to GitLab",https://github.com/fullsend-ai/fullsend/pull/10627
+2026-12-17,fullsend,pr,reviewed_external,10627,jflowers,"refactor(#10572): pass Jira dispatch deadlines explicitly to GitLab",https://github.com/fullsend-ai/fullsend/pull/10627
+2026-12-17,fullsend,pr,reviewed_external,10624,jflowers,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-17,fullsend,pr,reviewed_external,10624,jflowers,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-17,fullsend,pr,reviewed_external,10624,jflowers,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-17,fullsend,pr,reviewed_external,10624,jflowers,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-17,fullsend,pr,reviewed_external,10624,jflowers,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-17,fullsend,pr,reviewed_external,10624,jflowers,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-17,fullsend,pr,reviewed_external,10624,jflowers,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-17,fullsend,pr,reviewed_external,10624,jflowers,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-17,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-17,fullsend,pr,reviewed_external,10618,jflowers,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-17,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-17,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-17,fullsend,pr,reviewed_external,10618,jflowers,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-17,fullsend,pr,reviewed_external,10618,ianw,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-17,fullsend,pr,reviewed_external,10611,Benkapner,"feat(#10528): describe what the repos install update PR changes",https://github.com/fullsend-ai/fullsend/pull/10611
+2026-12-17,fullsend,pr,reviewed_external,10611,Benkapner,"feat(#10528): describe what the repos install update PR changes",https://github.com/fullsend-ai/fullsend/pull/10611
+2026-12-17,fullsend,pr,reviewed_external,10611,Benkapner,"feat(#10528): describe what the repos install update PR changes",https://github.com/fullsend-ai/fullsend/pull/10611
+2026-12-17,fullsend,pr,reviewed_external,10611,Benkapner,"feat(#10528): describe what the repos install update PR changes",https://github.com/fullsend-ai/fullsend/pull/10611
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-17,fullsend,pr,reviewed_external,10607,ianw,"fix(#10594): avoid Jira label catalog scan in add-label",https://github.com/fullsend-ai/fullsend/pull/10607
+2026-12-17,fullsend,pr,reviewed_external,10607,ianw,"fix(#10594): avoid Jira label catalog scan in add-label",https://github.com/fullsend-ai/fullsend/pull/10607
+2026-12-17,fullsend,pr,reviewed_external,10606,dhshah13,"fix(#10572): pace GitLab pipeline creation in the Jira output driver",https://github.com/fullsend-ai/fullsend/pull/10606
+2026-12-17,fullsend,pr,reviewed_external,10606,dhshah13,"fix(#10572): pace GitLab pipeline creation in the Jira output driver",https://github.com/fullsend-ai/fullsend/pull/10606
+2026-12-17,fullsend,pr,reviewed_external,10566,Benkapner,"feat(#10533): add --json output to agent list",https://github.com/fullsend-ai/fullsend/pull/10566
+2026-12-17,fullsend,pr,reviewed_external,10566,Benkapner,"feat(#10533): add --json output to agent list",https://github.com/fullsend-ai/fullsend/pull/10566
+2026-12-17,fullsend,pr,reviewed_external,10564,ianw,"feat(#9726): add gitlab.control_runner_variables for control jobs",https://github.com/fullsend-ai/fullsend/pull/10564
+2026-12-17,fullsend,pr,reviewed_external,10564,ianw,"feat(#9726): add gitlab.control_runner_variables for control jobs",https://github.com/fullsend-ai/fullsend/pull/10564
+2026-12-17,fullsend,pr,reviewed_external,10548,ianw,"feat(repos): show variable values in the install dry run",https://github.com/fullsend-ai/fullsend/pull/10548
+2026-12-17,fullsend,pr,reviewed_external,10548,ianw,"feat(repos): show variable values in the install dry run",https://github.com/fullsend-ai/fullsend/pull/10548
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,gklein,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,gklein,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,gklein,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,jflowers,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,gklein,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,gklein,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10536,Benkapner,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,gklein,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10524,jflowers,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,stoniko,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,stoniko,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,jflowers,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,stoniko,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,stoniko,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-17,fullsend,pr,reviewed_external,10357,Benkapner,"docs(#10264): check required tools before cutting a release",https://github.com/fullsend-ai/fullsend/pull/10357
+2026-12-17,fullsend,pr,reviewed_external,10357,Benkapner,"docs(#10264): check required tools before cutting a release",https://github.com/fullsend-ai/fullsend/pull/10357
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10162,jflowers,"feat(fix): enable Jira provider access for Jira-originated PRs",https://github.com/fullsend-ai/fullsend/pull/10162
+2026-12-17,fullsend,pr,reviewed_external,10140,jflowers,"feat(#10006): mark a cost the runtime did not report",https://github.com/fullsend-ai/fullsend/pull/10140
+2026-12-17,fullsend,pr,reviewed_external,10111,Benkapner,"fix(#10104): write injected CLAUDE.md with a real trailing newline",https://github.com/fullsend-ai/fullsend/pull/10111
+2026-12-17,fullsend,pr,reviewed_external,10111,Benkapner,"fix(#10104): write injected CLAUDE.md with a real trailing newline",https://github.com/fullsend-ai/fullsend/pull/10111
+2026-12-17,fullsend,pr,reviewed_external,10111,Benkapner,"fix(#10104): write injected CLAUDE.md with a real trailing newline",https://github.com/fullsend-ai/fullsend/pull/10111
+2026-12-17,fullsend,pr,reviewed_external,10111,Benkapner,"fix(#10104): write injected CLAUDE.md with a real trailing newline",https://github.com/fullsend-ai/fullsend/pull/10111
+2026-12-17,fullsend,pr,reviewed_external,10085,jflowers,"feat(#5705)!: gate post-scripts and stage scanned CI artifacts",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-17,fullsend,pr,reviewed_external,10085,jflowers,"feat(#5705)!: gate post-scripts and stage scanned CI artifacts",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-17,fullsend,pr,reviewed_external,10085,jflowers,"feat(#5705)!: gate post-scripts and stage scanned CI artifacts",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-17,fullsend,pr,reviewed_external,10085,jflowers,"feat(#5705)!: gate post-scripts and stage scanned CI artifacts",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-17,fullsend,pr,reviewed_external,10085,jflowers,"feat(#5705)!: gate post-scripts and stage scanned CI artifacts",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-17,fullsend,pr,reviewed_external,10085,jflowers,"feat(#5705)!: gate post-scripts and stage scanned CI artifacts",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-17,fullsend,pr,reviewed_external,10085,jflowers,"feat(#5705)!: gate post-scripts and stage scanned CI artifacts",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-17,fullsend,pr,reviewed_external,10085,jflowers,"feat(#5705)!: gate post-scripts and stage scanned CI artifacts",https://github.com/fullsend-ai/fullsend/pull/10085
+2026-12-17,fullsend,pr,reviewed_external,10003,HofniGartner,"fix(#9988): resolve Jira poll built-ins from the Forgejo source",https://github.com/fullsend-ai/fullsend/pull/10003
+2026-12-17,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-17,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-17,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-17,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-17,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-17,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-17,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-17,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-17,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-17,fullsend,pr,reviewed_external,9684,Benkapner,"fix(#9683)!: fail lock --all when config agent discovery fails",https://github.com/fullsend-ai/fullsend/pull/9684
+2026-12-17,fullsend,pr,reviewed_external,9684,Benkapner,"fix(#9683)!: fail lock --all when config agent discovery fails",https://github.com/fullsend-ai/fullsend/pull/9684
+2026-12-17,fullsend,pr,reviewed_external,9684,Benkapner,"fix(#9683)!: fail lock --all when config agent discovery fails",https://github.com/fullsend-ai/fullsend/pull/9684
+2026-12-17,fullsend,pr,reviewed_external,9198,Benkapner,"fix(#9197)!: fail scan context when requested files are unreadable",https://github.com/fullsend-ai/fullsend/pull/9198
+2026-12-17,fullsend,pr,reviewed_external,9198,Benkapner,"fix(#9197)!: fail scan context when requested files are unreadable",https://github.com/fullsend-ai/fullsend/pull/9198
+2026-12-17,fullsend,pr,reviewed_external,9198,Benkapner,"fix(#9197)!: fail scan context when requested files are unreadable",https://github.com/fullsend-ai/fullsend/pull/9198
+2026-12-17,fullsend,pr,reviewed_external,9198,HofniGartner,"fix(#9197)!: fail scan context when requested files are unreadable",https://github.com/fullsend-ai/fullsend/pull/9198
+2026-12-17,fullsend,pr,reviewed_external,6588,jflowers,"feat(harness): add a max_cost_usd budget cap for agent runs",https://github.com/fullsend-ai/fullsend/pull/6588
+2026-12-17,rfe-creator,issue,opened_external,373,astefanutti,"Approved RFEs are re-reviewed on every owner edit: make the approved status an intake boundary (RHAIFIRST-397, rfe-creator side)",https://github.com/fullsend-ai/rfe-creator/issues/373
+2026-12-17,rfe-creator,issue,closed_via_pr_external,367,astefanutti,"Some rubric needs_attention flags are written without needs_attention_source (claude-opus-4-6, 2026-12-15 full run)",https://github.com/fullsend-ai/rfe-creator/issues/367
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,371,astefanutti,"feat(#366): decide the revision hold on which text the review scored",https://github.com/fullsend-ai/rfe-creator/pull/371
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,370,astefanutti,"fix(#367): check every needs_attention flag records its source",https://github.com/fullsend-ai/rfe-creator/pull/370
+2026-12-17,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-17,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-17,rfe-creator,pr,reviewed_external,314,astefanutti,"eval: content-only quality judge graded against the input, evidence fidelity, first-review check, judge sampling and score integrity",https://github.com/fullsend-ai/rfe-creator/pull/314
+2026-12-17,epic-creator,issue,opened_external,151,ravelley,"Post-DONE result-file repair conflicts with dispatcher_turn_discipline allowlist — design question",https://github.com/fullsend-ai/epic-creator/issues/151
+2026-12-17,epic-creator,issue,opened_external,149,ravelley,"Revise agents hand-write YAML frontmatter when creating new epic files, flaking pipeline_protocol",https://github.com/fullsend-ai/epic-creator/issues/149
+2026-12-17,epic-creator,issue,closed_via_pr_external,149,ravelley,"Revise agents hand-write YAML frontmatter when creating new epic files, flaking pipeline_protocol",https://github.com/fullsend-ai/epic-creator/issues/149
+2026-12-17,epic-creator,issue,closed_via_pr_external,129,bcarmeli,"Step 8b names the epic body sections only loosely. With Claude Opus, docs and Investigation epics often rename ""Scope"", and the run fails `artifact_contract`.",https://github.com/fullsend-ai/epic-creator/issues/129
+2026-12-17,epic-creator,issue,closed_via_pr_external,90,astefanutti,"Resolver version selection: one numeric rule with the other stations, hint validation at load, optional pin",https://github.com/fullsend-ai/epic-creator/issues/90
+2026-12-17,epic-creator,pr,reviewed_external,150,MichaelYochpaz,"fix(#149): make revise agent create new epic files body-first",https://github.com/fullsend-ai/epic-creator/pull/150
+2026-12-17,epic-creator,pr,reviewed_external,150,MichaelYochpaz,"fix(#149): make revise agent create new epic files body-first",https://github.com/fullsend-ai/epic-creator/pull/150
+2026-12-17,epic-creator,pr,reviewed_external,144,astefanutti,"feat(#90): select the resolver's architecture release by shared rule",https://github.com/fullsend-ai/epic-creator/pull/144
+2026-12-17,epic-creator,pr,reviewed_external,134,astefanutti,"fix(#129): require literal epic body section headings",https://github.com/fullsend-ai/epic-creator/pull/134
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,epic-creator,pr,reviewed_external,126,astefanutti,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-17,test-creator,pr,reviewed_external,119,fege,"chore: update fullsend per-repo installation",https://github.com/fullsend-ai/test-creator/pull/119
+2026-12-17,agents,issue,opened_external,2527,dhshah13,"post-triage: Jira texts say fullsend's poller ignores triage's own labels",https://github.com/fullsend-ai/agents/issues/2527
+2026-12-17,agents,issue,opened_external,2526,jflowers,"Live behaviour tests route fs: labels through a fullsend pin that predates them",https://github.com/fullsend-ai/agents/issues/2526
+2026-12-17,agents,issue,opened_external,2520,Benkapner,"review: a human dismissal can suppress a different finding on the same unchanged line",https://github.com/fullsend-ai/agents/issues/2520
+2026-12-17,agents,issue,closed_via_pr_external,2332,Benkapner,"review: a finding ID was moved to a different defect at the same place, and the original finding was dropped",https://github.com/fullsend-ai/agents/issues/2332
+2026-12-17,agents,issue,closed_other_external,2244,Aliciapet11,"Code agent: read Jira document attachments as context in code runs",https://github.com/fullsend-ai/agents/issues/2244
+2026-12-17,agents,issue,closed_via_pr_external,2155,Benkapner,"post-code: pre-commit gate skips changed files with non-ASCII names",https://github.com/fullsend-ai/agents/issues/2155
+2026-12-17,agents,issue,closed_via_pr_external,2011,Benkapner,"eval: fail release case selection when yq cannot read annotations",https://github.com/fullsend-ai/agents/issues/2011
+2026-12-17,agents,issue,closed_via_pr_external,1807,jflowers,"review: extract challenger output validation into validate-challenger.sh",https://github.com/fullsend-ai/agents/issues/1807
+2026-12-17,agents,pr,reviewed_external,2519,csoceanu,"test(#2315): add tracker matrix for triage and retro post-scripts",https://github.com/fullsend-ai/agents/pull/2519
+2026-12-17,agents,pr,reviewed_external,2506,csoceanu,"refactor(#2315): reset pre-triage labels through the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2506
+2026-12-17,agents,pr,reviewed_external,2506,csoceanu,"refactor(#2315): reset pre-triage labels through the fullsend CLI",https://github.com/fullsend-ai/agents/pull/2506
+2026-12-17,agents,pr,reviewed_external,2482,jflowers,"refactor(#1807): extract challenger validation into validate-challenger.sh",https://github.com/fullsend-ai/agents/pull/2482
+2026-12-17,agents,pr,reviewed_external,2482,jflowers,"refactor(#1807): extract challenger validation into validate-challenger.sh",https://github.com/fullsend-ai/agents/pull/2482
+2026-12-17,agents,pr,reviewed_external,2482,jflowers,"refactor(#1807): extract challenger validation into validate-challenger.sh",https://github.com/fullsend-ai/agents/pull/2482
+2026-12-17,agents,pr,reviewed_external,2482,jflowers,"refactor(#1807): extract challenger validation into validate-challenger.sh",https://github.com/fullsend-ai/agents/pull/2482
+2026-12-17,agents,pr,reviewed_external,2461,HofniGartner,"fix(#2460): match GitLab prioritize marker at any line start",https://github.com/fullsend-ai/agents/pull/2461
+2026-12-17,agents,pr,reviewed_external,2445,fege,"feat(scribe): populate Jira fields on issue creation [FRFLY-961]",https://github.com/fullsend-ai/agents/pull/2445
+2026-12-17,agents,pr,reviewed_external,2442,fege,"feat(#2244): read Jira document attachments in code runs",https://github.com/fullsend-ai/agents/pull/2442
+2026-12-17,agents,pr,reviewed_external,2442,Benkapner,"feat(#2244): read Jira document attachments in code runs",https://github.com/fullsend-ai/agents/pull/2442
+2026-12-17,agents,pr,reviewed_external,2352,Benkapner,"fix(#2332): keep finding ids on their own concern across re-reviews",https://github.com/fullsend-ai/agents/pull/2352
+2026-12-17,agents,pr,reviewed_external,2352,Benkapner,"fix(#2332): keep finding ids on their own concern across re-reviews",https://github.com/fullsend-ai/agents/pull/2352
+2026-12-17,agents,pr,reviewed_external,2352,Benkapner,"fix(#2332): keep finding ids on their own concern across re-reviews",https://github.com/fullsend-ai/agents/pull/2352
+2026-12-17,agents,pr,reviewed_external,2352,Benkapner,"fix(#2332): keep finding ids on their own concern across re-reviews",https://github.com/fullsend-ai/agents/pull/2352
+2026-12-17,agents,pr,reviewed_external,2352,Benkapner,"fix(#2332): keep finding ids on their own concern across re-reviews",https://github.com/fullsend-ai/agents/pull/2352
+2026-12-17,agents,pr,reviewed_external,2305,Benkapner,"ci(#1738): check skill env vars against released sandbox env contract",https://github.com/fullsend-ai/agents/pull/2305
+2026-12-17,agents,pr,reviewed_external,2305,Benkapner,"ci(#1738): check skill env vars against released sandbox env contract",https://github.com/fullsend-ai/agents/pull/2305
+2026-12-17,agents,pr,reviewed_external,2243,Benkapner,"fix(#2174): time-budget checks survive separate tool calls",https://github.com/fullsend-ai/agents/pull/2243
+2026-12-17,agents,pr,reviewed_external,2243,Benkapner,"fix(#2174): time-budget checks survive separate tool calls",https://github.com/fullsend-ai/agents/pull/2243
+2026-12-17,agents,pr,reviewed_external,2243,Benkapner,"fix(#2174): time-budget checks survive separate tool calls",https://github.com/fullsend-ai/agents/pull/2243
+2026-12-17,agents,pr,reviewed_external,2243,Benkapner,"fix(#2174): time-budget checks survive separate tool calls",https://github.com/fullsend-ai/agents/pull/2243
+2026-12-17,agents,pr,reviewed_external,2241,Benkapner,"fix(#2240): honor connections allowed targets in triage and retro",https://github.com/fullsend-ai/agents/pull/2241
+2026-12-17,agents,pr,reviewed_external,2156,Benkapner,"fix(#2155): pass non-ASCII changed paths to the pre-commit gate",https://github.com/fullsend-ai/agents/pull/2156
+2026-12-17,agents,pr,reviewed_external,2156,Benkapner,"fix(#2155): pass non-ASCII changed paths to the pre-commit gate",https://github.com/fullsend-ai/agents/pull/2156
+2026-12-17,agents,pr,reviewed_external,2156,Benkapner,"fix(#2155): pass non-ASCII changed paths to the pre-commit gate",https://github.com/fullsend-ai/agents/pull/2156
+2026-12-17,agents,pr,reviewed_external,2014,Benkapner,"fix(#2011): fail release case selection when yq cannot read annotations",https://github.com/fullsend-ai/agents/pull/2014
+2026-12-17,agents,pr,reviewed_external,1998,csoceanu,"fix(triage)!: delegate Jira close transitions to fullsend CLI",https://github.com/fullsend-ai/agents/pull/1998
+2026-12-17,agents,pr,reviewed_external,1963,Benkapner,"fix(#1962): use [0-9] in scribe phone-number scrubbers",https://github.com/fullsend-ai/agents/pull/1963
+2026-12-17,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-17,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-17,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-17,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-17,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-17,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-17,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-17,agents,pr,reviewed_external,1895,Benkapner,"fix(#1882): back off on sandbox permission denials in code/fix agents",https://github.com/fullsend-ai/agents/pull/1895
+2026-12-17,agents,pr,reviewed_external,1895,Benkapner,"fix(#1882): back off on sandbox permission denials in code/fix agents",https://github.com/fullsend-ai/agents/pull/1895
+2026-12-17,org,issue,opened_external,160,lipka28,"Triage request: lipka28",https://github.com/fullsend-ai/org/issues/160
+2026-12-17,orgpulse,pr,reviewed_external,33,michaelkleinhenz," Replace CSV-based Rover authorization with live IPA LDAP lookups",https://github.com/fullsend-ai/orgpulse/pull/33
+2026-12-17,orgpulse,pr,reviewed_external,33,michaelkleinhenz," Replace CSV-based Rover authorization with live IPA LDAP lookups",https://github.com/fullsend-ai/orgpulse/pull/33
