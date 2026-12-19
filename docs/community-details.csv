@@ -7985,3 +7985,102 @@ date,repo,type,event,number,actor,title,url
 2026-12-17,org,issue,opened_external,160,lipka28,"Triage request: lipka28",https://github.com/fullsend-ai/org/issues/160
 2026-12-17,orgpulse,pr,reviewed_external,33,michaelkleinhenz," Replace CSV-based Rover authorization with live IPA LDAP lookups",https://github.com/fullsend-ai/orgpulse/pull/33
 2026-12-17,orgpulse,pr,reviewed_external,33,michaelkleinhenz," Replace CSV-based Rover authorization with live IPA LDAP lookups",https://github.com/fullsend-ai/orgpulse/pull/33
+2026-12-18,fullsend,issue,opened_external,10639,jflowers,"inference provision and status: take many repos, or a repos.yaml, in one run",https://github.com/fullsend-ai/fullsend/issues/10639
+2026-12-18,fullsend,issue,opened_external,10638,danmacpherson,"Seed the job's OIDC assertion into the sandbox jira provider for secretless repositories (ADR 0181)",https://github.com/fullsend-ai/fullsend/issues/10638
+2026-12-18,fullsend,issue,opened_external,10636,jflowers,"Cut a release that includes canonical fs:* label routing in reusable-dispatch.yml",https://github.com/fullsend-ai/fullsend/issues/10636
+2026-12-18,fullsend,issue,opened_external,10632,ianw,"CODE_ALLOWED_TARGET_BRANCHES: '' defaults in the dispatch workflow, GitLab template and local-run docs go stale once agents#2528 lands",https://github.com/fullsend-ai/fullsend/issues/10632
+2026-12-18,fullsend,issue,closed_other_external,10638,danmacpherson,"Seed the job's OIDC assertion into the sandbox jira provider for secretless repositories (ADR 0181)",https://github.com/fullsend-ai/fullsend/issues/10638
+2026-12-18,fullsend,issue,closed_other_external,10636,jflowers,"Cut a release that includes canonical fs:* label routing in reusable-dispatch.yml",https://github.com/fullsend-ai/fullsend/issues/10636
+2026-12-18,fullsend,issue,closed_other_external,10623,andrewevansrh,"Resolve artifact-staging scope for PR #10085",https://github.com/fullsend-ai/fullsend/issues/10623
+2026-12-18,fullsend,issue,closed_other_external,10620,andrewevansrh,"Track snapshot-based CI artifact uploads separately from #5705",https://github.com/fullsend-ai/fullsend/issues/10620
+2026-12-18,fullsend,issue,closed_other_external,10619,andrewevansrh,"Track per-file size limits for artifact staging separately from #5705",https://github.com/fullsend-ai/fullsend/issues/10619
+2026-12-18,fullsend,issue,closed_via_pr_external,10594,jasonawant,"fullsend issues add-label --only-if-exists hits 'list labels: pagination limit reached' on large Jira Cloud tenants and runs LabelExists before checking existing issue labels",https://github.com/fullsend-ai/fullsend/issues/10594
+2026-12-18,fullsend,issue,closed_via_pr_external,10523,csoceanu,"jira: triage-added ready-to-code label does not hand off to code under actor authorization",https://github.com/fullsend-ai/fullsend/issues/10523
+2026-12-18,fullsend,issue,closed_via_pr_external,10369,tpouyer,"Bound the behaviour cleanup's preparatory forge reads by the cleanup context",https://github.com/fullsend-ai/fullsend/issues/10369
+2026-12-18,fullsend,pr,reviewed_external,10642,jflowers,"ci(#10407): report a failed poll in the Jira poll batch check",https://github.com/fullsend-ai/fullsend/pull/10642
+2026-12-18,fullsend,pr,reviewed_external,10642,jflowers,"ci(#10407): report a failed poll in the Jira poll batch check",https://github.com/fullsend-ai/fullsend/pull/10642
+2026-12-18,fullsend,pr,reviewed_external,10642,jflowers,"ci(#10407): report a failed poll in the Jira poll batch check",https://github.com/fullsend-ai/fullsend/pull/10642
+2026-12-18,fullsend,pr,reviewed_external,10642,jflowers,"ci(#10407): report a failed poll in the Jira poll batch check",https://github.com/fullsend-ai/fullsend/pull/10642
+2026-12-18,fullsend,pr,reviewed_external,10642,jflowers,"ci(#10407): report a failed poll in the Jira poll batch check",https://github.com/fullsend-ai/fullsend/pull/10642
+2026-12-18,fullsend,pr,reviewed_external,10641,jflowers,"test(jirapoll): rename tests to the TestXxx_Description pattern",https://github.com/fullsend-ai/fullsend/pull/10641
+2026-12-18,fullsend,pr,reviewed_external,10641,jflowers,"test(jirapoll): rename tests to the TestXxx_Description pattern",https://github.com/fullsend-ai/fullsend/pull/10641
+2026-12-18,fullsend,pr,reviewed_external,10640,jflowers,"ci(#10408): give each batch-check record job only its own digest",https://github.com/fullsend-ai/fullsend/pull/10640
+2026-12-18,fullsend,pr,reviewed_external,10640,jflowers,"ci(#10408): give each batch-check record job only its own digest",https://github.com/fullsend-ai/fullsend/pull/10640
+2026-12-18,fullsend,pr,reviewed_external,10640,jflowers,"ci(#10408): give each batch-check record job only its own digest",https://github.com/fullsend-ai/fullsend/pull/10640
+2026-12-18,fullsend,pr,reviewed_external,10640,jflowers,"ci(#10408): give each batch-check record job only its own digest",https://github.com/fullsend-ai/fullsend/pull/10640
+2026-12-18,fullsend,pr,reviewed_external,10633,ianw,"chore(#10632): drop inert CODE_ALLOWED_TARGET_BRANCHES host defaults",https://github.com/fullsend-ai/fullsend/pull/10633
+2026-12-18,fullsend,pr,reviewed_external,10633,tpouyer,"chore(#10632): drop inert CODE_ALLOWED_TARGET_BRANCHES host defaults",https://github.com/fullsend-ai/fullsend/pull/10633
+2026-12-18,fullsend,pr,reviewed_external,10633,tpouyer,"chore(#10632): drop inert CODE_ALLOWED_TARGET_BRANCHES host defaults",https://github.com/fullsend-ai/fullsend/pull/10633
+2026-12-18,fullsend,pr,reviewed_external,10633,tpouyer,"chore(#10632): drop inert CODE_ALLOWED_TARGET_BRANCHES host defaults",https://github.com/fullsend-ai/fullsend/pull/10633
+2026-12-18,fullsend,pr,reviewed_external,10633,tpouyer,"chore(#10632): drop inert CODE_ALLOWED_TARGET_BRANCHES host defaults",https://github.com/fullsend-ai/fullsend/pull/10633
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10631,jflowers,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,reviewed_external,10618,ianw,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,jflowers,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,ianw,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10618,jwm4,"docs(contributing): add manual review guidelines",https://github.com/fullsend-ai/fullsend/pull/10618
+2026-12-18,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-18,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-18,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-18,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-18,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-18,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-18,fullsend,pr,reviewed_external,10514,ianw,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-18,strat-creator,issue,opened_external,169,jctanner,"Soften absolute phrases in the strategy scoring rubric (assess-strat)",https://github.com/fullsend-ai/strat-creator/issues/169
+2026-12-18,strat-creator,issue,closed_via_pr_external,169,jctanner,"Soften absolute phrases in the strategy scoring rubric (assess-strat)",https://github.com/fullsend-ai/strat-creator/issues/169
+2026-12-18,strat-creator,pr,reviewed_external,168,fege,"assess-strat: soften absolute phrases in the scoring rubric levels",https://github.com/fullsend-ai/strat-creator/pull/168
+2026-12-18,strat-creator,pr,reviewed_external,168,fege,"assess-strat: soften absolute phrases in the scoring rubric levels",https://github.com/fullsend-ai/strat-creator/pull/168
+2026-12-18,strat-creator,pr,reviewed_external,168,jwm4,"assess-strat: soften absolute phrases in the scoring rubric levels",https://github.com/fullsend-ai/strat-creator/pull/168
+2026-12-18,strat-creator,pr,reviewed_external,168,fege,"assess-strat: soften absolute phrases in the scoring rubric levels",https://github.com/fullsend-ai/strat-creator/pull/168
+2026-12-18,strat-creator,pr,reviewed_external,168,jwm4,"assess-strat: soften absolute phrases in the scoring rubric levels",https://github.com/fullsend-ai/strat-creator/pull/168
+2026-12-18,epic-creator,issue,opened_external,156,ravelley,"Out-of-range agent signal values surface only at judge time (case-021: human_process_gates=-2)",https://github.com/fullsend-ai/epic-creator/issues/156
+2026-12-18,epic-creator,issue,opened_external,155,ravelley,"Agents can modify earlier phases' validated artifacts during a later phase's window — absorbed silently by the drift gate",https://github.com/fullsend-ai/epic-creator/issues/155
+2026-12-18,epic-creator,issue,opened_external,152,ravelley,"main's artifact_contract/dag_valid eval gates are red — judges demand artifacts the AISDLC-61 skill no longer emits",https://github.com/fullsend-ai/epic-creator/issues/152
+2026-12-18,epic-creator,issue,closed_via_pr_external,152,ravelley,"main's artifact_contract/dag_valid eval gates are red — judges demand artifacts the AISDLC-61 skill no longer emits",https://github.com/fullsend-ai/epic-creator/issues/152
+2026-12-18,epic-creator,pr,reviewed_external,157,ravelley,"fix(#156): fail out-of-range AI signal values at scoring",https://github.com/fullsend-ai/epic-creator/pull/157
+2026-12-18,epic-creator,pr,reviewed_external,157,ravelley,"fix(#156): fail out-of-range AI signal values at scoring",https://github.com/fullsend-ai/epic-creator/pull/157
+2026-12-18,epic-creator,pr,reviewed_external,153,amastbau,"fix(#152): stage workloads/ into eval case workspaces",https://github.com/fullsend-ai/epic-creator/pull/153
+2026-12-18,epic-creator,pr,reviewed_external,153,ravelley,"fix(#152): stage workloads/ into eval case workspaces",https://github.com/fullsend-ai/epic-creator/pull/153
+2026-12-18,epic-creator,pr,reviewed_external,153,ravelley,"fix(#152): stage workloads/ into eval case workspaces",https://github.com/fullsend-ai/epic-creator/pull/153
+2026-12-18,epic-creator,pr,reviewed_external,153,amastbau,"fix(#152): stage workloads/ into eval case workspaces",https://github.com/fullsend-ai/epic-creator/pull/153
+2026-12-18,epic-creator,pr,reviewed_external,126,amastbau,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-18,epic-creator,pr,reviewed_external,126,amastbau,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-18,epic-creator,pr,reviewed_external,126,amastbau,"feat(epic-decompose): port the cap-evolve-optimized skill (#82)",https://github.com/fullsend-ai/epic-creator/pull/126
+2026-12-18,test-creator,issue,opened_external,122,fege,"test-plan-review: no re-score after final revision cycle leaves review stale",https://github.com/fullsend-ai/test-creator/issues/122
+2026-12-18,test-creator,issue,opened_external,121,fege,"test-plan-review: revision cycle games the TBD classifier with no-op rewording",https://github.com/fullsend-ai/test-creator/issues/121
+2026-12-18,test-creator,issue,opened_external,120,fege,"test-plan-review: revision loop fabricates facts on unfixable mutations",https://github.com/fullsend-ai/test-creator/issues/120
+2026-12-18,agents,issue,closed_via_pr_external,2527,dhshah13,"post-triage: Jira texts say fullsend's poller ignores triage's own labels",https://github.com/fullsend-ai/agents/issues/2527
+2026-12-18,agents,issue,closed_via_pr_external,2288,ianw,"CODE_ALLOWED_TARGET_BRANCHES not allowed in harness of repos.yaml",https://github.com/fullsend-ai/agents/issues/2288
+2026-12-18,agents,pr,reviewed_external,2534,jflowers,"fix(#2527): say when labels that triage adds on Jira start agents",https://github.com/fullsend-ai/agents/pull/2534
+2026-12-18,agents,pr,reviewed_external,2534,jflowers,"fix(#2527): say when labels that triage adds on Jira start agents",https://github.com/fullsend-ai/agents/pull/2534
+2026-12-18,agents,pr,reviewed_external,2534,jflowers,"fix(#2527): say when labels that triage adds on Jira start agents",https://github.com/fullsend-ai/agents/pull/2534
+2026-12-18,agents,pr,reviewed_external,2528,ianw,"fix(#2288): let harness block set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2528
+2026-12-18,agents,pr,reviewed_external,2528,ianw,"fix(#2288): let harness block set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2528
+2026-12-18,agents,pr,reviewed_external,2528,ianw,"fix(#2288): let harness block set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2528
+2026-12-18,agents,pr,reviewed_external,2528,ianw,"fix(#2288): let harness block set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2528
+2026-12-18,agents,pr,reviewed_external,2528,ianw,"fix(#2288): let harness block set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2528
+2026-12-18,org,issue,opened_external,166,amastbau,"Write request: amastbau",https://github.com/fullsend-ai/org/issues/166
+2026-12-18,org,issue,opened_external,165,jwm4,"Overlapping peribolos apply runs can undo a just-merged membership grant",https://github.com/fullsend-ai/org/issues/165
+2026-12-18,org,issue,opened_external,161,stoniko,"Triage request: stoniko",https://github.com/fullsend-ai/org/issues/161
+2026-12-18,org,issue,closed_via_pr_external,161,stoniko,"Triage request: stoniko",https://github.com/fullsend-ai/org/issues/161
+2026-12-18,org,issue,closed_via_pr_external,160,lipka28,"Triage request: lipka28",https://github.com/fullsend-ai/org/issues/160
+2026-12-18,org,issue,closed_via_pr_external,142,gklein,"Maintainer nomination: gklein",https://github.com/fullsend-ai/org/issues/142
+2026-12-18,org,pr,reviewed_external,164,jwm4,"chore(#142): grant gklein maintainer access",https://github.com/fullsend-ai/org/pull/164
+2026-12-18,org,pr,reviewed_external,163,jwm4,"chore(#161): grant stoniko triage access",https://github.com/fullsend-ai/org/pull/163
+2026-12-18,org,pr,reviewed_external,162,jwm4,"chore(#160): grant lipka28 triage access",https://github.com/fullsend-ai/org/pull/162
+2026-12-18,org,pr,reviewed_external,162,jwm4,"chore(#160): grant lipka28 triage access",https://github.com/fullsend-ai/org/pull/162

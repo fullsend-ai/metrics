@@ -23685,3 +23685,83 @@ date,repo,type,event,number,title,url
 2026-12-17,react-shopping-cart,issue,closed,151,"Follow up PR #150: document the code-agent Jira transition and verify the TSTAPP transition name",https://github.com/fullsend-ai/react-shopping-cart/issues/151
 2026-12-17,orgpulse,pr,opened,35,"fix(products): allow creation without teams",https://github.com/fullsend-ai/orgpulse/pull/35
 2026-12-17,orgpulse,pr,merged,35,"fix(products): allow creation without teams",https://github.com/fullsend-ai/orgpulse/pull/35
+2026-12-18,coverport,pr,opened,215,"docs: update skill links for the fullsend-ai move",https://github.com/fullsend-ai/coverport/pull/215
+2026-12-18,fullsend,pr,opened,10642,"ci(#10407): report a failed poll in the Jira poll batch check",https://github.com/fullsend-ai/fullsend/pull/10642
+2026-12-18,fullsend,pr,opened,10641,"test(jirapoll): rename tests to the TestXxx_Description pattern",https://github.com/fullsend-ai/fullsend/pull/10641
+2026-12-18,fullsend,pr,opened,10640,"ci(#10408): give each batch-check record job only its own digest",https://github.com/fullsend-ai/fullsend/pull/10640
+2026-12-18,fullsend,pr,opened,10635,"feat(gitlab): fold superseded agent result comments",https://github.com/fullsend-ai/fullsend/pull/10635
+2026-12-18,fullsend,pr,opened,10634,"fix(#10612): accept GitLab work item URLs in label changes",https://github.com/fullsend-ai/fullsend/pull/10634
+2026-12-18,fullsend,pr,opened,10633,"chore(#10632): drop inert CODE_ALLOWED_TARGET_BRANCHES host defaults",https://github.com/fullsend-ai/fullsend/pull/10633
+2026-12-18,fullsend,pr,opened,10631,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,opened,10630,"chore(deps): update dependency @anthropic-ai/claude-code to v2.1.353",https://github.com/fullsend-ai/fullsend/pull/10630
+2026-12-18,fullsend,pr,merged,10640,"ci(#10408): give each batch-check record job only its own digest",https://github.com/fullsend-ai/fullsend/pull/10640
+2026-12-18,fullsend,pr,merged,10624,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-18,fullsend,pr,merged,10607,"fix(#10594): avoid Jira label catalog scan in add-label",https://github.com/fullsend-ai/fullsend/pull/10607
+2026-12-18,fullsend,pr,merged,10524,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-18,fullsend,pr,merged,10458,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-18,fullsend,pr,merged,10329,"feat(#7421): enforce the GitLab fullsend-fix opt-in gate",https://github.com/fullsend-ai/fullsend/pull/10329
+2026-12-18,fullsend,issue,opened,10639,"inference provision and status: take many repos, or a repos.yaml, in one run",https://github.com/fullsend-ai/fullsend/issues/10639
+2026-12-18,fullsend,issue,opened,10638,"Seed the job's OIDC assertion into the sandbox jira provider for secretless repositories (ADR 0181)",https://github.com/fullsend-ai/fullsend/issues/10638
+2026-12-18,fullsend,issue,opened,10637,"forceRemoveAll attempts to chmod parent when download target is missing",https://github.com/fullsend-ai/fullsend/issues/10637
+2026-12-18,fullsend,issue,opened,10636,"Cut a release that includes canonical fs:* label routing in reusable-dispatch.yml",https://github.com/fullsend-ai/fullsend/issues/10636
+2026-12-18,fullsend,issue,opened,10632,"CODE_ALLOWED_TARGET_BRANCHES: '' defaults in the dispatch workflow, GitLab template and local-run docs go stale once agents#2528 lands",https://github.com/fullsend-ai/fullsend/issues/10632
+2026-12-18,fullsend,issue,closed,10638,"Seed the job's OIDC assertion into the sandbox jira provider for secretless repositories (ADR 0181)",https://github.com/fullsend-ai/fullsend/issues/10638
+2026-12-18,fullsend,issue,closed,10636,"Cut a release that includes canonical fs:* label routing in reusable-dispatch.yml",https://github.com/fullsend-ai/fullsend/issues/10636
+2026-12-18,fullsend,issue,closed,10623,"Resolve artifact-staging scope for PR #10085",https://github.com/fullsend-ai/fullsend/issues/10623
+2026-12-18,fullsend,issue,closed,10620,"Track snapshot-based CI artifact uploads separately from #5705",https://github.com/fullsend-ai/fullsend/issues/10620
+2026-12-18,fullsend,issue,closed,10619,"Track per-file size limits for artifact staging separately from #5705",https://github.com/fullsend-ai/fullsend/issues/10619
+2026-12-18,fullsend,issue,closed,10594,"fullsend issues add-label --only-if-exists hits 'list labels: pagination limit reached' on large Jira Cloud tenants and runs LabelExists before checking existing issue labels",https://github.com/fullsend-ai/fullsend/issues/10594
+2026-12-18,fullsend,issue,closed,10523,"jira: triage-added ready-to-code label does not hand off to code under actor authorization",https://github.com/fullsend-ai/fullsend/issues/10523
+2026-12-18,fullsend,issue,closed,10408,"jira-poll-batch-check-dispatch: pass each record job only its own digest",https://github.com/fullsend-ai/fullsend/issues/10408
+2026-12-18,fullsend,issue,closed,10369,"Bound the behaviour cleanup's preparatory forge reads by the cleanup context",https://github.com/fullsend-ai/fullsend/issues/10369
+2026-12-18,fullsend,issue,closed,7421,"Track the GitLab fullsend-fix human-opt-in parity gap as its own issue instead of only in docs/agents/fix.md",https://github.com/fullsend-ai/fullsend/issues/7421
+2026-12-18,strat-creator,pr,merged,168,"assess-strat: soften absolute phrases in the scoring rubric levels",https://github.com/fullsend-ai/strat-creator/pull/168
+2026-12-18,strat-creator,issue,opened,169,"Soften absolute phrases in the strategy scoring rubric (assess-strat)",https://github.com/fullsend-ai/strat-creator/issues/169
+2026-12-18,strat-creator,issue,closed,169,"Soften absolute phrases in the strategy scoring rubric (assess-strat)",https://github.com/fullsend-ai/strat-creator/issues/169
+2026-12-18,epic-creator,pr,opened,164,"AISDLC-991 (WI-09): clear stale tmp/fetch-skips.yaml at init",https://github.com/fullsend-ai/epic-creator/pull/164
+2026-12-18,epic-creator,pr,opened,163,"AISDLC-991 (WI-06): cleanup_epics revokes journal records; submit refuses revoked keys",https://github.com/fullsend-ai/epic-creator/pull/163
+2026-12-18,epic-creator,pr,opened,162,"AISDLC-991 (WI-05): recover journal-backed creates before the fresh-breakdown preflight",https://github.com/fullsend-ai/epic-creator/pull/162
+2026-12-18,epic-creator,pr,opened,161,"AISDLC-991 (WI-03): load_registry validates policy containment before reading, one policy pass",https://github.com/fullsend-ai/epic-creator/pull/161
+2026-12-18,epic-creator,pr,opened,160,"AISDLC-991 (WI-02): drop unused urllib.parse import in _reconcile_ambiguous_intent",https://github.com/fullsend-ai/epic-creator/pull/160
+2026-12-18,epic-creator,pr,opened,159,"AISDLC-991 (WI-01): combined-mode download failure skips the ticket, not the batch",https://github.com/fullsend-ai/epic-creator/pull/159
+2026-12-18,epic-creator,pr,opened,158,"fix(#152): refuse to dispatch when a bound policy file is missing on disk",https://github.com/fullsend-ai/epic-creator/pull/158
+2026-12-18,epic-creator,pr,opened,157,"fix(#156): fail out-of-range AI signal values at scoring",https://github.com/fullsend-ai/epic-creator/pull/157
+2026-12-18,epic-creator,pr,opened,154,"fix(#152): verify the workloads/ staging copy is complete",https://github.com/fullsend-ai/epic-creator/pull/154
+2026-12-18,epic-creator,pr,opened,153,"fix(#152): stage workloads/ into eval case workspaces",https://github.com/fullsend-ai/epic-creator/pull/153
+2026-12-18,epic-creator,pr,merged,153,"fix(#152): stage workloads/ into eval case workspaces",https://github.com/fullsend-ai/epic-creator/pull/153
+2026-12-18,epic-creator,issue,opened,156,"Out-of-range agent signal values surface only at judge time (case-021: human_process_gates=-2)",https://github.com/fullsend-ai/epic-creator/issues/156
+2026-12-18,epic-creator,issue,opened,155,"Agents can modify earlier phases' validated artifacts during a later phase's window — absorbed silently by the drift gate",https://github.com/fullsend-ai/epic-creator/issues/155
+2026-12-18,epic-creator,issue,opened,152,"main's artifact_contract/dag_valid eval gates are red — judges demand artifacts the AISDLC-61 skill no longer emits",https://github.com/fullsend-ai/epic-creator/issues/152
+2026-12-18,epic-creator,issue,closed,152,"main's artifact_contract/dag_valid eval gates are red — judges demand artifacts the AISDLC-61 skill no longer emits",https://github.com/fullsend-ai/epic-creator/issues/152
+2026-12-18,test-creator,pr,opened,123,"fix(test-plan-review): forbid ungrounded claims in revisions",https://github.com/fullsend-ai/test-creator/pull/123
+2026-12-18,test-creator,issue,opened,122,"test-plan-review: no re-score after final revision cycle leaves review stale",https://github.com/fullsend-ai/test-creator/issues/122
+2026-12-18,test-creator,issue,opened,121,"test-plan-review: revision cycle games the TBD classifier with no-op rewording",https://github.com/fullsend-ai/test-creator/issues/121
+2026-12-18,test-creator,issue,opened,120,"test-plan-review: revision loop fabricates facts on unfixable mutations",https://github.com/fullsend-ai/test-creator/issues/120
+2026-12-18,agents,pr,opened,2537,"build(#2526): pin fullsend to main c277d0da2 for canonical label routing",https://github.com/fullsend-ai/agents/pull/2537
+2026-12-18,agents,pr,opened,2536,"ci(#2353): resolve grouped and pseudo-version fullsend pins for the harness lint",https://github.com/fullsend-ai/agents/pull/2536
+2026-12-18,agents,pr,opened,2534,"fix(#2527): say when labels that triage adds on Jira start agents",https://github.com/fullsend-ai/agents/pull/2534
+2026-12-18,agents,pr,opened,2531,"fix(#2527): say when labels that triage adds on Jira start agents",https://github.com/fullsend-ai/agents/pull/2531
+2026-12-18,agents,pr,opened,2528,"fix(#2288): let harness block set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2528
+2026-12-18,agents,pr,merged,2534,"fix(#2527): say when labels that triage adds on Jira start agents",https://github.com/fullsend-ai/agents/pull/2534
+2026-12-18,agents,pr,merged,2528,"fix(#2288): let harness block set CODE_ALLOWED_TARGET_BRANCHES",https://github.com/fullsend-ai/agents/pull/2528
+2026-12-18,agents,pr,closed,2531,"fix(#2527): say when labels that triage adds on Jira start agents",https://github.com/fullsend-ai/agents/pull/2531
+2026-12-18,agents,issue,opened,2535,"pre-code.sh should deterministically create the feature branch before launching the code agent sandbox",https://github.com/fullsend-ai/agents/issues/2535
+2026-12-18,agents,issue,opened,2533,"Fix agent should perform semantic contract search across sibling docs rather than literal phrase grepping",https://github.com/fullsend-ai/agents/issues/2533
+2026-12-18,agents,issue,opened,2532,"Audit module-level contract docstrings for drift when code execution passes change",https://github.com/fullsend-ai/agents/issues/2532
+2026-12-18,agents,issue,opened,2530,"pr-review/correctness: audit consumer test suites when modifying shared test doubles or mock contracts",https://github.com/fullsend-ai/agents/issues/2530
+2026-12-18,agents,issue,opened,2529,"Review agent: verify modified functions against repository cyclomatic complexity ceilings",https://github.com/fullsend-ai/agents/issues/2529
+2026-12-18,agents,issue,closed,2527,"post-triage: Jira texts say fullsend's poller ignores triage's own labels",https://github.com/fullsend-ai/agents/issues/2527
+2026-12-18,agents,issue,closed,2288,"CODE_ALLOWED_TARGET_BRANCHES not allowed in harness of repos.yaml",https://github.com/fullsend-ai/agents/issues/2288
+2026-12-18,org,pr,opened,164,"chore(#142): grant gklein maintainer access",https://github.com/fullsend-ai/org/pull/164
+2026-12-18,org,pr,opened,163,"chore(#161): grant stoniko triage access",https://github.com/fullsend-ai/org/pull/163
+2026-12-18,org,pr,opened,162,"chore(#160): grant lipka28 triage access",https://github.com/fullsend-ai/org/pull/162
+2026-12-18,org,pr,merged,164,"chore(#142): grant gklein maintainer access",https://github.com/fullsend-ai/org/pull/164
+2026-12-18,org,pr,merged,163,"chore(#161): grant stoniko triage access",https://github.com/fullsend-ai/org/pull/163
+2026-12-18,org,pr,merged,162,"chore(#160): grant lipka28 triage access",https://github.com/fullsend-ai/org/pull/162
+2026-12-18,org,issue,opened,166,"Write request: amastbau",https://github.com/fullsend-ai/org/issues/166
+2026-12-18,org,issue,opened,165,"Overlapping peribolos apply runs can undo a just-merged membership grant",https://github.com/fullsend-ai/org/issues/165
+2026-12-18,org,issue,opened,161,"Triage request: stoniko",https://github.com/fullsend-ai/org/issues/161
+2026-12-18,org,issue,closed,161,"Triage request: stoniko",https://github.com/fullsend-ai/org/issues/161
+2026-12-18,org,issue,closed,160,"Triage request: lipka28",https://github.com/fullsend-ai/org/issues/160
+2026-12-18,org,issue,closed,142,"Maintainer nomination: gklein",https://github.com/fullsend-ai/org/issues/142
+2026-12-18,orgpulse,pr,merged,33," Replace CSV-based Rover authorization with live IPA LDAP lookups",https://github.com/fullsend-ai/orgpulse/pull/33

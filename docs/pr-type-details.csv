@@ -3118,3 +3118,11 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-17,agents,2156,fix(#2155): pass non-ASCII changed paths to the pre-commit gate,fix,external,2155,Benkapner,https://github.com/fullsend-ai/agents/pull/2156
 2026-12-17,agents,2014,fix(#2011): fail release case selection when yq cannot read annotations,fix,external,2011,Benkapner,https://github.com/fullsend-ai/agents/pull/2014
 2026-12-17,agents,1895,fix(#1882): back off on sandbox permission denials in code/fix agents,fix,core,1882,ralphbean,https://github.com/fullsend-ai/agents/pull/1895
+2026-12-18,fullsend,10640,ci(#10408): give each batch-check record job only its own digest,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10640
+2026-12-18,fullsend,10624,feat(jirapoll)!: let bot-added labels start agents on Jira,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-18,fullsend,10607,fix(#10594): avoid Jira label catalog scan in add-label,fix,external,10594,jasonawant,https://github.com/fullsend-ai/fullsend/pull/10607
+2026-12-18,fullsend,10524,feat(#1715)!: skip automatic review when a draft PR is opened or pushed,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-18,fullsend,10458,refactor(#10369): bound the cleanup's preparatory forge reads,other,,,,https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-18,fullsend,10329,feat(#7421): enforce the GitLab fullsend-fix opt-in gate,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10329
+2026-12-18,agents,2534,fix(#2527): say when labels that triage adds on Jira start agents,fix,external,2527,dhshah13,https://github.com/fullsend-ai/agents/pull/2534
+2026-12-18,agents,2528,fix(#2288): let harness block set CODE_ALLOWED_TARGET_BRANCHES,fix,external,2288,ianw,https://github.com/fullsend-ai/agents/pull/2528
