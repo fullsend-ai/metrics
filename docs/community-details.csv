@@ -8084,3 +8084,31 @@ date,repo,type,event,number,actor,title,url
 2026-12-18,org,pr,reviewed_external,163,jwm4,"chore(#161): grant stoniko triage access",https://github.com/fullsend-ai/org/pull/163
 2026-12-18,org,pr,reviewed_external,162,jwm4,"chore(#160): grant lipka28 triage access",https://github.com/fullsend-ai/org/pull/162
 2026-12-18,org,pr,reviewed_external,162,jwm4,"chore(#160): grant lipka28 triage access",https://github.com/fullsend-ai/org/pull/162
+2026-12-19,fullsend,issue,opened_external,10646,dhshah13,"e2e: behaviour runs past the merge queue's 60-minute check timeout when the suite needs its infra retry",https://github.com/fullsend-ai/fullsend/issues/10646
+2026-12-19,fullsend,issue,opened_external,10644,dhshah13,"forge/github: escape branch and ref names in REST request URLs",https://github.com/fullsend-ai/fullsend/issues/10644
+2026-12-19,fullsend,issue,closed_via_pr_external,10644,dhshah13,"forge/github: escape branch and ref names in REST request URLs",https://github.com/fullsend-ai/fullsend/issues/10644
+2026-12-19,fullsend,pr,reviewed_external,10645,jflowers,"fix(#10644): escape branch and ref names in GitHub REST request URLs",https://github.com/fullsend-ai/fullsend/pull/10645
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-19,agents,issue,opened_external,2539,jflowers,"validate-challenger.sh:15 still references the removed risk-tier1.sh",https://github.com/fullsend-ai/agents/issues/2539

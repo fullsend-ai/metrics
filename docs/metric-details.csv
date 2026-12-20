@@ -23765,3 +23765,29 @@ date,repo,type,event,number,title,url
 2026-12-18,org,issue,closed,160,"Triage request: lipka28",https://github.com/fullsend-ai/org/issues/160
 2026-12-18,org,issue,closed,142,"Maintainer nomination: gklein",https://github.com/fullsend-ai/org/issues/142
 2026-12-18,orgpulse,pr,merged,33," Replace CSV-based Rover authorization with live IPA LDAP lookups",https://github.com/fullsend-ai/orgpulse/pull/33
+2026-12-19,fullsend,pr,opened,10645,"fix(#10644): escape branch and ref names in GitHub REST request URLs",https://github.com/fullsend-ai/fullsend/pull/10645
+2026-12-19,fullsend,pr,opened,10643,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-19,fullsend,pr,merged,10645,"fix(#10644): escape branch and ref names in GitHub REST request URLs",https://github.com/fullsend-ai/fullsend/pull/10645
+2026-12-19,fullsend,pr,merged,10642,"ci(#10407): report a failed poll in the Jira poll batch check",https://github.com/fullsend-ai/fullsend/pull/10642
+2026-12-19,fullsend,pr,merged,10641,"test(jirapoll): rename tests to the TestXxx_Description pattern",https://github.com/fullsend-ai/fullsend/pull/10641
+2026-12-19,fullsend,pr,closed,10410,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
+2026-12-19,fullsend,issue,opened,10646,"e2e: behaviour runs past the merge queue's 60-minute check timeout when the suite needs its infra retry",https://github.com/fullsend-ai/fullsend/issues/10646
+2026-12-19,fullsend,issue,opened,10644,"forge/github: escape branch and ref names in REST request URLs",https://github.com/fullsend-ai/fullsend/issues/10644
+2026-12-19,fullsend,issue,closed,10644,"forge/github: escape branch and ref names in REST request URLs",https://github.com/fullsend-ai/fullsend/issues/10644
+2026-12-19,fullsend,issue,closed,10407,"jira-poll-batch-check: report a failed poll, not an empty batch, when 'Poll a fake Jira' fails early",https://github.com/fullsend-ai/fullsend/issues/10407
+2026-12-19,fullsend,issue,closed,10405,"Rename internal/jirapoll and hack/prove-jira-poll-batch tests to the TestXxx_Description pattern",https://github.com/fullsend-ai/fullsend/issues/10405
+2026-12-19,epic-creator,pr,opened,177,"AISDLC-991 (DRAFT, experiment): all 18 work items combined",https://github.com/fullsend-ai/epic-creator/pull/177
+2026-12-19,epic-creator,pr,opened,176,"AISDLC-991 (WI-04): a re-fetch under the bound workload purges downstream artifacts",https://github.com/fullsend-ai/epic-creator/pull/176
+2026-12-19,epic-creator,pr,opened,175,"AISDLC-991 (WI-07): purge skips unreadable sources instead of deleting them",https://github.com/fullsend-ai/epic-creator/pull/175
+2026-12-19,epic-creator,pr,opened,174,"AISDLC-991 (WI-16): style batch — shared component loader, load_registry split, narrowed dispatch except, schema notes",https://github.com/fullsend-ai/epic-creator/pull/174
+2026-12-19,epic-creator,pr,opened,173,"AISDLC-991 (WI-14): re-bind mid-FETCH source changes before dispatch",https://github.com/fullsend-ai/epic-creator/pull/173
+2026-12-19,epic-creator,pr,opened,172,"AISDLC-991 (WI-19): document the two-scheduled-runs workload contract",https://github.com/fullsend-ai/epic-creator/pull/172
+2026-12-19,epic-creator,pr,opened,171,"AISDLC-991 (WI-23): document the reporting residual for operators",https://github.com/fullsend-ai/epic-creator/pull/171
+2026-12-19,epic-creator,pr,opened,170,"AISDLC-991 (WI-21): publisher carries workload_id and skip accounting",https://github.com/fullsend-ai/epic-creator/pull/170
+2026-12-19,epic-creator,pr,opened,169,"AISDLC-991 (WI-11): quote JQL literals; cleanup_epics fails closed on ValueError",https://github.com/fullsend-ai/epic-creator/pull/169
+2026-12-19,epic-creator,pr,opened,168,"AISDLC-991 (WI-12): check_binding downgrade guard, INIT exemption, matcher docs",https://github.com/fullsend-ai/epic-creator/pull/168
+2026-12-19,epic-creator,pr,opened,167,"AISDLC-991 (WI-13): refuse stateless submission of an unparseable source artifact",https://github.com/fullsend-ai/epic-creator/pull/167
+2026-12-19,epic-creator,pr,opened,166,"AISDLC-991 (WI-10): reconcile pagination cycle guard, mirroring the fetch side",https://github.com/fullsend-ai/epic-creator/pull/166
+2026-12-19,epic-creator,pr,opened,165,"AISDLC-991 (WI-08): attachment picker takes the newest revision first, then classifies empties",https://github.com/fullsend-ai/epic-creator/pull/165
+2026-12-19,agents,pr,opened,2538,"fix(#2440): qualify the fix-eligibility claim in the review log line and GitLab docs",https://github.com/fullsend-ai/agents/pull/2538
+2026-12-19,agents,issue,opened,2539,"validate-challenger.sh:15 still references the removed risk-tier1.sh",https://github.com/fullsend-ai/agents/issues/2539
