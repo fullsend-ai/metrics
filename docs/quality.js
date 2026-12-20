@@ -31,13 +31,15 @@
     tooltip.html(html).style("left", "0px").style("max-width", (clientWidth - 8) + "px")
       .style("opacity", 1).attr("aria-hidden", "false");
     // Flip to the cursor's left when the tooltip would run off the page.
-    // Keep it inside the viewport on narrow screens.
+    // Keep it inside the viewport on narrow screens, and above its bottom edge.
     const width = tooltip.node().offsetWidth;
+    const height = tooltip.node().offsetHeight;
     const right = window.scrollX + clientWidth;
+    const bottom = window.scrollY + document.documentElement.clientHeight;
     const left = event.pageX + 12 + width > right ? event.pageX - 12 - width : event.pageX + 12;
     tooltip
       .style("left", `${Math.max(window.scrollX + 4, Math.min(left, right - width - 4))}px`)
-      .style("top", `${event.pageY - 12}px`);
+      .style("top", `${Math.max(window.scrollY + 4, Math.min(event.pageY - 12, bottom - height - 4))}px`);
   }
 
   function hideTooltip() {
@@ -263,13 +265,15 @@
     tooltip.html(html).style("left", "0px").style("max-width", (clientWidth - 8) + "px")
       .style("opacity", 1).attr("aria-hidden", "false");
     // Flip to the cursor's left when the tooltip would run off the page,
-    // and keep it inside the viewport on narrow screens.
+    // and keep it inside the viewport on narrow screens and above its bottom edge.
     const width = tooltip.node().offsetWidth;
+    const height = tooltip.node().offsetHeight;
     const right = window.scrollX + clientWidth;
+    const bottom = window.scrollY + document.documentElement.clientHeight;
     const left = event.pageX + 12 + width > right ? event.pageX - 12 - width : event.pageX + 12;
     tooltip
       .style("left", `${Math.max(window.scrollX + 4, Math.min(left, right - width - 4))}px`)
-      .style("top", `${event.pageY - 12}px`);
+      .style("top", `${Math.max(window.scrollY + 4, Math.min(event.pageY - 12, bottom - height - 4))}px`);
   }
   let selectedRepo = "__all__";
   let raw = [];

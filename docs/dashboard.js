@@ -65,17 +65,22 @@
 
   function showTooltip(event, html) {
     const clientWidth = document.documentElement.clientWidth;
+    // html is null when only the position changes: the tooltip is a status
+    // region, and rewriting it would announce the same text again.
+    if (html != null) tooltip.html(html);
     // Measure at the natural width: in place, its width shrinks to the space left before the edge.
-    tooltip.html(html).style("left", "0px").style("max-width", (clientWidth - 8) + "px")
+    tooltip.style("left", "0px").style("max-width", (clientWidth - 8) + "px")
       .style("opacity", 1).attr("aria-hidden", "false");
     // Flip to the cursor's left when the tooltip would run off the page.
-    // Keep it inside the viewport on narrow screens.
+    // Keep it inside the viewport on narrow screens, and above its bottom edge.
     const width = tooltip.node().offsetWidth;
+    const height = tooltip.node().offsetHeight;
     const right = window.scrollX + clientWidth;
+    const bottom = window.scrollY + document.documentElement.clientHeight;
     const left = event.pageX + 12 + width > right ? event.pageX - 12 - width : event.pageX + 12;
     tooltip
       .style("left", Math.max(window.scrollX + 4, Math.min(left, right - width - 4)) + "px")
-      .style("top", (event.pageY - 12) + "px");
+      .style("top", Math.max(window.scrollY + 4, Math.min(event.pageY - 12, bottom - height - 4)) + "px");
   }
 
   function hideTooltip() {
@@ -133,7 +138,10 @@
       focusedSeries[chartId] = null;
       queueMicrotask(render);
     }
-    const legend = container.append("div").attr("class", "chart-legend").attr("data-chart", chartId);
+    // Name the group after the chart: several charts have "Opened" and "Closed" buttons.
+    const title = container.node().closest(".chart-section")?.querySelector("h2")?.textContent;
+    const legend = container.append("div").attr("class", "chart-legend").attr("data-chart", chartId)
+      .attr("role", "group").attr("aria-label", title ? `${title} series` : null);
     items.forEach(item => {
       const button = legend.append("button")
         .attr("type", "button")
@@ -151,32 +159,46 @@
 
   const num = v => Number.isInteger(v) ? v : v.toFixed(1);
 
-  // Hover anywhere on a chart: a guide line snaps to the nearest day and the
-  // tooltip lists each shown series on that day. With drill, a click opens
-  // that day in details.html.
+  // Hover anywhere on a chart: a guide line snaps to the nearest day that has
+  // a value for a shown series, and the tooltip lists those values. With
+  // drill, a click opens that day in details.html; on touch, the first tap on
+  // a day shows its values and a second tap on it opens the day.
   function addCrosshair(g, dims, x, chartId, days, series, drill) {
+    const shown = series.filter(s => isFocused(chartId, s.name));
+    const hoverDays = days.filter(day => shown.some(s => s.text(day) != null));
     const nearest = event => {
       const at = x.invert(d3.pointer(event)[0]);
-      return d3.least(days, day => Math.abs(new Date(day) - at));
+      return d3.least(hoverDays, day => Math.abs(new Date(day) - at));
     };
     const guide = g.append("line").attr("class", "chart-focus")
       .attr("y1", 0).attr("y2", dims.innerH).style("display", "none");
+    let shownDay = null;
+    let openOnClick = true;
     g.append("rect")
       .attr("width", dims.innerW).attr("height", dims.innerH)
       .attr("fill", "none").attr("pointer-events", "all")
       .style("cursor", drill ? "pointer" : null)
       .on("mousemove", event => {
         const day = nearest(event);
-        const lines = series
-          .filter(s => isFocused(chartId, s.name))
+        if (day === undefined) return;
+        if (day === shownDay) return showTooltip(event, null);
+        shownDay = day;
+        const lines = shown
           .map(s => [s.color, s.text(day)])
           .filter(([, text]) => text != null)
           .map(([color, text]) => `<span class="tooltip-swatch" style="background:${color}"></span>${esc(text)}`);
         guide.attr("x1", x(new Date(day))).attr("x2", x(new Date(day))).style("display", null);
         showTooltip(event, `<strong>${esc(day)}</strong><br>${lines.join("<br>")}`);
       })
-      .on("mouseleave", () => { guide.style("display", "none"); hideTooltip(); })
-      .on("click", drill ? event => { window.location.href = "details.html?date=" + nearest(event); } : null);
+      .on("mouseleave", () => { shownDay = null; guide.style("display", "none"); hideTooltip(); })
+      // A tap sends its mousemove only after pointerdown, so the day is already
+      // showing at pointerdown only when this is a second tap on it.
+      .on("pointerdown", drill ? event => {
+        openOnClick = event.pointerType === "mouse" || nearest(event) === shownDay;
+      } : null)
+      .on("click", drill ? event => {
+        if (openOnClick) window.location.href = "details.html?date=" + nearest(event);
+      } : null);
   }
 
   // --- Load CSV ---
@@ -1075,7 +1097,7 @@
       ...displayBots.map(bot => ({
         name: bot, label: bot, color: botColors(bot),
       })),
-      { name: "Aggregate", label: "Aggregate", color: "var(--fg)", width: 3, dash: "6 3" },
+      { name: "Aggregate", label: "Aggregate", color: "var(--fg)", dash: "6 3" },
     ]);
   }
 
@@ -1135,7 +1157,7 @@
       ...displayBots.map(bot => ({
         name: bot, label: bot, color: botColors(bot),
       })),
-      { name: "Aggregate", label: "Aggregate", color: "var(--fg)", width: 3, dash: "6 3" },
+      { name: "Aggregate", label: "Aggregate", color: "var(--fg)", dash: "6 3" },
     ]);
   }
 
