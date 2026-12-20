@@ -131,7 +131,7 @@ A single HTML page served by GitHub Pages (from the `docs/` directory on `main`)
 **Interactivity:**
 - Time range selector (last 7d / 30d / 90d / all)
 - Per-repo filter (dropdown or clickable legend)
-- Hover tooltips on chart data points
+- Hover crosshair: a guide line snaps to the nearest day with a value for a shown series, and the tooltip lists those values; on drillable charts a click opens that day in details (on touch, the first tap on a day shows its values and a second tap opens it)
 
 ### DORA Tier Reference Lines
 
