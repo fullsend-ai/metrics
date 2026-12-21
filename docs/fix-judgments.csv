@@ -2224,5 +2224,5 @@ agents#2534,fullsend#10624,later_change,,ai (fix-judge agent),2026-12-21,Updates
 fullsend#10642,fullsend#9917,defect_from_original,low,ai (fix-judge agent),2026-12-21,9917's verify step reported 'no records' when the poll job failed before writing the count; 10642 names the poll failure.,
 fullsend#10641,fullsend#9855,later_change,,ai (fix-judge agent),2026-12-21,Renames tests to TestXxx_Description convention; no behavior defect.,
 fullsend#10641,fullsend#9898,later_change,,ai (fix-judge agent),2026-12-21,Renames tests to TestXxx_Description convention; no behavior defect.,
-fullsend#10641,fullsend#9917,unjudged,,,,,
-fullsend#10641,fullsend#9978,unjudged,,,,,
+fullsend#10641,fullsend#9917,later_change,,ai (fix-judge agent),2026-12-21,"Renames tests in hack/prove-jira-poll-batch/main_test.go to the TestXxx_Description pattern; a naming convention follow-up, not a bug fix.",
+fullsend#10641,fullsend#9978,later_change,,ai (fix-judge agent),2026-12-21,"Renames internal/jirapoll tests to the TestXxx_Description pattern; a naming convention follow-up, not a defect.",
