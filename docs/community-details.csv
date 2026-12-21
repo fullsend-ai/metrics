@@ -8112,3 +8112,73 @@ date,repo,type,event,number,actor,title,url
 2026-12-19,fullsend,pr,reviewed_external,10643,jflowers,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
 2026-12-19,fullsend,pr,reviewed_external,10410,dhshah13,"fix(#10393)!: read kill_switch from the default branch in GitHub runs",https://github.com/fullsend-ai/fullsend/pull/10410
 2026-12-19,agents,issue,opened_external,2539,jflowers,"validate-challenger.sh:15 still references the removed risk-tier1.sh",https://github.com/fullsend-ai/agents/issues/2539
+2026-12-20,fullsend,issue,opened_external,10647,dhshah13,"test(cli): TestEnvFilePath_EnvDCannotShadowRunnerPath is flaky: dash runs the fake shadowme",https://github.com/fullsend-ai/fullsend/issues/10647
+2026-12-20,fullsend,issue,closed_via_pr_external,10529,Benkapner,"repos install: add --json output, also for --dry-run",https://github.com/fullsend-ai/fullsend/issues/10529
+2026-12-20,fullsend,issue,closed_via_pr_external,10521,Benkapner,"test(issues): cover Jira move review seams from #10481",https://github.com/fullsend-ai/fullsend/issues/10521
+2026-12-20,fullsend,issue,closed_other_external,10469,Benkapner,"TEST: dummy issue for fullsend issues move (delete/close after)",https://github.com/fullsend-ai/fullsend/issues/10469
+2026-12-20,fullsend,issue,closed_via_pr_external,10393,dhshah13,"kill_switch does not stop a GitHub run that is already dispatched",https://github.com/fullsend-ai/fullsend/issues/10393
+2026-12-20,fullsend,issue,closed_via_pr_external,10261,mprpic,"GitLab converge never settles: YAML round trip adds a blank line to folded scalars in .gitlab-ci.yml on every install",https://github.com/fullsend-ai/fullsend/issues/10261
+2026-12-20,fullsend,issue,closed_via_pr_external,9913,Benkapner,"docs/cli: move the poll, dispatch and lock reference out of single table rows",https://github.com/fullsend-ai/fullsend/issues/9913
+2026-12-20,fullsend,issue,closed_via_pr_external,9794,jflowers,"GitLab pipeline-var gates: distinguish role-unreported, read-failed, and opt-in-not-set errors",https://github.com/fullsend-ai/fullsend/issues/9794
+2026-12-20,fullsend,pr,opened_core,10654,ifireball,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,opened_core,10653,ifireball,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-20,fullsend,pr,reviewed_external,10654,jflowers,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,reviewed_external,10654,jflowers,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,reviewed_external,10654,jflowers,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,reviewed_external,10654,jflowers,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,reviewed_external,10654,jflowers,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,reviewed_external,10654,jflowers,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,reviewed_external,10654,jflowers,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,reviewed_external,10654,jflowers,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,reviewed_external,10654,jflowers,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,reviewed_external,10653,jflowers,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-20,fullsend,pr,reviewed_external,10653,jflowers,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-20,fullsend,pr,reviewed_external,10653,jflowers,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-20,fullsend,pr,reviewed_external,10653,jflowers,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-20,fullsend,pr,reviewed_external,10653,jflowers,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-20,fullsend,pr,reviewed_external,10653,jflowers,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-20,fullsend,pr,reviewed_external,10653,jflowers,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-20,fullsend,pr,reviewed_external,10648,Benkapner,"feat(#10529): report PR URL and repos.yaml edits in install JSON",https://github.com/fullsend-ai/fullsend/pull/10648
+2026-12-20,fullsend,pr,reviewed_external,10648,Benkapner,"feat(#10529): report PR URL and repos.yaml edits in install JSON",https://github.com/fullsend-ai/fullsend/pull/10648
+2026-12-20,fullsend,pr,reviewed_external,10608,Benkapner,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-20,fullsend,pr,reviewed_external,10567,Benkapner,"test(#10521): cover Jira issues move review seams",https://github.com/fullsend-ai/fullsend/pull/10567
+2026-12-20,fullsend,pr,reviewed_external,10357,Benkapner,"docs(#10264): check required tools before cutting a release",https://github.com/fullsend-ai/fullsend/pull/10357
+2026-12-20,fullsend,pr,reviewed_external,10356,Benkapner,"docs(#10263): re-read cutting-releases skill if checkout update changes it",https://github.com/fullsend-ai/fullsend/pull/10356
+2026-12-20,fullsend,pr,reviewed_external,10354,Benkapner,"fix(#10261): keep folded scalars stable across .gitlab-ci.yml merges",https://github.com/fullsend-ai/fullsend/pull/10354
+2026-12-20,fullsend,pr,reviewed_external,10353,Benkapner,"fix(#10259): mirror GOOGLE_CLOUD_PROJECT for pi google-vertex",https://github.com/fullsend-ai/fullsend/pull/10353
+2026-12-20,fullsend,pr,reviewed_external,10002,Benkapner,"fix(#9794): name the cause in GitLab pipeline-var gate errors",https://github.com/fullsend-ai/fullsend/pull/10002
+2026-12-20,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-20,fullsend,pr,reviewed_external,9915,Benkapner,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6595,jflowers,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-20,fullsend,pr,reviewed_external,6588,jflowers,"feat(harness): add a max_cost_usd budget cap for agent runs",https://github.com/fullsend-ai/fullsend/pull/6588
+2026-12-20,agents,issue,opened_external,2542,Benkapner,"post-fix: preserve recoverable patches when pushing agent fixes fails",https://github.com/fullsend-ai/agents/issues/2542
+2026-12-20,agents,issue,closed_via_pr_external,2520,Benkapner,"review: a human dismissal can suppress a different finding on the same unchanged line",https://github.com/fullsend-ai/agents/issues/2520
+2026-12-20,agents,issue,closed_via_pr_external,2268,olpetit,"post-code: `.fullsend/.fullsend-cache/` files make a no-op code run fail as ""uncommitted changes""",https://github.com/fullsend-ai/agents/issues/2268
+2026-12-20,agents,issue,closed_other_external,1962,Benkapner,"scribe: phone-number scrubbers use unsupported sed digit syntax",https://github.com/fullsend-ai/agents/issues/1962
+2026-12-20,agents,issue,closed_via_pr_external,1894,Benkapner,"post-code: preserve recoverable patches when commit or push fails",https://github.com/fullsend-ai/agents/issues/1894
+2026-12-20,agents,issue,closed_via_pr_external,1704,Benkapner,"Support running selected functional-eval cases locally",https://github.com/fullsend-ai/agents/issues/1704
+2026-12-20,agents,pr,reviewed_external,2543,Benkapner,"feat(#2542): save a recovery patch when post-fix cannot push",https://github.com/fullsend-ai/agents/pull/2543
+2026-12-20,agents,pr,reviewed_external,2543,Benkapner,"feat(#2542): save a recovery patch when post-fix cannot push",https://github.com/fullsend-ai/agents/pull/2543
+2026-12-20,agents,pr,reviewed_external,2543,Benkapner,"feat(#2542): save a recovery patch when post-fix cannot push",https://github.com/fullsend-ai/agents/pull/2543
+2026-12-20,agents,pr,reviewed_external,2541,Benkapner,"test(#1704): select functional-eval cases with --case",https://github.com/fullsend-ai/agents/pull/2541
+2026-12-20,agents,pr,reviewed_external,2521,Benkapner,"fix(#2520): keep human dismissals on the dismissed concern only",https://github.com/fullsend-ai/agents/pull/2521
+2026-12-20,agents,pr,reviewed_external,2521,Benkapner,"fix(#2520): keep human dismissals on the dismissed concern only",https://github.com/fullsend-ai/agents/pull/2521
+2026-12-20,agents,pr,reviewed_external,2294,Benkapner,"fix(#2268): treat fullsend fetch cache as agent artifact in post-code",https://github.com/fullsend-ai/agents/pull/2294
+2026-12-20,agents,pr,reviewed_external,2294,Benkapner,"fix(#2268): treat fullsend fetch cache as agent artifact in post-code",https://github.com/fullsend-ai/agents/pull/2294
+2026-12-20,agents,pr,reviewed_external,1998,csoceanu,"fix(triage)!: delegate Jira close transitions to fullsend CLI",https://github.com/fullsend-ai/agents/pull/1998
+2026-12-20,agents,pr,reviewed_external,1998,csoceanu,"fix(triage)!: delegate Jira close transitions to fullsend CLI",https://github.com/fullsend-ai/agents/pull/1998
+2026-12-20,agents,pr,reviewed_external,1998,csoceanu,"fix(triage)!: delegate Jira close transitions to fullsend CLI",https://github.com/fullsend-ai/agents/pull/1998
+2026-12-20,agents,pr,reviewed_external,1998,csoceanu,"fix(triage)!: delegate Jira close transitions to fullsend CLI",https://github.com/fullsend-ai/agents/pull/1998
+2026-12-20,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-20,agents,pr,reviewed_external,1896,Benkapner,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896

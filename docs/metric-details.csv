@@ -23791,3 +23791,47 @@ date,repo,type,event,number,title,url
 2026-12-19,epic-creator,pr,opened,165,"AISDLC-991 (WI-08): attachment picker takes the newest revision first, then classifies empties",https://github.com/fullsend-ai/epic-creator/pull/165
 2026-12-19,agents,pr,opened,2538,"fix(#2440): qualify the fix-eligibility claim in the review log line and GitLab docs",https://github.com/fullsend-ai/agents/pull/2538
 2026-12-19,agents,issue,opened,2539,"validate-challenger.sh:15 still references the removed risk-tier1.sh",https://github.com/fullsend-ai/agents/issues/2539
+2026-12-20,fullsend,pr,opened,10654,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-20,fullsend,pr,opened,10653,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-20,fullsend,pr,opened,10652,"fix(#10650): diagnose app ID lookup 403s and retry once unauthenticated",https://github.com/fullsend-ai/fullsend/pull/10652
+2026-12-20,fullsend,pr,opened,10651,"docs(jira): list the OAuth scopes the poller and label edit need",https://github.com/fullsend-ai/fullsend/pull/10651
+2026-12-20,fullsend,pr,opened,10649,"docs(#7131): add an upgrade guide with per-release migration notes",https://github.com/fullsend-ai/fullsend/pull/10649
+2026-12-20,fullsend,pr,opened,10648,"feat(#10529): report PR URL and repos.yaml edits in install JSON",https://github.com/fullsend-ai/fullsend/pull/10648
+2026-12-20,fullsend,pr,merged,10652,"fix(#10650): diagnose app ID lookup 403s and retry once unauthenticated",https://github.com/fullsend-ai/fullsend/pull/10652
+2026-12-20,fullsend,pr,merged,10648,"feat(#10529): report PR URL and repos.yaml edits in install JSON",https://github.com/fullsend-ai/fullsend/pull/10648
+2026-12-20,fullsend,pr,merged,10643,"fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on",https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-20,fullsend,pr,merged,10567,"test(#10521): cover Jira issues move review seams",https://github.com/fullsend-ai/fullsend/pull/10567
+2026-12-20,fullsend,pr,merged,10357,"docs(#10264): check required tools before cutting a release",https://github.com/fullsend-ai/fullsend/pull/10357
+2026-12-20,fullsend,pr,merged,10356,"docs(#10263): re-read cutting-releases skill if checkout update changes it",https://github.com/fullsend-ai/fullsend/pull/10356
+2026-12-20,fullsend,pr,merged,10354,"fix(#10261): keep folded scalars stable across .gitlab-ci.yml merges",https://github.com/fullsend-ai/fullsend/pull/10354
+2026-12-20,fullsend,pr,merged,10353,"fix(#10259): mirror GOOGLE_CLOUD_PROJECT for pi google-vertex",https://github.com/fullsend-ai/fullsend/pull/10353
+2026-12-20,fullsend,pr,merged,10271,"fix(#10269): make latest-tag grep in cutting-releases ugrep-safe",https://github.com/fullsend-ai/fullsend/pull/10271
+2026-12-20,fullsend,pr,merged,10002,"fix(#9794): name the cause in GitLab pipeline-var gate errors",https://github.com/fullsend-ai/fullsend/pull/10002
+2026-12-20,fullsend,pr,merged,9915,"docs(#9913): move poll, dispatch and lock reference to own pages",https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-20,fullsend,issue,opened,10650,"mint deploy: investigate GitHub App ID lookup 403 with Actions token",https://github.com/fullsend-ai/fullsend/issues/10650
+2026-12-20,fullsend,issue,opened,10647,"test(cli): TestEnvFilePath_EnvDCannotShadowRunnerPath is flaky: dash runs the fake shadowme",https://github.com/fullsend-ai/fullsend/issues/10647
+2026-12-20,fullsend,issue,closed,10529,"repos install: add --json output, also for --dry-run",https://github.com/fullsend-ai/fullsend/issues/10529
+2026-12-20,fullsend,issue,closed,10521,"test(issues): cover Jira move review seams from #10481",https://github.com/fullsend-ai/fullsend/issues/10521
+2026-12-20,fullsend,issue,closed,10469,"TEST: dummy issue for fullsend issues move (delete/close after)",https://github.com/fullsend-ai/fullsend/issues/10469
+2026-12-20,fullsend,issue,closed,10393,"kill_switch does not stop a GitHub run that is already dispatched",https://github.com/fullsend-ai/fullsend/issues/10393
+2026-12-20,fullsend,issue,closed,10269,"cutting-releases skill: latest-tag command fails when grep is ugrep (Claude Code Bash tool)",https://github.com/fullsend-ai/fullsend/issues/10269
+2026-12-20,fullsend,issue,closed,10264,"cutting-releases skill: check required tools (e.g. skopeo) before any other step",https://github.com/fullsend-ai/fullsend/issues/10264
+2026-12-20,fullsend,issue,closed,10263,"cutting-releases skill: re-read the skill if updating the checkout changes it",https://github.com/fullsend-ai/fullsend/issues/10263
+2026-12-20,fullsend,issue,closed,10261,"GitLab converge never settles: YAML round trip adds a blank line to folded scalars in .gitlab-ci.yml on every install",https://github.com/fullsend-ai/fullsend/issues/10261
+2026-12-20,fullsend,issue,closed,10259,"pi runtime: mirror GOOGLE_CLOUD_PROJECT from ANTHROPIC_VERTEX_PROJECT_ID for google-vertex provider in buildPiRunCommand",https://github.com/fullsend-ai/fullsend/issues/10259
+2026-12-20,fullsend,issue,closed,9913,"docs/cli: move the poll, dispatch and lock reference out of single table rows",https://github.com/fullsend-ai/fullsend/issues/9913
+2026-12-20,fullsend,issue,closed,9794,"GitLab pipeline-var gates: distinguish role-unreported, read-failed, and opt-in-not-set errors",https://github.com/fullsend-ai/fullsend/issues/9794
+2026-12-20,metrics,pr,merged,15,"fix(dashboard): wrap chart legends and show values on hover",https://github.com/fullsend-ai/metrics/pull/15
+2026-12-20,agents,pr,opened,2543,"feat(#2542): save a recovery patch when post-fix cannot push",https://github.com/fullsend-ai/agents/pull/2543
+2026-12-20,agents,pr,opened,2541,"test(#1704): select functional-eval cases with --case",https://github.com/fullsend-ai/agents/pull/2541
+2026-12-20,agents,pr,opened,2540,"fix(#2050): trust prior risk comments via host-side bot-role handoff",https://github.com/fullsend-ai/agents/pull/2540
+2026-12-20,agents,pr,merged,2541,"test(#1704): select functional-eval cases with --case",https://github.com/fullsend-ai/agents/pull/2541
+2026-12-20,agents,pr,merged,2521,"fix(#2520): keep human dismissals on the dismissed concern only",https://github.com/fullsend-ai/agents/pull/2521
+2026-12-20,agents,pr,merged,2294,"fix(#2268): treat fullsend fetch cache as agent artifact in post-code",https://github.com/fullsend-ai/agents/pull/2294
+2026-12-20,agents,pr,merged,1896,"fix(#1894): preserve agent work as a patch when post-code fails",https://github.com/fullsend-ai/agents/pull/1896
+2026-12-20,agents,issue,opened,2542,"post-fix: preserve recoverable patches when pushing agent fixes fails",https://github.com/fullsend-ai/agents/issues/2542
+2026-12-20,agents,issue,closed,2520,"review: a human dismissal can suppress a different finding on the same unchanged line",https://github.com/fullsend-ai/agents/issues/2520
+2026-12-20,agents,issue,closed,2268,"post-code: `.fullsend/.fullsend-cache/` files make a no-op code run fail as ""uncommitted changes""",https://github.com/fullsend-ai/agents/issues/2268
+2026-12-20,agents,issue,closed,1962,"scribe: phone-number scrubbers use unsupported sed digit syntax",https://github.com/fullsend-ai/agents/issues/1962
+2026-12-20,agents,issue,closed,1894,"post-code: preserve recoverable patches when commit or push fails",https://github.com/fullsend-ai/agents/issues/1894
+2026-12-20,agents,issue,closed,1704,"Support running selected functional-eval cases locally",https://github.com/fullsend-ai/agents/issues/1704

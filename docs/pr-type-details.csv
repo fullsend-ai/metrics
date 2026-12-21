@@ -3129,3 +3129,18 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-19,fullsend,10645,fix(#10644): escape branch and ref names in GitHub REST request URLs,fix,external,10644,dhshah13,https://github.com/fullsend-ai/fullsend/pull/10645
 2026-12-19,fullsend,10642,ci(#10407): report a failed poll in the Jira poll batch check,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10642
 2026-12-19,fullsend,10641,test(jirapoll): rename tests to the TestXxx_Description pattern,test,,,,https://github.com/fullsend-ai/fullsend/pull/10641
+2026-12-20,fullsend,10652,fix(#10650): diagnose app ID lookup 403s and retry once unauthenticated,fix,core,10650,ifireball,https://github.com/fullsend-ai/fullsend/pull/10652
+2026-12-20,fullsend,10648,feat(#10529): report PR URL and repos.yaml edits in install JSON,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10648
+2026-12-20,fullsend,10643,fix(#10393)!: stop GitHub agent jobs when the default-branch kill switch is on,fix,external,10393,dhshah13,https://github.com/fullsend-ai/fullsend/pull/10643
+2026-12-20,fullsend,10567,test(#10521): cover Jira issues move review seams,test,,,,https://github.com/fullsend-ai/fullsend/pull/10567
+2026-12-20,fullsend,10357,docs(#10264): check required tools before cutting a release,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10357
+2026-12-20,fullsend,10356,docs(#10263): re-read cutting-releases skill if checkout update changes it,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10356
+2026-12-20,fullsend,10354,fix(#10261): keep folded scalars stable across .gitlab-ci.yml merges,fix,external,10261,mprpic,https://github.com/fullsend-ai/fullsend/pull/10354
+2026-12-20,fullsend,10353,fix(#10259): mirror GOOGLE_CLOUD_PROJECT for pi google-vertex,fix,bot,10259,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10353
+2026-12-20,fullsend,10271,fix(#10269): make latest-tag grep in cutting-releases ugrep-safe,fix,bot,10269,fullsend-ai-triage[bot],https://github.com/fullsend-ai/fullsend/pull/10271
+2026-12-20,fullsend,10002,fix(#9794): name the cause in GitLab pipeline-var gate errors,fix,external,9794,jflowers,https://github.com/fullsend-ai/fullsend/pull/10002
+2026-12-20,fullsend,9915,"docs(#9913): move poll, dispatch and lock reference to own pages",docs,,,,https://github.com/fullsend-ai/fullsend/pull/9915
+2026-12-20,agents,2541,test(#1704): select functional-eval cases with --case,test,,,,https://github.com/fullsend-ai/agents/pull/2541
+2026-12-20,agents,2521,fix(#2520): keep human dismissals on the dismissed concern only,fix,external,2520,Benkapner,https://github.com/fullsend-ai/agents/pull/2521
+2026-12-20,agents,2294,fix(#2268): treat fullsend fetch cache as agent artifact in post-code,fix,external,2268,olpetit,https://github.com/fullsend-ai/agents/pull/2294
+2026-12-20,agents,1896,fix(#1894): preserve agent work as a patch when post-code fails,fix,external,1894,Benkapner,https://github.com/fullsend-ai/agents/pull/1896
