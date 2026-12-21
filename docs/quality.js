@@ -448,7 +448,13 @@
     selectedRepo = event.target.value;
     render();
   });
-  window.addEventListener("resize", () => { hideTooltip(); render(); });
+  let renderedWidth = window.innerWidth;
+  window.addEventListener("resize", () => {
+    if (window.innerWidth === renderedWidth) return;  // height-only (mobile address bar)
+    renderedWidth = window.innerWidth;
+    hideTooltip();
+    render();
+  });
   render();
 })();
 

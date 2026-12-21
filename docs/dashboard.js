@@ -174,6 +174,7 @@
       .attr("y1", 0).attr("y2", dims.innerH).style("display", "none");
     let shownDay = null;
     let openOnClick = true;
+    const hide = () => { shownDay = null; guide.style("display", "none"); hideTooltip(); };
     g.append("rect")
       .attr("width", dims.innerW).attr("height", dims.innerH)
       .attr("fill", "none").attr("pointer-events", "all")
@@ -190,7 +191,12 @@
         guide.attr("x1", x(new Date(day))).attr("x2", x(new Date(day))).style("display", null);
         showTooltip(event, `<strong>${esc(day)}</strong><br>${lines.join("<br>")}`);
       })
-      .on("mouseleave", () => { shownDay = null; guide.style("display", "none"); hideTooltip(); })
+      // A finger leaves as it lifts, so touch hides the values only on a tap
+      // elsewhere, which sends just a mouseleave. After a tap here, Chrome also
+      // sends a mouseleave for a mouse resting elsewhere that was never on the
+      // chart: skip it, or the day is forgotten and a second tap cannot open it.
+      .on("pointerleave", event => { if (event.pointerType !== "touch") hide(); })
+      .on("mouseleave", event => { if (event.sourceCapabilities?.firesTouchEvents !== false) hide(); })
       // A tap sends its mousemove only after pointerdown, so the day is already
       // showing at pointerdown only when this is a second tap on it.
       .on("pointerdown", drill ? event => {
