@@ -23835,3 +23835,72 @@ date,repo,type,event,number,title,url
 2026-12-20,agents,issue,closed,1962,"scribe: phone-number scrubbers use unsupported sed digit syntax",https://github.com/fullsend-ai/agents/issues/1962
 2026-12-20,agents,issue,closed,1894,"post-code: preserve recoverable patches when commit or push fails",https://github.com/fullsend-ai/agents/issues/1894
 2026-12-20,agents,issue,closed,1704,"Support running selected functional-eval cases locally",https://github.com/fullsend-ai/agents/issues/1704
+2026-12-21,coverport,pr,opened,217,"chore(deps): bump ubi9/go-toolset from 1.27.4 to 9.9 in /cli",https://github.com/fullsend-ai/coverport/pull/217
+2026-12-21,coverport,pr,opened,216,"chore(deps): bump the kubernetes group in /cli with 3 updates",https://github.com/fullsend-ai/coverport/pull/216
+2026-12-21,fullsend,pr,opened,10668,"fix(#10667): extract runner image tool archives as root",https://github.com/fullsend-ai/fullsend/pull/10668
+2026-12-21,fullsend,pr,opened,10666,"ci(e2e): rebalance the emulator behaviour shards on measured time",https://github.com/fullsend-ai/fullsend/pull/10666
+2026-12-21,fullsend,pr,opened,10665,"feat(review)!: publish a dedicated review status and reduce PR checks",https://github.com/fullsend-ai/fullsend/pull/10665
+2026-12-21,fullsend,pr,opened,10662,"feat(integration): expose journal digests and Jira event provenance",https://github.com/fullsend-ai/fullsend/pull/10662
+2026-12-21,fullsend,pr,opened,10661,"docs(#10660): document version-bump rules and release policy scope",https://github.com/fullsend-ai/fullsend/pull/10661
+2026-12-21,fullsend,pr,opened,10658,"docs(adr): define per-agent trigger modes",https://github.com/fullsend-ai/fullsend/pull/10658
+2026-12-21,fullsend,pr,opened,10657,"fix(#9368): name read:jira-user when the OAuth preflight is refused",https://github.com/fullsend-ai/fullsend/pull/10657
+2026-12-21,fullsend,pr,opened,10656,"fix(#9989): keep an intentional fix skip from failing the check",https://github.com/fullsend-ai/fullsend/pull/10656
+2026-12-21,fullsend,pr,merged,10668,"fix(#10667): extract runner image tool archives as root",https://github.com/fullsend-ai/fullsend/pull/10668
+2026-12-21,fullsend,pr,merged,10654,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-21,fullsend,pr,merged,10651,"docs(jira): list the OAuth scopes the poller and label edit need",https://github.com/fullsend-ai/fullsend/pull/10651
+2026-12-21,fullsend,pr,merged,10649,"docs(#7131): add an upgrade guide with per-release migration notes",https://github.com/fullsend-ai/fullsend/pull/10649
+2026-12-21,fullsend,pr,merged,10608,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-21,fullsend,pr,merged,10476,"fix(#10474): replace the sandbox after a DNS pre-flight failure",https://github.com/fullsend-ai/fullsend/pull/10476
+2026-12-21,fullsend,issue,opened,10667,"runner image: install downloaded tools owned by root",https://github.com/fullsend-ai/fullsend/issues/10667
+2026-12-21,fullsend,issue,opened,10664,"Functional test results for fork PRs are reported to the target branch head instead of the PR",https://github.com/fullsend-ai/fullsend/issues/10664
+2026-12-21,fullsend,issue,opened,10663,"Replace noisy Slack review pings with a scoped maintainer PR review rotation",https://github.com/fullsend-ai/fullsend/issues/10663
+2026-12-21,fullsend,issue,opened,10660,"Document version-bump rules and release policy scope for CLI binary vs scaffold templates",https://github.com/fullsend-ai/fullsend/issues/10660
+2026-12-21,fullsend,issue,opened,10659,"Decide release cadence, trigger, quality gates, and release-agent ownership",https://github.com/fullsend-ai/fullsend/issues/10659
+2026-12-21,fullsend,issue,opened,10655,"jira-poll: a label set when an issue is created never starts a label-triggered agent",https://github.com/fullsend-ai/fullsend/issues/10655
+2026-12-21,fullsend,issue,closed,10667,"runner image: install downloaded tools owned by root",https://github.com/fullsend-ai/fullsend/issues/10667
+2026-12-21,fullsend,issue,closed,10532,"repos install: select only the repositories whose configuration changed",https://github.com/fullsend-ai/fullsend/issues/10532
+2026-12-21,fullsend,issue,closed,10474,"Agent dispatch jobs fail outright when a sandbox cannot resolve api.github.com",https://github.com/fullsend-ai/fullsend/issues/10474
+2026-12-21,fullsend,issue,closed,7131,"docs: create upgrade/migration guide template for fullsend releases",https://github.com/fullsend-ai/fullsend/issues/7131
+2026-12-21,fullsend,issue,closed,5509,"ci: add static analysis for agent configurations (harness-eval)",https://github.com/fullsend-ai/fullsend/issues/5509
+2026-12-21,strat-creator,pr,opened,172,"strategy-refine: reconcile contradictions instead of preserving them",https://github.com/fullsend-ai/strat-creator/pull/172
+2026-12-21,strat-creator,pr,closed,77,"ci: add opt-in PR eval trigger",https://github.com/fullsend-ai/strat-creator/pull/77
+2026-12-21,strat-creator,issue,opened,171,"ci: run the strat-creator eval on GitHub Actions through the public lane",https://github.com/fullsend-ai/strat-creator/issues/171
+2026-12-21,strat-creator,issue,opened,170,"ci: harden the manual strat-creator-eval trigger",https://github.com/fullsend-ai/strat-creator/issues/170
+2026-12-21,epic-creator,issue,opened,183,"check_decomposition.py: tighten the Rule 19 keywords and extend the Staff Engineer Input exclusion patterns, measured on real strategies",https://github.com/fullsend-ai/epic-creator/issues/183
+2026-12-21,epic-creator,issue,opened,182,"fetch_strategy.py drops the Staff Engineer section of an oversized strategy",https://github.com/fullsend-ai/epic-creator/issues/182
+2026-12-21,epic-creator,issue,opened,181,"submit.py finds epic files with a wider pattern than the completion check and the counts use",https://github.com/fullsend-ai/epic-creator/issues/181
+2026-12-21,epic-creator,issue,opened,180,"Conditional branches: specify the outcome-letter scope, reject cross-outcome dependencies, and write branch files before the completion check",https://github.com/fullsend-ai/epic-creator/issues/180
+2026-12-21,epic-creator,issue,opened,179,"check_decomposition.py: check gated_by on every Investigation dependent (Rule 3), and decide which Implementations count for Rule 19",https://github.com/fullsend-ai/epic-creator/issues/179
+2026-12-21,epic-creator,issue,opened,178,"check_decomposition.py: keep deliberate overrides through revise, re-check after revise Step 4, and record a gate that never passes",https://github.com/fullsend-ai/epic-creator/issues/178
+2026-12-21,test-creator,pr,opened,133,"fix(skills): rename allowedTools frontmatter to allowed-tools",https://github.com/fullsend-ai/test-creator/pull/133
+2026-12-21,test-creator,pr,opened,132,"fix(test-plan): block Ready verdict when deterministic gates fail",https://github.com/fullsend-ai/test-creator/pull/132
+2026-12-21,test-creator,pr,opened,128,"fix(test-plan): skip regen prompt in non-interactive runs",https://github.com/fullsend-ai/test-creator/pull/128
+2026-12-21,test-creator,pr,opened,127,"fix(test-plan): allow RPC as a Section 4 interface type",https://github.com/fullsend-ai/test-creator/pull/127
+2026-12-21,test-creator,issue,opened,131,"skills: frontmatter allowedTools (camelCase) is silently ignored — rename to allowed-tools",https://github.com/fullsend-ai/test-creator/issues/131
+2026-12-21,test-creator,issue,opened,130,"create-cases: generated test cases assert behavior the plan does not state (model-dependent)",https://github.com/fullsend-ai/test-creator/issues/130
+2026-12-21,test-creator,issue,opened,129,"score/review: failed deterministic gates do not block a Ready verdict (spec: encode gates-block-Ready)",https://github.com/fullsend-ai/test-creator/issues/129
+2026-12-21,test-creator,issue,opened,126,"create: gap analysis ignores strategy coverage — sparse strategies produce no targeted gaps",https://github.com/fullsend-ai/test-creator/issues/126
+2026-12-21,test-creator,issue,opened,125,"create-cases: regeneration confirmation stalls silently in headless/CI mode (no AskUserQuestion branch)",https://github.com/fullsend-ai/test-creator/issues/125
+2026-12-21,test-creator,issue,opened,124,"create: interface-type validator rejects RPC, forcing systematic mislabeling of RPC endpoints",https://github.com/fullsend-ai/test-creator/issues/124
+2026-12-21,metrics,pr,opened,48,"fix(dashboard): second tap opens a day with a mouse on the page",https://github.com/fullsend-ai/metrics/pull/48
+2026-12-21,agents,pr,opened,2549,"fix(scripts)!: run repository pre-commit hooks in a minimal, verified environment",https://github.com/fullsend-ai/agents/pull/2549
+2026-12-21,agents,pr,opened,2547,"chore(harness): pin fleet images to the v0.60.0-rc.1 release builds",https://github.com/fullsend-ai/agents/pull/2547
+2026-12-21,agents,pr,opened,2545,"fix(#2535): recover commits left on main instead of a no-op",https://github.com/fullsend-ai/agents/pull/2545
+2026-12-21,agents,pr,opened,2544,"refactor(#1815): extract docs-review identifier candidates into script",https://github.com/fullsend-ai/agents/pull/2544
+2026-12-21,agents,pr,merged,2547,"chore(harness): pin fleet images to the v0.60.0-rc.1 release builds",https://github.com/fullsend-ai/agents/pull/2547
+2026-12-21,agents,pr,merged,2544,"refactor(#1815): extract docs-review identifier candidates into script",https://github.com/fullsend-ai/agents/pull/2544
+2026-12-21,agents,pr,merged,2543,"feat(#2542): save a recovery patch when post-fix cannot push",https://github.com/fullsend-ai/agents/pull/2543
+2026-12-21,agents,pr,closed,1851,"fix(#1850): treat rejection closing comments as do-not-re-propose",https://github.com/fullsend-ai/agents/pull/1851
+2026-12-21,agents,issue,opened,2548,"post-scripts: run repository pre-commit hooks in a minimal, verified environment",https://github.com/fullsend-ai/agents/issues/2548
+2026-12-21,agents,issue,opened,2546,"Repin fleet harness images to the v0.60.0-rc.1 release builds",https://github.com/fullsend-ai/agents/issues/2546
+2026-12-21,agents,issue,closed,2546,"Repin fleet harness images to the v0.60.0-rc.1 release builds",https://github.com/fullsend-ai/agents/issues/2546
+2026-12-21,agents,issue,closed,2542,"post-fix: preserve recoverable patches when pushing agent fixes fails",https://github.com/fullsend-ai/agents/issues/2542
+2026-12-21,agents,issue,closed,1815,"review: extract docs-review identifier extraction into extract-identifiers.sh",https://github.com/fullsend-ai/agents/issues/1815
+2026-12-21,org,pr,opened,169,"chore(#168): grant HofniGartner triage access",https://github.com/fullsend-ai/org/pull/169
+2026-12-21,org,pr,opened,167,"chore(#166): grant amastbau write access",https://github.com/fullsend-ai/org/pull/167
+2026-12-21,org,pr,merged,169,"chore(#168): grant HofniGartner triage access",https://github.com/fullsend-ai/org/pull/169
+2026-12-21,org,pr,merged,167,"chore(#166): grant amastbau write access",https://github.com/fullsend-ai/org/pull/167
+2026-12-21,org,issue,opened,168,"Triage request: Hofni Gartner",https://github.com/fullsend-ai/org/issues/168
+2026-12-21,org,issue,closed,168,"Triage request: Hofni Gartner",https://github.com/fullsend-ai/org/issues/168
+2026-12-21,org,issue,closed,166,"Write request: amastbau",https://github.com/fullsend-ai/org/issues/166
+2026-12-21,orgpulse,pr,opened,36,"fix(auth): trust forwarded identity only from the proxy",https://github.com/fullsend-ai/orgpulse/pull/36

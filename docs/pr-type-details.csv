@@ -3144,3 +3144,12 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-20,agents,2521,fix(#2520): keep human dismissals on the dismissed concern only,fix,external,2520,Benkapner,https://github.com/fullsend-ai/agents/pull/2521
 2026-12-20,agents,2294,fix(#2268): treat fullsend fetch cache as agent artifact in post-code,fix,external,2268,olpetit,https://github.com/fullsend-ai/agents/pull/2294
 2026-12-20,agents,1896,fix(#1894): preserve agent work as a patch when post-code fails,fix,external,1894,Benkapner,https://github.com/fullsend-ai/agents/pull/1896
+2026-12-21,fullsend,10668,fix(#10667): extract runner image tool archives as root,fix,core,10667,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10668
+2026-12-21,fullsend,10654,feat(mint): accept explicit app IDs for PEM bootstrap,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-21,fullsend,10651,docs(jira): list the OAuth scopes the poller and label edit need,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10651
+2026-12-21,fullsend,10649,docs(#7131): add an upgrade guide with per-release migration notes,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10649
+2026-12-21,fullsend,10608,feat(#10532): add --changed-from to repos install,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-21,fullsend,10476,fix(#10474): replace the sandbox after a DNS pre-flight failure,fix,external,10474,ravelley,https://github.com/fullsend-ai/fullsend/pull/10476
+2026-12-21,agents,2547,chore(harness): pin fleet images to the v0.60.0-rc.1 release builds,chore,,,,https://github.com/fullsend-ai/agents/pull/2547
+2026-12-21,agents,2544,refactor(#1815): extract docs-review identifier candidates into script,other,,,,https://github.com/fullsend-ai/agents/pull/2544
+2026-12-21,agents,2543,feat(#2542): save a recovery patch when post-fix cannot push,feat,,,,https://github.com/fullsend-ai/agents/pull/2543
