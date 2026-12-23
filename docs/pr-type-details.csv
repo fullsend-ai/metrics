@@ -3153,3 +3153,13 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-21,agents,2547,chore(harness): pin fleet images to the v0.60.0-rc.1 release builds,chore,,,,https://github.com/fullsend-ai/agents/pull/2547
 2026-12-21,agents,2544,refactor(#1815): extract docs-review identifier candidates into script,other,,,,https://github.com/fullsend-ai/agents/pull/2544
 2026-12-21,agents,2543,feat(#2542): save a recovery patch when post-fix cannot push,feat,,,,https://github.com/fullsend-ai/agents/pull/2543
+2026-12-22,fullsend,10670,fix(#10669): keep /usr owned by root when installing podman,fix,core,10669,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10670
+2026-12-22,fullsend,10662,feat(integration): expose journal digests and Jira event provenance,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10662
+2026-12-22,fullsend,9139,fix(#9135): keep config.yaml layout in agent add/set/update/remove,fix,core,9135,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9139
+2026-12-22,fullsend,9138,fix(#9137)!: resolve tags in agent add and error on unknown refs,fix,core,9137,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9138
+2026-12-22,agents,2561,chore(#2559): add .gitleaks.toml allowing synthetic script test value,chore,,,,https://github.com/fullsend-ai/agents/pull/2561
+2026-12-22,agents,2555,docs(#2552): add git and LFS changes from #2549 to runner hooks table,docs,,,,https://github.com/fullsend-ai/agents/pull/2555
+2026-12-22,agents,2549,"fix(scripts)!: run repository pre-commit hooks in a minimal, verified environment",fix,core,2548,waynesun09,https://github.com/fullsend-ai/agents/pull/2549
+2026-12-22,agents,2516,refactor(#1809): write the review result with write-review-result.sh,other,,,,https://github.com/fullsend-ai/agents/pull/2516
+2026-12-22,agents,2514,refactor(#1808): stage resolved protected paths for the review agent,other,,,,https://github.com/fullsend-ai/agents/pull/2514
+2026-12-22,agents,846,docs(#843): document event_payload for run-to-PR correlation,docs,,,,https://github.com/fullsend-ai/agents/pull/846

@@ -2242,3 +2242,4 @@ agents#2543,agents#1896,later_change,,ai (fix-judge agent),2026-12-22,"Extracts 
 fullsend#10608,fullsend#10536,not_related,,ai (fix-judge agent),2026-12-22,'--changed-from selection in internal/repos/changed.go is a new feature that explicitly leaves #10536's --json output untouched.,
 agents#2547,agents#2222,not_related,,ai (fix-judge agent),2026-12-22,Routine repin of harness image digests to a newer release; does not fix anything from the v0.58 repin.,
 agents#2547,agents#2387,later_change,,ai (fix-judge agent),2026-12-22,Routine repin of harness image digests to v0.60.0-rc.1 following the v0.59 repin; the earlier repin was not wrong.,
+agents#2555,agents#2549,unjudged,,,,,

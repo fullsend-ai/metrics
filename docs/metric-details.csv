@@ -23904,3 +23904,77 @@ date,repo,type,event,number,title,url
 2026-12-21,org,issue,closed,168,"Triage request: Hofni Gartner",https://github.com/fullsend-ai/org/issues/168
 2026-12-21,org,issue,closed,166,"Write request: amastbau",https://github.com/fullsend-ai/org/issues/166
 2026-12-21,orgpulse,pr,opened,36,"fix(auth): trust forwarded identity only from the proxy",https://github.com/fullsend-ai/orgpulse/pull/36
+2026-12-22,fullsend,pr,opened,10692,"feat(#10683): add opt-in DNS replacement to Cloudflare mint deploys",https://github.com/fullsend-ai/fullsend/pull/10692
+2026-12-22,fullsend,pr,opened,10691,"chore(#10690): allow synthetic test credentials in .gitleaks.toml",https://github.com/fullsend-ai/fullsend/pull/10691
+2026-12-22,fullsend,pr,opened,10688,"docs(upgrading): add v0.60.0 migration notes",https://github.com/fullsend-ai/fullsend/pull/10688
+2026-12-22,fullsend,pr,opened,10687,"docs(adr): 0181 resolve the submission destination per work item",https://github.com/fullsend-ai/fullsend/pull/10687
+2026-12-22,fullsend,pr,opened,10684,"ci(e2e): report which behaviour scenarios a change can affect",https://github.com/fullsend-ai/fullsend/pull/10684
+2026-12-22,fullsend,pr,opened,10682,"feat(repos): preview repos.yaml changes in a pull request comment",https://github.com/fullsend-ai/fullsend/pull/10682
+2026-12-22,fullsend,pr,opened,10681,"feat(repos): propose workflow upgrades from a fork with --scaffold-only",https://github.com/fullsend-ai/fullsend/pull/10681
+2026-12-22,fullsend,pr,opened,10680,"fix(#9959): recognize shared GitHub Actions secrets for OpenAI",https://github.com/fullsend-ai/fullsend/pull/10680
+2026-12-22,fullsend,pr,opened,10670,"fix(#10669): keep /usr owned by root when installing podman",https://github.com/fullsend-ai/fullsend/pull/10670
+2026-12-22,fullsend,pr,merged,10670,"fix(#10669): keep /usr owned by root when installing podman",https://github.com/fullsend-ai/fullsend/pull/10670
+2026-12-22,fullsend,pr,merged,10662,"feat(integration): expose journal digests and Jira event provenance",https://github.com/fullsend-ai/fullsend/pull/10662
+2026-12-22,fullsend,pr,merged,9139,"fix(#9135): keep config.yaml layout in agent add/set/update/remove",https://github.com/fullsend-ai/fullsend/pull/9139
+2026-12-22,fullsend,pr,merged,9138,"fix(#9137)!: resolve tags in agent add and error on unknown refs",https://github.com/fullsend-ai/fullsend/pull/9138
+2026-12-22,fullsend,issue,opened,10690,"Allow the made-up test credentials in .gitleaks.toml",https://github.com/fullsend-ai/fullsend/issues/10690
+2026-12-22,fullsend,issue,opened,10689,"docs(upgrading): v0.60.0 rollback guidance omits the label compatibility constraint",https://github.com/fullsend-ai/fullsend/issues/10689
+2026-12-22,fullsend,issue,opened,10686,"Add uvx, pinact and golangci-lint to the code image",https://github.com/fullsend-ai/fullsend/issues/10686
+2026-12-22,fullsend,issue,opened,10685,"Prepare pre-commit hook tools with one repository setup command",https://github.com/fullsend-ai/fullsend/issues/10685
+2026-12-22,fullsend,issue,opened,10683,"Add opt-in DNS replacement to Cloudflare mint deploys",https://github.com/fullsend-ai/fullsend/issues/10683
+2026-12-22,fullsend,issue,opened,10679,"manifest protection: sanitize the ruleset name in progress and JSON output",https://github.com/fullsend-ai/fullsend/issues/10679
+2026-12-22,fullsend,issue,opened,10678,"code owners checks: run forge errors through safeAPIError like the ruleset calls",https://github.com/fullsend-ai/fullsend/issues/10678
+2026-12-22,fullsend,issue,opened,10677,"manifest protection: URL manifests report met with nothing to protect",https://github.com/fullsend-ai/fullsend/issues/10677
+2026-12-22,fullsend,issue,opened,10676,"docs: explain the no-self-heal behavior of --require-manifest-protection",https://github.com/fullsend-ai/fullsend/issues/10676
+2026-12-22,fullsend,issue,opened,10675,"converge: distinguish code owner changes from ordinary writes in output",https://github.com/fullsend-ai/fullsend/issues/10675
+2026-12-22,fullsend,issue,opened,10674,"repos status: warn on an orphaned fullsend managed code owners block",https://github.com/fullsend-ai/fullsend/issues/10674
+2026-12-22,fullsend,issue,opened,10673,"manifest protection: inert code owners entries in multi-repo manifests still report met",https://github.com/fullsend-ai/fullsend/issues/10673
+2026-12-22,fullsend,issue,opened,10672,"repos status: plan the code owners file once per repository",https://github.com/fullsend-ai/fullsend/issues/10672
+2026-12-22,fullsend,issue,opened,10671,"manifest protection: fold bypass_actors into the gate's bypass test if the installer can read it",https://github.com/fullsend-ai/fullsend/issues/10671
+2026-12-22,fullsend,issue,opened,10669,"install-podman.sh changes the owner of /usr on the runner",https://github.com/fullsend-ai/fullsend/issues/10669
+2026-12-22,fullsend,issue,closed,10669,"install-podman.sh changes the owner of /usr on the runner",https://github.com/fullsend-ai/fullsend/issues/10669
+2026-12-22,fullsend,issue,closed,9137,"agent add cannot resolve tags: silently pins the default branch instead of the requested release",https://github.com/fullsend-ai/fullsend/issues/9137
+2026-12-22,fullsend,issue,closed,9135,"agent add rewrites the whole config.yaml, deleting every comment",https://github.com/fullsend-ai/fullsend/issues/9135
+2026-12-22,rfe-creator,pr,closed,127,"[DO_NOT_MERGE] Rename eval workflow to match other workflow name format",https://github.com/fullsend-ai/rfe-creator/pull/127
+2026-12-22,strat-creator,pr,opened,173,"ci: harden the manual strat-creator eval trigger",https://github.com/fullsend-ai/strat-creator/pull/173
+2026-12-22,epic-creator,pr,opened,185,"feat(konflux): onboard the konflux configuration group",https://github.com/fullsend-ai/epic-creator/pull/185
+2026-12-22,epic-creator,issue,opened,184,"Resolve the submission project per epic, not fixed per workload (blocks multi-project groups like Konflux)",https://github.com/fullsend-ai/epic-creator/issues/184
+2026-12-22,test-creator,pr,opened,134,"fix(test-plan): re-score the plan after the final revision cycle",https://github.com/fullsend-ai/test-creator/pull/134
+2026-12-22,test-creator,pr,merged,128,"fix(test-plan): skip regen prompt in non-interactive runs",https://github.com/fullsend-ai/test-creator/pull/128
+2026-12-22,test-creator,issue,closed,125,"create-cases: regeneration confirmation stalls silently in headless/CI mode (no AskUserQuestion branch)",https://github.com/fullsend-ai/test-creator/issues/125
+2026-12-22,agents,pr,opened,2562,"fix(scripts)!: run secret scans in a runner-owned repository",https://github.com/fullsend-ai/agents/pull/2562
+2026-12-22,agents,pr,opened,2561,"chore(#2559): add .gitleaks.toml allowing synthetic script test value",https://github.com/fullsend-ai/agents/pull/2561
+2026-12-22,agents,pr,opened,2556,"fix(#2554): name the cause when .git/config or scan config cannot load",https://github.com/fullsend-ai/agents/pull/2556
+2026-12-22,agents,pr,opened,2555,"docs(#2552): add git and LFS changes from #2549 to runner hooks table",https://github.com/fullsend-ai/agents/pull/2555
+2026-12-22,agents,pr,opened,2550,"docs(#1442): replace stale skill overload wording in triage/review",https://github.com/fullsend-ai/agents/pull/2550
+2026-12-22,agents,pr,merged,2561,"chore(#2559): add .gitleaks.toml allowing synthetic script test value",https://github.com/fullsend-ai/agents/pull/2561
+2026-12-22,agents,pr,merged,2555,"docs(#2552): add git and LFS changes from #2549 to runner hooks table",https://github.com/fullsend-ai/agents/pull/2555
+2026-12-22,agents,pr,merged,2549,"fix(scripts)!: run repository pre-commit hooks in a minimal, verified environment",https://github.com/fullsend-ai/agents/pull/2549
+2026-12-22,agents,pr,merged,2516,"refactor(#1809): write the review result with write-review-result.sh",https://github.com/fullsend-ai/agents/pull/2516
+2026-12-22,agents,pr,merged,2514,"refactor(#1808): stage resolved protected paths for the review agent",https://github.com/fullsend-ai/agents/pull/2514
+2026-12-22,agents,pr,merged,846,"docs(#843): document event_payload for run-to-PR correlation",https://github.com/fullsend-ai/agents/pull/846
+2026-12-22,agents,pr,closed,1830,"fix(#1161): queue a labeled functional-tests run behind the in-progress one",https://github.com/fullsend-ai/agents/pull/1830
+2026-12-22,agents,pr,closed,1788,"fix(#537): keep correctness remediation consistent with its analysis",https://github.com/fullsend-ai/agents/pull/1788
+2026-12-22,agents,pr,closed,1721,"fix(#1720): dismiss the review bot's stale approval at review start",https://github.com/fullsend-ai/agents/pull/1721
+2026-12-22,agents,pr,closed,1689,"fix(AISDLC-317): stop agents on moved issues",https://github.com/fullsend-ai/agents/pull/1689
+2026-12-22,agents,pr,closed,1687,"fix(#1683): consolidate protected-path and missing-authorization",https://github.com/fullsend-ai/agents/pull/1687
+2026-12-22,agents,issue,opened,2560,"Commit secret scans should give the same result for the same commits",https://github.com/fullsend-ai/agents/issues/2560
+2026-12-22,agents,issue,opened,2559,"Add a .gitleaks.toml that allows the made-up script test credential",https://github.com/fullsend-ai/agents/issues/2559
+2026-12-22,agents,issue,opened,2558,"risk-assessment: frame the Tier 1 signals file as untrusted data",https://github.com/fullsend-ai/agents/issues/2558
+2026-12-22,agents,issue,opened,2557,"risk-tier1.lib.sh: add shellcheck directive and idempotent load guard",https://github.com/fullsend-ai/agents/issues/2557
+2026-12-22,agents,issue,opened,2554,"Name the cause when .git/config or the scan configuration cannot be loaded",https://github.com/fullsend-ai/agents/issues/2554
+2026-12-22,agents,issue,opened,2553,"Check the runner's required tools before the agent starts",https://github.com/fullsend-ai/agents/issues/2553
+2026-12-22,agents,issue,opened,2552,"docs(code): add the four git and LFS changes from #2549 to the runner hooks table",https://github.com/fullsend-ai/agents/issues/2552
+2026-12-22,agents,issue,opened,2551,"docs: skill-override guidance is stale in five places — mergeSkills dedupes by skill identity, not basename",https://github.com/fullsend-ai/agents/issues/2551
+2026-12-22,agents,issue,closed,2559,"Add a .gitleaks.toml that allows the made-up script test credential",https://github.com/fullsend-ai/agents/issues/2559
+2026-12-22,agents,issue,closed,2558,"risk-assessment: frame the Tier 1 signals file as untrusted data",https://github.com/fullsend-ai/agents/issues/2558
+2026-12-22,agents,issue,closed,2552,"docs(code): add the four git and LFS changes from #2549 to the runner hooks table",https://github.com/fullsend-ai/agents/issues/2552
+2026-12-22,agents,issue,closed,2548,"post-scripts: run repository pre-commit hooks in a minimal, verified environment",https://github.com/fullsend-ai/agents/issues/2548
+2026-12-22,agents,issue,closed,2404,"Scrub FULLSEND_* runner environment variables before invoking precommit_run_gate",https://github.com/fullsend-ai/agents/issues/2404
+2026-12-22,agents,issue,closed,2389,"Ensure companion process-fix-result.py is resolved in content-addressed cache during post-fix execution",https://github.com/fullsend-ai/agents/issues/2389
+2026-12-22,agents,issue,closed,1809,"review: replace the hand-written result JSON with write-review-result.sh",https://github.com/fullsend-ai/agents/issues/1809
+2026-12-22,agents,issue,closed,1808,"review: deliver resolved protected paths from the pre-script; trim prose that duplicates post-script enforcement",https://github.com/fullsend-ai/agents/issues/1808
+2026-12-22,agents,issue,closed,843,"Retro-analysis skill should document event_payload for run-to-PR/commit correlation",https://github.com/fullsend-ai/agents/issues/843
+2026-12-22,metrics-executor,pr,opened,13,"ci: run fmt-check, lint and tests on GitHub with Codecov coverage",https://github.com/fullsend-ai/metrics-executor/pull/13
+2026-12-22,devlake-telemetry-sidecar,pr,opened,4,"ci: run fmt-check, lint and tests on GitHub with Codecov coverage",https://github.com/fullsend-ai/devlake-telemetry-sidecar/pull/4
+2026-12-22,strat-creator-evals,pr,opened,10,"Build the cases for the work type the eval config belongs to",https://github.com/fullsend-ai/strat-creator-evals/pull/10
