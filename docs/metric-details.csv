@@ -23978,3 +23978,101 @@ date,repo,type,event,number,title,url
 2026-12-22,metrics-executor,pr,opened,13,"ci: run fmt-check, lint and tests on GitHub with Codecov coverage",https://github.com/fullsend-ai/metrics-executor/pull/13
 2026-12-22,devlake-telemetry-sidecar,pr,opened,4,"ci: run fmt-check, lint and tests on GitHub with Codecov coverage",https://github.com/fullsend-ai/devlake-telemetry-sidecar/pull/4
 2026-12-22,strat-creator-evals,pr,opened,10,"Build the cases for the work type the eval config belongs to",https://github.com/fullsend-ai/strat-creator-evals/pull/10
+2026-12-23,fullsend,pr,opened,10724,"ci(mint): always enable DNS replacement for approved mint targets",https://github.com/fullsend-ai/fullsend/pull/10724
+2026-12-23,fullsend,pr,opened,10723,"ci(#10722): declare prod App ID variables in safe-settings",https://github.com/fullsend-ai/fullsend/pull/10723
+2026-12-23,fullsend,pr,opened,10721,"docs(adr): 184 configuration groups become skills",https://github.com/fullsend-ai/fullsend/pull/10721
+2026-12-23,fullsend,pr,opened,10718,"feat(repos): track installation drift in one GitHub issue",https://github.com/fullsend-ai/fullsend/pull/10718
+2026-12-23,fullsend,pr,opened,10714,"docs(adr): 183 one configuration group, one declaration",https://github.com/fullsend-ai/fullsend/pull/10714
+2026-12-23,fullsend,pr,opened,10713,"docs: say post-review.sh enforces protected paths",https://github.com/fullsend-ai/fullsend/pull/10713
+2026-12-23,fullsend,pr,opened,10712,"docs(#10379): bind ADR 0101 apply to the caller and manifest push",https://github.com/fullsend-ai/fullsend/pull/10712
+2026-12-23,fullsend,pr,opened,10711,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-23,fullsend,pr,opened,10710,"docs(#10381): state ADR 0101 bootstrap prerequisite for the caller",https://github.com/fullsend-ai/fullsend/pull/10710
+2026-12-23,fullsend,pr,opened,10709,"docs(#10383): require a verified CLI for ADR 0101 managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-23,fullsend,pr,opened,10697,"fix(repos): preserve existing extended GitLab input contracts",https://github.com/fullsend-ai/fullsend/pull/10697
+2026-12-23,fullsend,pr,opened,10696,"feat(#10534): accept a tag or branch in agent update, add --all",https://github.com/fullsend-ai/fullsend/pull/10696
+2026-12-23,fullsend,pr,opened,10695,"feat(#10260): warn on unexported .env.d drop-in assignments",https://github.com/fullsend-ai/fullsend/pull/10695
+2026-12-23,fullsend,pr,opened,10694,"docs(adr): let labels set at issue creation start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10694
+2026-12-23,fullsend,pr,opened,10693,"test(#10428): apply label edits in jiramock",https://github.com/fullsend-ai/fullsend/pull/10693
+2026-12-23,fullsend,pr,merged,10723,"ci(#10722): declare prod App ID variables in safe-settings",https://github.com/fullsend-ai/fullsend/pull/10723
+2026-12-23,fullsend,pr,merged,10713,"docs: say post-review.sh enforces protected paths",https://github.com/fullsend-ai/fullsend/pull/10713
+2026-12-23,fullsend,pr,merged,10693,"test(#10428): apply label edits in jiramock",https://github.com/fullsend-ai/fullsend/pull/10693
+2026-12-23,fullsend,pr,merged,10692,"feat(#10683): add opt-in DNS replacement to Cloudflare mint deploys",https://github.com/fullsend-ai/fullsend/pull/10692
+2026-12-23,fullsend,pr,merged,10691,"chore(#10690): allow synthetic test credentials in .gitleaks.toml",https://github.com/fullsend-ai/fullsend/pull/10691
+2026-12-23,fullsend,pr,merged,10681,"feat(repos): propose workflow upgrades from a fork with --scaffold-only",https://github.com/fullsend-ai/fullsend/pull/10681
+2026-12-23,fullsend,pr,merged,10140,"feat(#10006): mark a cost the runtime did not report",https://github.com/fullsend-ai/fullsend/pull/10140
+2026-12-23,fullsend,pr,merged,9621,"fix(#8514): skip sign-off trailer under GitHub App installation tokens",https://github.com/fullsend-ai/fullsend/pull/9621
+2026-12-23,fullsend,pr,closed,10710,"docs(#10381): state ADR 0101 bootstrap prerequisite for the caller",https://github.com/fullsend-ai/fullsend/pull/10710
+2026-12-23,fullsend,issue,opened,10722,"safe-settings deletes prod mint App ID variables and breaks Deploy Mint",https://github.com/fullsend-ai/fullsend/issues/10722
+2026-12-23,fullsend,issue,opened,10720,"On GitHub, the fix agent refuses every pull request that comes from a fork",https://github.com/fullsend-ai/fullsend/issues/10720
+2026-12-23,fullsend,issue,opened,10719,"Verify team code owners in the manifest protection check",https://github.com/fullsend-ai/fullsend/issues/10719
+2026-12-23,fullsend,issue,opened,10717,"Behaviour suite runs every scenario on every change; select scenarios by the code areas a change touches",https://github.com/fullsend-ai/fullsend/issues/10717
+2026-12-23,fullsend,issue,opened,10716,"Cut the next CLI release that includes repos install --scaffold-only",https://github.com/fullsend-ai/fullsend/issues/10716
+2026-12-23,fullsend,issue,opened,10715,"Verify a non-admin release upgrade from a fork with repos install --scaffold-only",https://github.com/fullsend-ai/fullsend/issues/10715
+2026-12-23,fullsend,issue,opened,10708,"Add repos init to open the first GitHub install PR",https://github.com/fullsend-ai/fullsend/issues/10708
+2026-12-23,fullsend,issue,opened,10707,"Apply reviewed repos.yaml changes on merge and open the manifest write-back PR",https://github.com/fullsend-ai/fullsend/issues/10707
+2026-12-23,fullsend,issue,opened,10706,"Mint a repository-scoped installer/write token for GitHub apply",https://github.com/fullsend-ai/fullsend/issues/10706
+2026-12-23,fullsend,issue,opened,10705,"Oversize transcript lines lose key-derived redaction on the live output tee",https://github.com/fullsend-ai/fullsend/issues/10705
+2026-12-23,fullsend,issue,opened,10704,"codeowners.go: live-file protection gate does not verify owner eligibility",https://github.com/fullsend-ai/fullsend/issues/10704
+2026-12-23,fullsend,issue,opened,10703,"codeowners.go: ComponentAction detail renders ""addd "" when the CODEOWNERS file is created",https://github.com/fullsend-ai/fullsend/issues/10703
+2026-12-23,fullsend,issue,opened,10702,"codeowners.go: convergeCodeOwnersFile progress message hardcodes ""Updating"" for created files",https://github.com/fullsend-ai/fullsend/issues/10702
+2026-12-23,fullsend,issue,opened,10701,"codeowners.go: managed workflow patterns miss the fullsend.yml shim path",https://github.com/fullsend-ai/fullsend/issues/10701
+2026-12-23,fullsend,issue,opened,10700,"codeowners.go: managed block rewrite changes GitLab section membership for trailing user entries",https://github.com/fullsend-ai/fullsend/issues/10700
+2026-12-23,fullsend,issue,opened,10699,"codeowners.go: codeOwnersLocations doc comment misstates GitLab lookup order",https://github.com/fullsend-ai/fullsend/issues/10699
+2026-12-23,fullsend,issue,opened,10698,"codeowners.go: doc comment references nonexistent codeOwnerPattern identifier",https://github.com/fullsend-ai/fullsend/issues/10698
+2026-12-23,fullsend,issue,closed,10722,"safe-settings deletes prod mint App ID variables and breaks Deploy Mint",https://github.com/fullsend-ai/fullsend/issues/10722
+2026-12-23,fullsend,issue,closed,10703,"codeowners.go: ComponentAction detail renders ""addd "" when the CODEOWNERS file is created",https://github.com/fullsend-ai/fullsend/issues/10703
+2026-12-23,fullsend,issue,closed,10702,"codeowners.go: convergeCodeOwnersFile progress message hardcodes ""Updating"" for created files",https://github.com/fullsend-ai/fullsend/issues/10702
+2026-12-23,fullsend,issue,closed,10700,"codeowners.go: managed block rewrite changes GitLab section membership for trailing user entries",https://github.com/fullsend-ai/fullsend/issues/10700
+2026-12-23,fullsend,issue,closed,10699,"codeowners.go: codeOwnersLocations doc comment misstates GitLab lookup order",https://github.com/fullsend-ai/fullsend/issues/10699
+2026-12-23,fullsend,issue,closed,10698,"codeowners.go: doc comment references nonexistent codeOwnerPattern identifier",https://github.com/fullsend-ai/fullsend/issues/10698
+2026-12-23,fullsend,issue,closed,10690,"Allow the made-up test credentials in .gitleaks.toml",https://github.com/fullsend-ai/fullsend/issues/10690
+2026-12-23,fullsend,issue,closed,10683,"Add opt-in DNS replacement to Cloudflare mint deploys",https://github.com/fullsend-ai/fullsend/issues/10683
+2026-12-23,fullsend,issue,closed,10650,"mint deploy: investigate GitHub App ID lookup 403 with Actions token",https://github.com/fullsend-ai/fullsend/issues/10650
+2026-12-23,fullsend,issue,closed,10428,"jiramock: apply label edits so tests can check an issue's labels",https://github.com/fullsend-ai/fullsend/issues/10428
+2026-12-23,fullsend,issue,closed,10006,"telemetry: a cost the runtime didn't report looks the same as a real $0",https://github.com/fullsend-ai/fullsend/issues/10006
+2026-12-23,fullsend,issue,closed,8514,"repos install: sign-off cannot run under a GitHub App installation token",https://github.com/fullsend-ai/fullsend/issues/8514
+2026-12-23,fullsend,issue,closed,6822,"Filter low-severity findings from review runs in this repository",https://github.com/fullsend-ai/fullsend/issues/6822
+2026-12-23,.fullsend,pr,closed,231,"chore(repos): hide low-severity review findings for fullsend-ai/fullsend",https://github.com/fullsend-ai/.fullsend/pull/231
+2026-12-23,github-emulator,pr,opened,177,"chore(deps): Bump the python-minor-patch group across 1 directory with 4 updates",https://github.com/fullsend-ai/github-emulator/pull/177
+2026-12-23,github-emulator,pr,opened,176,"chore(deps): Bump the frontend-minor-patch group across 1 directory with 8 updates",https://github.com/fullsend-ai/github-emulator/pull/176
+2026-12-23,github-emulator,pr,closed,174,"chore(deps): Bump the frontend-minor-patch group in /src/frontend with 6 updates",https://github.com/fullsend-ai/github-emulator/pull/174
+2026-12-23,github-emulator,pr,closed,172,"chore(deps): Bump the python-minor-patch group with 2 updates",https://github.com/fullsend-ai/github-emulator/pull/172
+2026-12-23,epic-creator,pr,opened,192,"feat: make the rhai configuration group a skill",https://github.com/fullsend-ai/epic-creator/pull/192
+2026-12-23,epic-creator,pr,opened,191,"feat: resolve each epic's submission project from its repository",https://github.com/fullsend-ai/epic-creator/pull/191
+2026-12-23,epic-creator,pr,opened,190,"fix(resolver): resolve a shared url and ref to one commit per load",https://github.com/fullsend-ai/epic-creator/pull/190
+2026-12-23,epic-creator,pr,opened,189,"feat: validate the Jira URL field before resolution, not at submission",https://github.com/fullsend-ai/epic-creator/pull/189
+2026-12-23,epic-creator,pr,opened,188,"feat: select the resolver configuration by group",https://github.com/fullsend-ai/epic-creator/pull/188
+2026-12-23,epic-creator,pr,opened,187,"feat: fetch components for the workload's project, not a hardcoded one",https://github.com/fullsend-ai/epic-creator/pull/187
+2026-12-23,epic-creator,pr,closed,191,"feat: resolve each epic's submission project from its repository",https://github.com/fullsend-ai/epic-creator/pull/191
+2026-12-23,epic-creator,pr,closed,190,"fix(resolver): resolve a shared url and ref to one commit per load",https://github.com/fullsend-ai/epic-creator/pull/190
+2026-12-23,epic-creator,pr,closed,189,"feat: validate the Jira URL field before resolution, not at submission",https://github.com/fullsend-ai/epic-creator/pull/189
+2026-12-23,epic-creator,pr,closed,188,"feat: select the resolver configuration by group",https://github.com/fullsend-ai/epic-creator/pull/188
+2026-12-23,epic-creator,pr,closed,187,"feat: fetch components for the workload's project, not a hardcoded one",https://github.com/fullsend-ai/epic-creator/pull/187
+2026-12-23,epic-creator,pr,closed,176,"AISDLC-991 (WI-04): a re-fetch under the bound workload purges downstream artifacts",https://github.com/fullsend-ai/epic-creator/pull/176
+2026-12-23,epic-creator,pr,closed,175,"AISDLC-991 (WI-07): purge skips unreadable sources instead of deleting them",https://github.com/fullsend-ai/epic-creator/pull/175
+2026-12-23,epic-creator,pr,closed,174,"AISDLC-991 (WI-16): style batch — shared component loader, load_registry split, narrowed dispatch except, schema notes",https://github.com/fullsend-ai/epic-creator/pull/174
+2026-12-23,epic-creator,pr,closed,173,"AISDLC-991 (WI-14): re-bind mid-FETCH source changes before dispatch",https://github.com/fullsend-ai/epic-creator/pull/173
+2026-12-23,epic-creator,pr,closed,172,"AISDLC-991 (WI-19): document the two-scheduled-runs workload contract",https://github.com/fullsend-ai/epic-creator/pull/172
+2026-12-23,epic-creator,pr,closed,171,"AISDLC-991 (WI-23): document the reporting residual for operators",https://github.com/fullsend-ai/epic-creator/pull/171
+2026-12-23,epic-creator,pr,closed,170,"AISDLC-991 (WI-21): publisher carries workload_id and skip accounting",https://github.com/fullsend-ai/epic-creator/pull/170
+2026-12-23,epic-creator,pr,closed,169,"AISDLC-991 (WI-11): quote JQL literals; cleanup_epics fails closed on ValueError",https://github.com/fullsend-ai/epic-creator/pull/169
+2026-12-23,epic-creator,pr,closed,168,"AISDLC-991 (WI-12): check_binding downgrade guard, INIT exemption, matcher docs",https://github.com/fullsend-ai/epic-creator/pull/168
+2026-12-23,epic-creator,pr,closed,167,"AISDLC-991 (WI-13): refuse stateless submission of an unparseable source artifact",https://github.com/fullsend-ai/epic-creator/pull/167
+2026-12-23,epic-creator,pr,closed,166,"AISDLC-991 (WI-10): reconcile pagination cycle guard, mirroring the fetch side",https://github.com/fullsend-ai/epic-creator/pull/166
+2026-12-23,epic-creator,pr,closed,165,"AISDLC-991 (WI-08): attachment picker takes the newest revision first, then classifies empties",https://github.com/fullsend-ai/epic-creator/pull/165
+2026-12-23,epic-creator,pr,closed,164,"AISDLC-991 (WI-09): clear stale tmp/fetch-skips.yaml at init",https://github.com/fullsend-ai/epic-creator/pull/164
+2026-12-23,epic-creator,pr,closed,163,"AISDLC-991 (WI-06): cleanup_epics revokes journal records; submit refuses revoked keys",https://github.com/fullsend-ai/epic-creator/pull/163
+2026-12-23,epic-creator,pr,closed,162,"AISDLC-991 (WI-05): recover journal-backed creates before the fresh-breakdown preflight",https://github.com/fullsend-ai/epic-creator/pull/162
+2026-12-23,epic-creator,pr,closed,161,"AISDLC-991 (WI-03): load_registry validates policy containment before reading, one policy pass",https://github.com/fullsend-ai/epic-creator/pull/161
+2026-12-23,epic-creator,pr,closed,160,"AISDLC-991 (WI-02): drop unused urllib.parse import in _reconcile_ambiguous_intent",https://github.com/fullsend-ai/epic-creator/pull/160
+2026-12-23,epic-creator,pr,closed,159,"AISDLC-991 (WI-01): combined-mode download failure skips the ticket, not the batch",https://github.com/fullsend-ai/epic-creator/pull/159
+2026-12-23,epic-creator,issue,opened,186,"Draft: remove the hardcoded RHAI fallbacks from shared stage code (fail closed instead)",https://github.com/fullsend-ai/epic-creator/issues/186
+2026-12-23,metrics,pr,merged,48,"fix(dashboard): second tap opens a day with a mouse on the page",https://github.com/fullsend-ai/metrics/pull/48
+2026-12-23,metrics,issue,opened,49,"No number says how often the code agent does more than its issue asked",https://github.com/fullsend-ai/metrics/issues/49
+2026-12-23,agents,pr,merged,2562,"fix(scripts)!: run secret scans in a runner-owned repository",https://github.com/fullsend-ai/agents/pull/2562
+2026-12-23,agents,pr,closed,2165,"fix(#2164): repeat workflow-value sanitizing until stable",https://github.com/fullsend-ai/agents/pull/2165
+2026-12-23,agents,pr,closed,1686,"docs(#1684): require linked agreed issue for protected-path PRs",https://github.com/fullsend-ai/agents/pull/1686
+2026-12-23,agents,pr,closed,1685,"fix(#1681): use valid gh api -F syntax in github-forge GraphQL recipes",https://github.com/fullsend-ai/agents/pull/1685
+2026-12-23,agents,issue,opened,2563,"Nothing says what makes a review finding high, medium or low",https://github.com/fullsend-ai/agents/issues/2563
+2026-12-23,agents,issue,closed,2560,"Commit secret scans should give the same result for the same commits",https://github.com/fullsend-ai/agents/issues/2560
+2026-12-23,react-shopping-cart,pr,opened,156,"chore(deps): bump the security-updates group across 1 directory with 2 updates",https://github.com/fullsend-ai/react-shopping-cart/pull/156
