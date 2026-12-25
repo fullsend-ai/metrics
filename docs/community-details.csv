@@ -8723,3 +8723,62 @@ date,repo,type,event,number,actor,title,url
 2026-12-23,agents,pr,reviewed_external,2444,eshulman2,"fix(#2424): give every review finding an action, threaded or not",https://github.com/fullsend-ai/agents/pull/2444
 2026-12-23,agents,pr,reviewed_external,2444,tpouyer,"fix(#2424): give every review finding an action, threaded or not",https://github.com/fullsend-ai/agents/pull/2444
 2026-12-23,agents,pr,reviewed_external,2165,Benkapner,"fix(#2164): repeat workflow-value sanitizing until stable",https://github.com/fullsend-ai/agents/pull/2165
+2026-12-24,fullsend,issue,opened_external,10732,gbenhaim,"Review agent never loads a uniquely named repo skill",https://github.com/fullsend-ai/fullsend/issues/10732
+2026-12-24,fullsend,issue,opened_external,10729,guyoron1,"CLI install actions wait 20 seconds on an expected 404 for every commit SHA",https://github.com/fullsend-ai/fullsend/issues/10729
+2026-12-24,fullsend,issue,opened_external,10725,nellyc,"Transcript extraction follow-ups from #10522: shared helpers, a :: marker gap, and shell quoting",https://github.com/fullsend-ai/fullsend/issues/10725
+2026-12-24,fullsend,issue,closed_via_pr_external,10381,jflowers,"ADR 0101: first repos.yaml merge needs the managed caller before the push that should trigger it",https://github.com/fullsend-ai/fullsend/issues/10381
+2026-12-24,fullsend,issue,closed_via_pr_external,10379,jflowers,"ADR 0101 follow-up: mint policy should authenticate the managed caller and the manifest-change condition",https://github.com/fullsend-ai/fullsend/issues/10379
+2026-12-24,fullsend,issue,closed_via_pr_external,9959,yvonnedevlinrh,"Support organization-level inference secrets in repos install and repos status",https://github.com/fullsend-ai/fullsend/issues/9959
+2026-12-24,fullsend,pr,opened_core,10735,ifireball,"ci(mint): enable GitHub auth for mint status",https://github.com/fullsend-ai/fullsend/pull/10735
+2026-12-24,fullsend,pr,reviewed_external,10730,tpouyer,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-24,fullsend,pr,reviewed_external,10724,csoceanu,"ci(mint): always enable DNS replacement for approved mint targets",https://github.com/fullsend-ai/fullsend/pull/10724
+2026-12-24,fullsend,pr,reviewed_external,10724,csoceanu,"ci(mint): always enable DNS replacement for approved mint targets",https://github.com/fullsend-ai/fullsend/pull/10724
+2026-12-24,fullsend,pr,reviewed_external,10724,csoceanu,"ci(mint): always enable DNS replacement for approved mint targets",https://github.com/fullsend-ai/fullsend/pull/10724
+2026-12-24,fullsend,pr,reviewed_external,10712,Benkapner,"docs(#10379): bind ADR 0101 apply to the caller and manifest push",https://github.com/fullsend-ai/fullsend/pull/10712
+2026-12-24,fullsend,pr,reviewed_external,10712,Benkapner,"docs(#10379): bind ADR 0101 apply to the caller and manifest push",https://github.com/fullsend-ai/fullsend/pull/10712
+2026-12-24,fullsend,pr,reviewed_external,10712,Benkapner,"docs(#10379): bind ADR 0101 apply to the caller and manifest push",https://github.com/fullsend-ai/fullsend/pull/10712
+2026-12-24,fullsend,pr,reviewed_external,10712,csoceanu,"docs(#10379): bind ADR 0101 apply to the caller and manifest push",https://github.com/fullsend-ai/fullsend/pull/10712
+2026-12-24,fullsend,pr,reviewed_external,10711,Benkapner,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,Benkapner,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10711,csoceanu,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,reviewed_external,10709,tpouyer,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-24,fullsend,pr,reviewed_external,10709,Benkapner,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-24,fullsend,pr,reviewed_external,10709,tpouyer,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-24,fullsend,pr,reviewed_external,10709,tpouyer,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-24,fullsend,pr,reviewed_external,10709,tpouyer,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-24,fullsend,pr,reviewed_external,10709,csoceanu,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-24,fullsend,pr,reviewed_external,10576,nellyc,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-24,fullsend,pr,reviewed_external,10576,csoceanu,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-24,fullsend,pr,reviewed_external,10576,nellyc,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-24,fullsend,pr,reviewed_external,10576,csoceanu,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-24,fullsend,pr,reviewed_external,10576,csoceanu,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-24,epic-creator,issue,opened_external,193,amastbau,"Supporting a new configuration group is limited and complex",https://github.com/fullsend-ai/epic-creator/issues/193
+2026-12-24,epic-creator,pr,reviewed_external,194,MichaelYochpaz,"Fix Jira attachment downloads through signed redirects",https://github.com/fullsend-ai/epic-creator/pull/194
+2026-12-24,epic-creator,pr,reviewed_external,194,MichaelYochpaz,"Fix Jira attachment downloads through signed redirects",https://github.com/fullsend-ai/epic-creator/pull/194
+2026-12-24,test-creator,issue,closed_via_pr_external,122,fege,"test-plan-review: no re-score after final revision cycle leaves review stale",https://github.com/fullsend-ai/test-creator/issues/122
+2026-12-24,test-creator,pr,reviewed_external,134,fege,"fix(test-plan): re-score the plan after the final revision cycle",https://github.com/fullsend-ai/test-creator/pull/134
+2026-12-24,agents,pr,reviewed_external,2550,tpouyer,"docs(#1442): replace stale skill overload wording in triage/review",https://github.com/fullsend-ai/agents/pull/2550
+2026-12-24,agents,pr,reviewed_external,2550,tpouyer,"docs(#1442): replace stale skill overload wording in triage/review",https://github.com/fullsend-ai/agents/pull/2550
+2026-12-24,agents,pr,reviewed_external,2550,tpouyer,"docs(#1442): replace stale skill overload wording in triage/review",https://github.com/fullsend-ai/agents/pull/2550
+2026-12-24,agents,pr,reviewed_external,1389,tpouyer,"fix(#1387): require rebased_onto_target after a rebase",https://github.com/fullsend-ai/agents/pull/1389
+2026-12-24,agents,pr,reviewed_external,1389,tpouyer,"fix(#1387): require rebased_onto_target after a rebase",https://github.com/fullsend-ai/agents/pull/1389
+2026-12-24,agents,pr,reviewed_external,1389,tpouyer,"fix(#1387): require rebased_onto_target after a rebase",https://github.com/fullsend-ai/agents/pull/1389
+2026-12-24,agents,pr,reviewed_external,1389,tpouyer,"fix(#1387): require rebased_onto_target after a rebase",https://github.com/fullsend-ai/agents/pull/1389
+2026-12-24,agents,pr,reviewed_external,1389,tpouyer,"fix(#1387): require rebased_onto_target after a rebase",https://github.com/fullsend-ai/agents/pull/1389

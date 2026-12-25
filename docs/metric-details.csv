@@ -24076,3 +24076,34 @@ date,repo,type,event,number,title,url
 2026-12-23,agents,issue,opened,2563,"Nothing says what makes a review finding high, medium or low",https://github.com/fullsend-ai/agents/issues/2563
 2026-12-23,agents,issue,closed,2560,"Commit secret scans should give the same result for the same commits",https://github.com/fullsend-ai/agents/issues/2560
 2026-12-23,react-shopping-cart,pr,opened,156,"chore(deps): bump the security-updates group across 1 directory with 2 updates",https://github.com/fullsend-ai/react-shopping-cart/pull/156
+2026-12-24,fullsend,pr,opened,10735,"ci(mint): enable GitHub auth for mint status",https://github.com/fullsend-ai/fullsend/pull/10735
+2026-12-24,fullsend,pr,opened,10734,"fix(#10733): list GitLab MRs from unreadable forks",https://github.com/fullsend-ai/fullsend/pull/10734
+2026-12-24,fullsend,pr,opened,10730,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-24,fullsend,pr,opened,10728,"feat(repos): add one managed caller for preview, apply and drift",https://github.com/fullsend-ai/fullsend/pull/10728
+2026-12-24,fullsend,pr,opened,10727,"fix(actions): stop retrying the expected 404 when resolving a commit",https://github.com/fullsend-ai/fullsend/pull/10727
+2026-12-24,fullsend,pr,opened,10726,"ci(e2e): shorten live runs on DEV and split STAGE in two halves",https://github.com/fullsend-ai/fullsend/pull/10726
+2026-12-24,fullsend,pr,merged,10724,"ci(mint): always enable DNS replacement for approved mint targets",https://github.com/fullsend-ai/fullsend/pull/10724
+2026-12-24,fullsend,pr,merged,10712,"docs(#10379): bind ADR 0101 apply to the caller and manifest push",https://github.com/fullsend-ai/fullsend/pull/10712
+2026-12-24,fullsend,pr,merged,10711,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,pr,merged,10697,"fix(repos): preserve existing extended GitLab input contracts",https://github.com/fullsend-ai/fullsend/pull/10697
+2026-12-24,fullsend,pr,merged,10682,"feat(repos): preview repos.yaml changes in a pull request comment",https://github.com/fullsend-ai/fullsend/pull/10682
+2026-12-24,fullsend,pr,merged,10680,"fix(#9959): recognize shared GitHub Actions secrets for OpenAI",https://github.com/fullsend-ai/fullsend/pull/10680
+2026-12-24,fullsend,pr,closed,10714,"docs(adr): 183 one configuration group, one declaration",https://github.com/fullsend-ai/fullsend/pull/10714
+2026-12-24,fullsend,pr,closed,10071,"docs: ADR-0177 — source skills (one skill per data source)",https://github.com/fullsend-ai/fullsend/pull/10071
+2026-12-24,fullsend,issue,opened,10733,"GitLab install: an open MR from an unreadable fork blocks updating the scaffold branch",https://github.com/fullsend-ai/fullsend/issues/10733
+2026-12-24,fullsend,issue,opened,10732,"Review agent never loads a uniquely named repo skill",https://github.com/fullsend-ai/fullsend/issues/10732
+2026-12-24,fullsend,issue,opened,10729,"CLI install actions wait 20 seconds on an expected 404 for every commit SHA",https://github.com/fullsend-ai/fullsend/issues/10729
+2026-12-24,fullsend,issue,opened,10725,"Transcript extraction follow-ups from #10522: shared helpers, a :: marker gap, and shell quoting",https://github.com/fullsend-ai/fullsend/issues/10725
+2026-12-24,fullsend,issue,closed,10381,"ADR 0101: first repos.yaml merge needs the managed caller before the push that should trigger it",https://github.com/fullsend-ai/fullsend/issues/10381
+2026-12-24,fullsend,issue,closed,10379,"ADR 0101 follow-up: mint policy should authenticate the managed caller and the manifest-change condition",https://github.com/fullsend-ai/fullsend/issues/10379
+2026-12-24,fullsend,issue,closed,9959,"Support organization-level inference secrets in repos install and repos status",https://github.com/fullsend-ai/fullsend/issues/9959
+2026-12-24,epic-creator,pr,opened,197,"feat(konflux): all-repositories flavor of the konflux group skill",https://github.com/fullsend-ai/epic-creator/pull/197
+2026-12-24,epic-creator,pr,opened,196,"feat(skill): group-onboarding — interview a group owner, generate the group",https://github.com/fullsend-ai/epic-creator/pull/196
+2026-12-24,epic-creator,pr,opened,195,"feat(konflux): onboard the konflux configuration group as a group skill",https://github.com/fullsend-ai/epic-creator/pull/195
+2026-12-24,epic-creator,pr,opened,194,"Fix Jira attachment downloads through signed redirects",https://github.com/fullsend-ai/epic-creator/pull/194
+2026-12-24,epic-creator,issue,opened,193,"Supporting a new configuration group is limited and complex",https://github.com/fullsend-ai/epic-creator/issues/193
+2026-12-24,test-creator,pr,merged,134,"fix(test-plan): re-score the plan after the final revision cycle",https://github.com/fullsend-ai/test-creator/pull/134
+2026-12-24,test-creator,issue,closed,122,"test-plan-review: no re-score after final revision cycle leaves review stale",https://github.com/fullsend-ai/test-creator/issues/122
+2026-12-24,agents,pr,closed,1543,"fix(harness): declare steering explicitly on every fleet harness with a pre-script",https://github.com/fullsend-ai/agents/pull/1543
+2026-12-24,agents,pr,closed,1461,"fix(#372): reconcile review findings with prior remediations",https://github.com/fullsend-ai/agents/pull/1461
+2026-12-24,agents,pr,closed,1457,"fix(#304): apply ready-for-merge when human approval covers protected paths",https://github.com/fullsend-ai/agents/pull/1457

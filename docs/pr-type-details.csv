@@ -3172,3 +3172,9 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-23,fullsend,10140,feat(#10006): mark a cost the runtime did not report,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10140
 2026-12-23,fullsend,9621,fix(#8514): skip sign-off trailer under GitHub App installation tokens,fix,core,8514,waynesun09,https://github.com/fullsend-ai/fullsend/pull/9621
 2026-12-23,agents,2562,fix(scripts)!: run secret scans in a runner-owned repository,fix,core,2560,waynesun09,https://github.com/fullsend-ai/agents/pull/2562
+2026-12-24,fullsend,10724,ci(mint): always enable DNS replacement for approved mint targets,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10724
+2026-12-24,fullsend,10712,docs(#10379): bind ADR 0101 apply to the caller and manifest push,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10712
+2026-12-24,fullsend,10711,docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-24,fullsend,10697,fix(repos): preserve existing extended GitLab input contracts,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/10697
+2026-12-24,fullsend,10682,feat(repos): preview repos.yaml changes in a pull request comment,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10682
+2026-12-24,fullsend,10680,fix(#9959): recognize shared GitHub Actions secrets for OpenAI,fix,external,9959,yvonnedevlinrh,https://github.com/fullsend-ai/fullsend/pull/10680
