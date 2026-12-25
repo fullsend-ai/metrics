@@ -2249,5 +2249,5 @@ agents#2562,fullsend#10691,later_change,,ai (fix-judge agent),2026-12-24,#10691 
 fullsend#10693,fullsend#10020,later_change,,ai (fix-judge agent),2026-12-24,"jiramock now applies label PUTs and tests are reworked to check labels, extending the test coverage of removeJiraRequestLabel from #10020 without fixing a bug in it.",
 fullsend#10693,fullsend#10426,not_related,,ai (fix-judge agent),2026-12-24,#10693 changes jiramock PUT handling and tests; it does not alter the poller refusal logic in jiradispatch/jirapoll from #10426.,
 fullsend#10140,fullsend#7553,later_change,,ai (fix-judge agent),2026-12-24,"cost_status adds a new reported/partial/not_reported attribute on top of the per-model usage spans from #7553, which were not wrong.",
-fullsend#10712,fullsend#10088,unjudged,,,,,
-fullsend#10711,fullsend#10088,unjudged,,,,,
+fullsend#10712,fullsend#10088,later_change,,ai (fix-judge agent),2026-12-25,"New ADR 0184 amends ADR 0101 by adding caller (workflow_ref/workflow_sha) and repos.yaml-change checks, extending the design rather than fixing a bug.",
+fullsend#10711,fullsend#10088,later_change,,ai (fix-judge agent),2026-12-25,"New ADR 0113 names the credential for the ruleset check that ADR 0101 left unspecified and adds an update note to ADR 0101; follow-up work, not a bug fix.",
