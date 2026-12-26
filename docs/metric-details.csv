@@ -24107,3 +24107,26 @@ date,repo,type,event,number,title,url
 2026-12-24,agents,pr,closed,1543,"fix(harness): declare steering explicitly on every fleet harness with a pre-script",https://github.com/fullsend-ai/agents/pull/1543
 2026-12-24,agents,pr,closed,1461,"fix(#372): reconcile review findings with prior remediations",https://github.com/fullsend-ai/agents/pull/1461
 2026-12-24,agents,pr,closed,1457,"fix(#304): apply ready-for-merge when human approval covers protected paths",https://github.com/fullsend-ai/agents/pull/1457
+2026-12-25,fullsend,pr,opened,10749,"fix(#10741)!: enforce allowed_targets for issues post-comment",https://github.com/fullsend-ai/fullsend/pull/10749
+2026-12-25,fullsend,pr,opened,10748,"fix(#10738): use canonical Jira key when moving relocated issues",https://github.com/fullsend-ai/fullsend/pull/10748
+2026-12-25,fullsend,pr,opened,10747,"fix(#10743): accept GitLab /-/work_items/ URLs in --from-url",https://github.com/fullsend-ai/fullsend/pull/10747
+2026-12-25,fullsend,pr,opened,10746,"fix(#10740)!: enforce allowed_targets in issues transition",https://github.com/fullsend-ai/fullsend/pull/10746
+2026-12-25,fullsend,pr,opened,10745,"fix(#10739): enforce allowed_targets.projects in issues link",https://github.com/fullsend-ai/fullsend/pull/10745
+2026-12-25,fullsend,pr,opened,10744,"fix(#10737): recognize shared org secrets for Vertex WIF and gateway",https://github.com/fullsend-ai/fullsend/pull/10744
+2026-12-25,fullsend,pr,opened,10742,"fix(#10736): enforce allowed_targets on issues move source",https://github.com/fullsend-ai/fullsend/pull/10742
+2026-12-25,fullsend,pr,merged,10735,"ci(mint): enable GitHub auth for mint status",https://github.com/fullsend-ai/fullsend/pull/10735
+2026-12-25,fullsend,pr,merged,10734,"fix(#10733): list GitLab MRs from unreadable forks",https://github.com/fullsend-ai/fullsend/pull/10734
+2026-12-25,fullsend,issue,opened,10743,"issues --from-url: accept GitLab /-/work_items/ URLs",https://github.com/fullsend-ai/fullsend/issues/10743
+2026-12-25,fullsend,issue,opened,10741,"issues post-comment: enforce allowed_targets across GitHub, GitLab, and Jira",https://github.com/fullsend-ai/fullsend/issues/10741
+2026-12-25,fullsend,issue,opened,10740,"issues transition: enforce allowed_targets on GitHub/GitLab and verify canonical Jira project",https://github.com/fullsend-ai/fullsend/issues/10740
+2026-12-25,fullsend,issue,opened,10739,"issues link: enforce allowed_targets.projects on --from and --to",https://github.com/fullsend-ai/fullsend/issues/10739
+2026-12-25,fullsend,issue,opened,10738,"issues move: normalize relocated Jira source keys to avoid duplicate destination issues on retry",https://github.com/fullsend-ai/fullsend/issues/10738
+2026-12-25,fullsend,issue,opened,10737,"repos: recognize shared GitHub organization secrets for Vertex WIF and inference gateway",https://github.com/fullsend-ai/fullsend/issues/10737
+2026-12-25,fullsend,issue,opened,10736,"issues move: enforce allowed_targets on --source for GitHub and GitLab",https://github.com/fullsend-ai/fullsend/issues/10736
+2026-12-25,fullsend,issue,closed,10733,"GitLab install: an open MR from an unreadable fork blocks updating the scaffold branch",https://github.com/fullsend-ai/fullsend/issues/10733
+2026-12-25,agent-eval-harness,pr,opened,376,"fix(score): check agent rubric totals before truncating the stored rationale",https://github.com/fullsend-ai/agent-eval-harness/pull/376
+2026-12-25,agents,pr,opened,2567,"fix(#2565): match retro repo paths case-insensitively",https://github.com/fullsend-ai/agents/pull/2567
+2026-12-25,agents,pr,opened,2566,"fix(#2564): accept GitLab /-/work_items/ issue URLs",https://github.com/fullsend-ai/agents/pull/2566
+2026-12-25,agents,pr,closed,1438,"fix(#1432): surface implementing PRs during re-triage",https://github.com/fullsend-ai/agents/pull/1438
+2026-12-25,agents,issue,opened,2565,"retro-inflight: compare GitHub and GitLab repository paths case-insensitively",https://github.com/fullsend-ai/agents/issues/2565
+2026-12-25,agents,issue,opened,2564,"gitlab: accept /-/work_items/ issue URLs in agent scripts and retro-inflight verification",https://github.com/fullsend-ai/agents/issues/2564

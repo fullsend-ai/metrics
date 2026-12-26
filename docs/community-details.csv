@@ -8782,3 +8782,30 @@ date,repo,type,event,number,actor,title,url
 2026-12-24,agents,pr,reviewed_external,1389,tpouyer,"fix(#1387): require rebased_onto_target after a rebase",https://github.com/fullsend-ai/agents/pull/1389
 2026-12-24,agents,pr,reviewed_external,1389,tpouyer,"fix(#1387): require rebased_onto_target after a rebase",https://github.com/fullsend-ai/agents/pull/1389
 2026-12-24,agents,pr,reviewed_external,1389,tpouyer,"fix(#1387): require rebased_onto_target after a rebase",https://github.com/fullsend-ai/agents/pull/1389
+2026-12-25,fullsend,issue,opened_external,10743,Benkapner,"issues --from-url: accept GitLab /-/work_items/ URLs",https://github.com/fullsend-ai/fullsend/issues/10743
+2026-12-25,fullsend,issue,opened_external,10741,Benkapner,"issues post-comment: enforce allowed_targets across GitHub, GitLab, and Jira",https://github.com/fullsend-ai/fullsend/issues/10741
+2026-12-25,fullsend,issue,opened_external,10740,Benkapner,"issues transition: enforce allowed_targets on GitHub/GitLab and verify canonical Jira project",https://github.com/fullsend-ai/fullsend/issues/10740
+2026-12-25,fullsend,issue,opened_external,10739,Benkapner,"issues link: enforce allowed_targets.projects on --from and --to",https://github.com/fullsend-ai/fullsend/issues/10739
+2026-12-25,fullsend,issue,opened_external,10738,Benkapner,"issues move: normalize relocated Jira source keys to avoid duplicate destination issues on retry",https://github.com/fullsend-ai/fullsend/issues/10738
+2026-12-25,fullsend,issue,opened_external,10737,Benkapner,"repos: recognize shared GitHub organization secrets for Vertex WIF and inference gateway",https://github.com/fullsend-ai/fullsend/issues/10737
+2026-12-25,fullsend,issue,opened_external,10736,Benkapner,"issues move: enforce allowed_targets on --source for GitHub and GitLab",https://github.com/fullsend-ai/fullsend/issues/10736
+2026-12-25,fullsend,pr,reviewed_external,10735,csoceanu,"ci(mint): enable GitHub auth for mint status",https://github.com/fullsend-ai/fullsend/pull/10735
+2026-12-25,fullsend,pr,reviewed_external,10727,Benkapner,"fix(actions): stop retrying the expected 404 when resolving a commit",https://github.com/fullsend-ai/fullsend/pull/10727
+2026-12-25,fullsend,pr,reviewed_external,10666,Benkapner,"ci(e2e): rebalance the emulator behaviour shards on measured time",https://github.com/fullsend-ai/fullsend/pull/10666
+2026-12-25,fullsend,pr,reviewed_external,10665,Benkapner,"feat(review)!: publish a dedicated review status and reduce PR checks",https://github.com/fullsend-ai/fullsend/pull/10665
+2026-12-25,fullsend,pr,reviewed_external,10665,Benkapner,"feat(review)!: publish a dedicated review status and reduce PR checks",https://github.com/fullsend-ai/fullsend/pull/10665
+2026-12-25,fullsend,pr,reviewed_external,6595,Benkapner,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-25,fullsend,pr,reviewed_external,6595,Benkapner,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-25,fullsend,pr,reviewed_external,6595,Benkapner,"feat(runner): detect stalled agent runs via output inactivity",https://github.com/fullsend-ai/fullsend/pull/6595
+2026-12-25,agents,issue,opened_external,2565,Benkapner,"retro-inflight: compare GitHub and GitLab repository paths case-insensitively",https://github.com/fullsend-ai/agents/issues/2565
+2026-12-25,agents,issue,opened_external,2564,Benkapner,"gitlab: accept /-/work_items/ issue URLs in agent scripts and retro-inflight verification",https://github.com/fullsend-ai/agents/issues/2564
+2026-12-25,agents,pr,reviewed_external,2556,Benkapner,"fix(#2554): name the cause when .git/config or scan config cannot load",https://github.com/fullsend-ai/agents/pull/2556
+2026-12-25,agents,pr,reviewed_external,2556,Benkapner,"fix(#2554): name the cause when .git/config or scan config cannot load",https://github.com/fullsend-ai/agents/pull/2556
+2026-12-25,agents,pr,reviewed_external,2556,Benkapner,"fix(#2554): name the cause when .git/config or scan config cannot load",https://github.com/fullsend-ai/agents/pull/2556
+2026-12-25,agents,pr,reviewed_external,1245,Benkapner,"feat(risk): security floor, tier-1-only fallback and fs:review:risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-25,agents,pr,reviewed_external,1245,Benkapner,"feat(risk): security floor, tier-1-only fallback and fs:review:risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-25,agents,pr,reviewed_external,1245,Benkapner,"feat(risk): security floor, tier-1-only fallback and fs:review:risk/degraded label",https://github.com/fullsend-ai/agents/pull/1245
+2026-12-25,agents,pr,reviewed_external,1008,Benkapner,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-25,agents,pr,reviewed_external,1008,Benkapner,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-25,agents,pr,reviewed_external,1008,Benkapner,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008
+2026-12-25,agents,pr,reviewed_external,1008,Benkapner,"feat(review): filter unreviewable content from diff context",https://github.com/fullsend-ai/agents/pull/1008

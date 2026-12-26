@@ -3178,3 +3178,5 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-24,fullsend,10697,fix(repos): preserve existing extended GitLab input contracts,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/10697
 2026-12-24,fullsend,10682,feat(repos): preview repos.yaml changes in a pull request comment,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10682
 2026-12-24,fullsend,10680,fix(#9959): recognize shared GitHub Actions secrets for OpenAI,fix,external,9959,yvonnedevlinrh,https://github.com/fullsend-ai/fullsend/pull/10680
+2026-12-25,fullsend,10735,ci(mint): enable GitHub auth for mint status,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10735
+2026-12-25,fullsend,10734,fix(#10733): list GitLab MRs from unreadable forks,fix,core,10733,ggallen,https://github.com/fullsend-ai/fullsend/pull/10734
