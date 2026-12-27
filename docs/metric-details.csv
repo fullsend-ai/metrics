@@ -24130,3 +24130,9 @@ date,repo,type,event,number,title,url
 2026-12-25,agents,pr,closed,1438,"fix(#1432): surface implementing PRs during re-triage",https://github.com/fullsend-ai/agents/pull/1438
 2026-12-25,agents,issue,opened,2565,"retro-inflight: compare GitHub and GitLab repository paths case-insensitively",https://github.com/fullsend-ai/agents/issues/2565
 2026-12-25,agents,issue,opened,2564,"gitlab: accept /-/work_items/ issue URLs in agent scripts and retro-inflight verification",https://github.com/fullsend-ai/agents/issues/2564
+2026-12-26,fullsend,pr,opened,10750,"chore(deps): update actions/create-github-app-token digest to acaece7",https://github.com/fullsend-ai/fullsend/pull/10750
+2026-12-26,fullsend,pr,merged,10559,"chore(deps): update experiments digest to b26ec70",https://github.com/fullsend-ai/fullsend/pull/10559
+2026-12-26,agents,pr,closed,1434,"perf(#108): short-circuit review on rebase-only pushes",https://github.com/fullsend-ai/agents/pull/1434
+2026-12-26,agents,pr,closed,1423,"fix(#1422): rewrite fix-review CI recipes for the sandbox scanner",https://github.com/fullsend-ai/agents/pull/1423
+2026-12-26,agents,pr,closed,1416,"fix(#1414): self-check skillsaw budget before skill edits",https://github.com/fullsend-ai/agents/pull/1416
+2026-12-26,agents,pr,closed,1410,"fix(#1408): skip no-op triage label add/remove cycles",https://github.com/fullsend-ai/agents/pull/1410
