@@ -2305,3 +2305,11 @@ date,bot,items_touched,items_reworked,rework_rate
 2026-12-26,github-actions[bot],8,7,0.875
 2026-12-26,renovate-fullsend[bot],3,3,1.000
 2026-12-26,__aggregate__,19,17,0.895
+2026-12-27,codecov[bot],5,0,0.000
+2026-12-27,fullsend-ai-coder[bot],6,5,0.833
+2026-12-27,fullsend-ai-review[bot],17,17,1.000
+2026-12-27,fullsend-ai-triage[bot],3,3,1.000
+2026-12-27,github-actions[bot],19,11,0.579
+2026-12-27,github-merge-queue[bot],4,3,0.750
+2026-12-27,qodo-code-review[bot],7,7,1.000
+2026-12-27,__aggregate__,61,46,0.754

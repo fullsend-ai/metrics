@@ -3181,3 +3181,4 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-25,fullsend,10735,ci(mint): enable GitHub auth for mint status,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10735
 2026-12-25,fullsend,10734,fix(#10733): list GitLab MRs from unreadable forks,fix,core,10733,ggallen,https://github.com/fullsend-ai/fullsend/pull/10734
 2026-12-26,fullsend,10559,chore(deps): update experiments digest to b26ec70,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10559
+2026-12-27,fullsend,10709,docs(#10383): add ADR 0185 requiring a verified CLI for managed apply,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10709

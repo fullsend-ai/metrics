@@ -8813,3 +8813,28 @@ date,repo,type,event,number,actor,title,url
 2026-12-26,fullsend,pr,reviewed_external,10742,Benkapner,"fix(#10736): enforce allowed_targets on issues move source",https://github.com/fullsend-ai/fullsend/pull/10742
 2026-12-26,fullsend,pr,reviewed_external,10730,tpouyer,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
 2026-12-26,agents,pr,reviewed_external,2566,Benkapner,"fix(#2564): accept GitLab /-/work_items/ issue URLs",https://github.com/fullsend-ai/agents/pull/2566
+2026-12-27,fullsend,issue,opened_external,10751,csoceanu,"Harness dispatch fails after exhausting retries on transient raw GitHub 503s",https://github.com/fullsend-ai/fullsend/issues/10751
+2026-12-27,fullsend,issue,closed_via_pr_external,10383,jflowers,"ADR 0101: CLI release agreement with fullsend_ref is undefined for branch-pinned installs",https://github.com/fullsend-ai/fullsend/issues/10383
+2026-12-27,fullsend,pr,reviewed_external,10749,csoceanu,"fix(#10741)!: enforce allowed_targets for issues post-comment",https://github.com/fullsend-ai/fullsend/pull/10749
+2026-12-27,fullsend,pr,reviewed_external,10748,csoceanu,"fix(#10738): use canonical Jira key when moving relocated issues",https://github.com/fullsend-ai/fullsend/pull/10748
+2026-12-27,fullsend,pr,reviewed_external,10747,csoceanu,"fix(#10743): accept GitLab /-/work_items/ URLs in --from-url",https://github.com/fullsend-ai/fullsend/pull/10747
+2026-12-27,fullsend,pr,reviewed_external,10745,csoceanu,"fix(#10739): enforce allowed_targets.projects in issues link",https://github.com/fullsend-ai/fullsend/pull/10745
+2026-12-27,fullsend,pr,reviewed_external,10744,csoceanu,"fix(#10737): recognize shared org secrets for Vertex WIF and gateway",https://github.com/fullsend-ai/fullsend/pull/10744
+2026-12-27,fullsend,pr,reviewed_external,10742,csoceanu,"fix(#10736): enforce allowed_targets on issues move source",https://github.com/fullsend-ai/fullsend/pull/10742
+2026-12-27,fullsend,pr,reviewed_external,10728,Aliciapet11,"feat(repos): add one managed caller for preview, apply and drift",https://github.com/fullsend-ai/fullsend/pull/10728
+2026-12-27,fullsend,pr,reviewed_external,10728,Aliciapet11,"feat(repos): add one managed caller for preview, apply and drift",https://github.com/fullsend-ai/fullsend/pull/10728
+2026-12-27,fullsend,pr,reviewed_external,10718,Aliciapet11,"feat(repos): track installation drift in one GitHub issue",https://github.com/fullsend-ai/fullsend/pull/10718
+2026-12-27,fullsend,pr,reviewed_external,10709,csoceanu,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-27,fullsend,pr,reviewed_external,10709,csoceanu,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-27,fullsend,pr,reviewed_external,10709,csoceanu,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-27,fullsend,pr,reviewed_external,10709,csoceanu,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-27,fullsend,pr,reviewed_external,10709,csoceanu,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-27,fullsend,pr,reviewed_external,10694,Benkapner,"docs(adr): let labels set at issue creation start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10694
+2026-12-27,fullsend,pr,reviewed_external,10658,Aliciapet11,"docs(adr): define per-agent trigger modes",https://github.com/fullsend-ai/fullsend/pull/10658
+2026-12-27,fullsend,pr,reviewed_external,10576,Benkapner,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-27,fullsend,pr,reviewed_external,10576,Benkapner,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-27,fullsend,pr,reviewed_external,10576,csoceanu,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-27,strat-creator,pr,reviewed_external,173,guyoron1,"ci: harden the manual strat-creator eval trigger",https://github.com/fullsend-ai/strat-creator/pull/173
+2026-12-27,strat-creator,pr,reviewed_external,173,guyoron1,"ci: harden the manual strat-creator eval trigger",https://github.com/fullsend-ai/strat-creator/pull/173
+2026-12-27,epic-creator,pr,reviewed_external,198,Aliciapet11,"[RHAIFIRST-706] Match Jira approval labels case-insensitively",https://github.com/fullsend-ai/epic-creator/pull/198
+2026-12-27,agents,issue,opened_external,2568,csoceanu,"pr-review: invoke relevant repository review skills",https://github.com/fullsend-ai/agents/issues/2568
