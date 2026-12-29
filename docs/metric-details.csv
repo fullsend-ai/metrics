@@ -24150,3 +24150,48 @@ date,repo,type,event,number,title,url
 2026-12-27,agents,pr,opened,2569,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
 2026-12-27,agents,pr,closed,1406,"fix(#1405): post a visible comment on no-change re-triage",https://github.com/fullsend-ai/agents/pull/1406
 2026-12-27,agents,issue,opened,2568,"pr-review: invoke relevant repository review skills",https://github.com/fullsend-ai/agents/issues/2568
+2026-12-28,coverport,pr,opened,219,"chore(deps): bump golangci/golangci-lint-action from 9.3.0 to 10.0.0",https://github.com/fullsend-ai/coverport/pull/219
+2026-12-28,coverport,pr,opened,218,"chore(deps): bump codecov/codecov-action from 7.1.1 to 7.2.0 in the actions-minor-patch group",https://github.com/fullsend-ai/coverport/pull/218
+2026-12-28,fullsend,pr,opened,10770,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-28,fullsend,pr,opened,10768,"ci(e2e): skip live suites for unit tests and emulator files",https://github.com/fullsend-ai/fullsend/pull/10768
+2026-12-28,fullsend,pr,opened,10767,"ci(e2e): run the suite as two halves on STAGE",https://github.com/fullsend-ai/fullsend/pull/10767
+2026-12-28,fullsend,pr,opened,10766,"docs(#10380): add ADR 0115 to ignore repo-level foreign grants with installer",https://github.com/fullsend-ai/fullsend/pull/10766
+2026-12-28,fullsend,pr,opened,10764,"chore(cli): log why a sandbox cannot resolve the GitHub API",https://github.com/fullsend-ai/fullsend/pull/10764
+2026-12-28,fullsend,pr,opened,10763,"ci: redact all behaviour artifact secrets in one process per file",https://github.com/fullsend-ai/fullsend/pull/10763
+2026-12-28,fullsend,pr,opened,10762,"refactor(repos): prepare managed apply and manifest write-back",https://github.com/fullsend-ai/fullsend/pull/10762
+2026-12-28,fullsend,pr,opened,10761,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-28,fullsend,pr,opened,10760,"fix(harness): fetch only the overlay files a run uses",https://github.com/fullsend-ai/fullsend/pull/10760
+2026-12-28,fullsend,pr,opened,10759,"fix(action): keep sandboxes off the runner's egress proxy",https://github.com/fullsend-ai/fullsend/pull/10759
+2026-12-28,fullsend,pr,opened,10758,"feat(repos): check managed apply pushes before requesting write access",https://github.com/fullsend-ai/fullsend/pull/10758
+2026-12-28,fullsend,pr,opened,10757,"feat(#10706)!: bind mint installer role to its workflows and repository",https://github.com/fullsend-ai/fullsend/pull/10757
+2026-12-28,fullsend,pr,merged,10763,"ci: redact all behaviour artifact secrets in one process per file",https://github.com/fullsend-ai/fullsend/pull/10763
+2026-12-28,fullsend,pr,merged,10759,"fix(action): keep sandboxes off the runner's egress proxy",https://github.com/fullsend-ai/fullsend/pull/10759
+2026-12-28,fullsend,pr,merged,10757,"feat(#10706)!: bind mint installer role to its workflows and repository",https://github.com/fullsend-ai/fullsend/pull/10757
+2026-12-28,fullsend,pr,merged,10755,"fix(repos): protect the shared repos caller in GitHub CODEOWNERS",https://github.com/fullsend-ai/fullsend/pull/10755
+2026-12-28,fullsend,pr,merged,10748,"fix(#10738): use canonical Jira key when moving relocated issues",https://github.com/fullsend-ai/fullsend/pull/10748
+2026-12-28,fullsend,pr,merged,10745,"fix(#10739)!: enforce allowed_targets.projects in issues link",https://github.com/fullsend-ai/fullsend/pull/10745
+2026-12-28,fullsend,pr,merged,10742,"fix(#10736): enforce allowed_targets on issues move source",https://github.com/fullsend-ai/fullsend/pull/10742
+2026-12-28,fullsend,pr,merged,10718,"feat(repos): track installation drift in one GitHub issue",https://github.com/fullsend-ai/fullsend/pull/10718
+2026-12-28,fullsend,pr,merged,10695,"feat(#10260): warn on unexported .env.d drop-in assignments",https://github.com/fullsend-ai/fullsend/pull/10695
+2026-12-28,fullsend,pr,merged,10658,"docs(adr): define per-agent trigger modes",https://github.com/fullsend-ai/fullsend/pull/10658
+2026-12-28,fullsend,pr,closed,10768,"ci(e2e): skip live suites for unit tests and emulator files",https://github.com/fullsend-ai/fullsend/pull/10768
+2026-12-28,fullsend,pr,closed,9241,"ci(#9240): watch the GitHub changelog for Actions platform changes",https://github.com/fullsend-ai/fullsend/pull/9241
+2026-12-28,fullsend,pr,closed,9234,"fix(#9232): restore deleted GitLab poll and agent templates",https://github.com/fullsend-ai/fullsend/pull/9234
+2026-12-28,fullsend,pr,closed,9159,"fix(#9157): treat ""export -n NAME"" as un-exporting NAME",https://github.com/fullsend-ai/fullsend/pull/9159
+2026-12-28,fullsend,issue,opened,10769,"Add opt-in forge-qualified GitHub identities to fullsend inference provision",https://github.com/fullsend-ai/fullsend/issues/10769
+2026-12-28,fullsend,issue,opened,10765,"Behaviour artifact redaction misses Go-quoted secrets that contain control characters",https://github.com/fullsend-ai/fullsend/issues/10765
+2026-12-28,fullsend,issue,closed,10739,"issues link: enforce allowed_targets.projects on --from and --to",https://github.com/fullsend-ai/fullsend/issues/10739
+2026-12-28,fullsend,issue,closed,10738,"issues move: normalize relocated Jira source keys to avoid duplicate destination issues on retry",https://github.com/fullsend-ai/fullsend/issues/10738
+2026-12-28,fullsend,issue,closed,10736,"issues move: enforce allowed_targets on --source for GitHub and GitLab",https://github.com/fullsend-ai/fullsend/issues/10736
+2026-12-28,fullsend,issue,closed,10260,"envDataLoaderScript: warn when .env.d drop-in files define unexported variable assignments",https://github.com/fullsend-ai/fullsend/issues/10260
+2026-12-28,github-emulator,pr,opened,181,"fix(#180): look up the real raw host via the usable resolvers",https://github.com/fullsend-ai/github-emulator/pull/181
+2026-12-28,github-emulator,pr,opened,179,"fix(#178): forward dnsmasq to every usable resolver, not the proxy",https://github.com/fullsend-ai/github-emulator/pull/179
+2026-12-28,github-emulator,pr,merged,179,"fix(#178): forward dnsmasq to every usable resolver, not the proxy",https://github.com/fullsend-ai/github-emulator/pull/179
+2026-12-28,github-emulator,issue,opened,180,"ci-stack.sh: the real raw.githubusercontent.com address is still looked up through GitHub's egress-proxy resolver",https://github.com/fullsend-ai/github-emulator/issues/180
+2026-12-28,github-emulator,issue,opened,178,"ci-stack.sh: the upstream DNS resolver depends on the runner, and can be GitHub's egress proxy (127.0.0.100)",https://github.com/fullsend-ai/github-emulator/issues/178
+2026-12-28,github-emulator,issue,closed,178,"ci-stack.sh: the upstream DNS resolver depends on the runner, and can be GitHub's egress proxy (127.0.0.100)",https://github.com/fullsend-ai/github-emulator/issues/178
+2026-12-28,agents,pr,merged,2567,"fix(#2565): match retro repo paths case-insensitively",https://github.com/fullsend-ai/agents/pull/2567
+2026-12-28,agents,pr,closed,1373,"fix(#1371): honor repo lint tools in the fix-review skill",https://github.com/fullsend-ai/agents/pull/1373
+2026-12-28,agents,issue,closed,2565,"retro-inflight: compare GitHub and GitLab repository paths case-insensitively",https://github.com/fullsend-ai/agents/issues/2565
+2026-12-28,org,pr,opened,170,"feat: allow konflux-ci/konflux-ci to call the inference gateway",https://github.com/fullsend-ai/org/pull/170
+2026-12-28,org,pr,merged,170,"feat: allow konflux-ci/konflux-ci to call the inference gateway",https://github.com/fullsend-ai/org/pull/170

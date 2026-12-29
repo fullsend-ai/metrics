@@ -3182,3 +3182,14 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-25,fullsend,10734,fix(#10733): list GitLab MRs from unreadable forks,fix,core,10733,ggallen,https://github.com/fullsend-ai/fullsend/pull/10734
 2026-12-26,fullsend,10559,chore(deps): update experiments digest to b26ec70,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10559
 2026-12-27,fullsend,10709,docs(#10383): add ADR 0185 requiring a verified CLI for managed apply,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-28,fullsend,10763,ci: redact all behaviour artifact secrets in one process per file,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10763
+2026-12-28,fullsend,10759,fix(action): keep sandboxes off the runner's egress proxy,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/10759
+2026-12-28,fullsend,10757,feat(#10706)!: bind mint installer role to its workflows and repository,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10757
+2026-12-28,fullsend,10755,fix(repos): protect the shared repos caller in GitHub CODEOWNERS,fix,unlinked,,,https://github.com/fullsend-ai/fullsend/pull/10755
+2026-12-28,fullsend,10748,fix(#10738): use canonical Jira key when moving relocated issues,fix,external,10738,Benkapner,https://github.com/fullsend-ai/fullsend/pull/10748
+2026-12-28,fullsend,10745,fix(#10739)!: enforce allowed_targets.projects in issues link,fix,external,10739,Benkapner,https://github.com/fullsend-ai/fullsend/pull/10745
+2026-12-28,fullsend,10742,fix(#10736): enforce allowed_targets on issues move source,fix,external,10736,Benkapner,https://github.com/fullsend-ai/fullsend/pull/10742
+2026-12-28,fullsend,10718,feat(repos): track installation drift in one GitHub issue,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10718
+2026-12-28,fullsend,10695,feat(#10260): warn on unexported .env.d drop-in assignments,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10695
+2026-12-28,fullsend,10658,docs(adr): define per-agent trigger modes,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10658
+2026-12-28,agents,2567,fix(#2565): match retro repo paths case-insensitively,fix,external,2565,Benkapner,https://github.com/fullsend-ai/agents/pull/2567
