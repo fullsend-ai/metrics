@@ -3193,3 +3193,17 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-28,fullsend,10695,feat(#10260): warn on unexported .env.d drop-in assignments,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10695
 2026-12-28,fullsend,10658,docs(adr): define per-agent trigger modes,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10658
 2026-12-28,agents,2567,fix(#2565): match retro repo paths case-insensitively,fix,external,2565,Benkapner,https://github.com/fullsend-ai/agents/pull/2567
+2026-12-29,fullsend,10797,ci(#10445): promote STAGE-tested mint to production,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10797
+2026-12-29,fullsend,10779,ci(emulator): move the emulator pin to 2026.12.29,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10779
+2026-12-29,fullsend,10773,fix(#10772): serialize jsonschema installs between jobs on one machine,fix,external,10772,gklein,https://github.com/fullsend-ai/fullsend/pull/10773
+2026-12-29,fullsend,10758,feat(repos): check managed apply pushes before requesting write access,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10758
+2026-12-29,fullsend,10752,fix(#10751): widen default fetch retry window for transient errors,fix,external,10751,csoceanu,https://github.com/fullsend-ai/fullsend/pull/10752
+2026-12-29,fullsend,10749,fix(#10741)!: enforce allowed_targets for issues post-comment,fix,external,10741,Benkapner,https://github.com/fullsend-ai/fullsend/pull/10749
+2026-12-29,fullsend,10747,fix(#10743): accept GitLab /-/work_items/ URLs in --from-url,fix,external,10743,Benkapner,https://github.com/fullsend-ai/fullsend/pull/10747
+2026-12-29,fullsend,10746,fix(#10740)!: enforce allowed_targets in issues transition,fix,external,10740,Benkapner,https://github.com/fullsend-ai/fullsend/pull/10746
+2026-12-29,fullsend,10744,fix(#10737): recognize shared org secrets for Vertex WIF and gateway,fix,external,10737,Benkapner,https://github.com/fullsend-ai/fullsend/pull/10744
+2026-12-29,fullsend,10728,"feat(repos): add one managed caller for preview, apply and drift",feat,,,,https://github.com/fullsend-ai/fullsend/pull/10728
+2026-12-29,fullsend,10696,"feat(#10534): accept a tag or branch in agent update, add --all",feat,,,,https://github.com/fullsend-ai/fullsend/pull/10696
+2026-12-29,fullsend,10666,ci(e2e): rebalance the emulator behaviour shards on measured time,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10666
+2026-12-29,fullsend,10522,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",fix,core,10507,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-29,agents,2566,fix(#2564): accept GitLab /-/work_items/ issue URLs,fix,external,2564,Benkapner,https://github.com/fullsend-ai/agents/pull/2566

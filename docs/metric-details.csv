@@ -24195,3 +24195,73 @@ date,repo,type,event,number,title,url
 2026-12-28,agents,issue,closed,2565,"retro-inflight: compare GitHub and GitLab repository paths case-insensitively",https://github.com/fullsend-ai/agents/issues/2565
 2026-12-28,org,pr,opened,170,"feat: allow konflux-ci/konflux-ci to call the inference gateway",https://github.com/fullsend-ai/org/pull/170
 2026-12-28,org,pr,merged,170,"feat: allow konflux-ci/konflux-ci to call the inference gateway",https://github.com/fullsend-ai/org/pull/170
+2026-12-29,fullsend,pr,opened,10803,"feat(#10798): add --waf/--no-waf Free-plan WAF controls to CF mint deploy",https://github.com/fullsend-ai/fullsend/pull/10803
+2026-12-29,fullsend,pr,opened,10797,"ci(#10445): promote STAGE-tested mint to production",https://github.com/fullsend-ai/fullsend/pull/10797
+2026-12-29,fullsend,pr,opened,10796,"fix(#10795): mark a Claude stream with model work after its last result partial",https://github.com/fullsend-ai/fullsend/pull/10796
+2026-12-29,fullsend,pr,opened,10793,"ci(#10788): wait for the trace tunnel hostname to resolve",https://github.com/fullsend-ai/fullsend/pull/10793
+2026-12-29,fullsend,pr,opened,10792,"ci(#10784): retry transient Forgejo image pulls",https://github.com/fullsend-ai/fullsend/pull/10792
+2026-12-29,fullsend,pr,opened,10791,"test(#10787): keep playback entries stable across repeated review runs",https://github.com/fullsend-ai/fullsend/pull/10791
+2026-12-29,fullsend,pr,opened,10790,"test(#10785): widen OpenCode native hook probe deadlines",https://github.com/fullsend-ai/fullsend/pull/10790
+2026-12-29,fullsend,pr,opened,10789,"fix(#10786): settle empty-matrix wait on stale in_progress job status",https://github.com/fullsend-ai/fullsend/pull/10789
+2026-12-29,fullsend,pr,opened,10782,"ci(e2e): keep each feature file on one emulator shard",https://github.com/fullsend-ai/fullsend/pull/10782
+2026-12-29,fullsend,pr,opened,10781,"ci(e2e): build the vendored runner once before the live suite",https://github.com/fullsend-ai/fullsend/pull/10781
+2026-12-29,fullsend,pr,opened,10780,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-29,fullsend,pr,opened,10779,"ci(emulator): move the emulator pin to 2026.12.29",https://github.com/fullsend-ai/fullsend/pull/10779
+2026-12-29,fullsend,pr,opened,10778,"ci: list the script tests outside the Makefile",https://github.com/fullsend-ai/fullsend/pull/10778
+2026-12-29,fullsend,pr,opened,10777,"ci(e2e): compare the behaviour selection with each live run",https://github.com/fullsend-ai/fullsend/pull/10777
+2026-12-29,fullsend,pr,opened,10776,"test(e2e): restart an exited Vault tunnel and log fork refusals",https://github.com/fullsend-ai/fullsend/pull/10776
+2026-12-29,fullsend,pr,opened,10775,"test(sandbox): keep Git maintenance out of the test repositories",https://github.com/fullsend-ai/fullsend/pull/10775
+2026-12-29,fullsend,pr,opened,10774,"ci(#10765): redact Go-quoted secrets with control characters",https://github.com/fullsend-ai/fullsend/pull/10774
+2026-12-29,fullsend,pr,opened,10773,"fix(#10772): serialize jsonschema installs between jobs on one machine",https://github.com/fullsend-ai/fullsend/pull/10773
+2026-12-29,fullsend,pr,opened,10771,"test(e2e): label GitHub timeouts during setup as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10771
+2026-12-29,fullsend,pr,merged,10797,"ci(#10445): promote STAGE-tested mint to production",https://github.com/fullsend-ai/fullsend/pull/10797
+2026-12-29,fullsend,pr,merged,10779,"ci(emulator): move the emulator pin to 2026.12.29",https://github.com/fullsend-ai/fullsend/pull/10779
+2026-12-29,fullsend,pr,merged,10773,"fix(#10772): serialize jsonschema installs between jobs on one machine",https://github.com/fullsend-ai/fullsend/pull/10773
+2026-12-29,fullsend,pr,merged,10758,"feat(repos): check managed apply pushes before requesting write access",https://github.com/fullsend-ai/fullsend/pull/10758
+2026-12-29,fullsend,pr,merged,10752,"fix(#10751): widen default fetch retry window for transient errors",https://github.com/fullsend-ai/fullsend/pull/10752
+2026-12-29,fullsend,pr,merged,10749,"fix(#10741)!: enforce allowed_targets for issues post-comment",https://github.com/fullsend-ai/fullsend/pull/10749
+2026-12-29,fullsend,pr,merged,10747,"fix(#10743): accept GitLab /-/work_items/ URLs in --from-url",https://github.com/fullsend-ai/fullsend/pull/10747
+2026-12-29,fullsend,pr,merged,10746,"fix(#10740)!: enforce allowed_targets in issues transition",https://github.com/fullsend-ai/fullsend/pull/10746
+2026-12-29,fullsend,pr,merged,10744,"fix(#10737): recognize shared org secrets for Vertex WIF and gateway",https://github.com/fullsend-ai/fullsend/pull/10744
+2026-12-29,fullsend,pr,merged,10728,"feat(repos): add one managed caller for preview, apply and drift",https://github.com/fullsend-ai/fullsend/pull/10728
+2026-12-29,fullsend,pr,merged,10696,"feat(#10534): accept a tag or branch in agent update, add --all",https://github.com/fullsend-ai/fullsend/pull/10696
+2026-12-29,fullsend,pr,merged,10666,"ci(e2e): rebalance the emulator behaviour shards on measured time",https://github.com/fullsend-ai/fullsend/pull/10666
+2026-12-29,fullsend,pr,merged,10522,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-29,fullsend,pr,closed,10766,"docs(#10380): add ADR 0115 to ignore repo-level foreign grants with installer",https://github.com/fullsend-ai/fullsend/pull/10766
+2026-12-29,fullsend,pr,closed,10756,"ci(e2e): let a feature folder list the paths it covers",https://github.com/fullsend-ai/fullsend/pull/10756
+2026-12-29,fullsend,pr,closed,10653,"ci(#10650): use mint token for Worker deploy",https://github.com/fullsend-ai/fullsend/pull/10653
+2026-12-29,fullsend,issue,opened,10802,"Make WAF enabled by default in mint deployments",https://github.com/fullsend-ai/fullsend/issues/10802
+2026-12-29,fullsend,issue,opened,10801,"Manually deploy the PROD mint with WAF after pre-prod validation",https://github.com/fullsend-ai/fullsend/issues/10801
+2026-12-29,fullsend,issue,opened,10800,"Validate the WAF-enabled pre-prod mint deployment",https://github.com/fullsend-ai/fullsend/issues/10800
+2026-12-29,fullsend,issue,opened,10799,"Add an explicit WAF toggle to the mint deployment workflow",https://github.com/fullsend-ai/fullsend/issues/10799
+2026-12-29,fullsend,issue,opened,10798,"Add idempotent Free-plan WAF controls to CF mint deploy",https://github.com/fullsend-ai/fullsend/issues/10798
+2026-12-29,fullsend,issue,opened,10795,"telemetry: a Claude session cancelled after it resumes still reads as reported",https://github.com/fullsend-ai/fullsend/issues/10795
+2026-12-29,fullsend,issue,opened,10794,"telemetry: a $0-priced model on pi or OpenCode reads as not_reported",https://github.com/fullsend-ai/fullsend/issues/10794
+2026-12-29,fullsend,issue,opened,10788,"behaviour: the Vault trace scenario fails when the trace collector's quick-tunnel hostname does not resolve",https://github.com/fullsend-ai/fullsend/issues/10788
+2026-12-29,fullsend,issue,opened,10787,"playback: an extra review run uses up a playlist entry, and the final review fails with ""tracking comment returned invalid position""",https://github.com/fullsend-ai/fullsend/issues/10787
+2026-12-29,fullsend,issue,opened,10786,"behaviour: the empty-matrix wait times out when GitHub lists a finished dispatch job as in_progress",https://github.com/fullsend-ai/fullsend/issues/10786
+2026-12-29,fullsend,issue,opened,10785,"TestOpenCodeNativeHooks: scenarios sometimes exceed their 6-second deadline on CI runners",https://github.com/fullsend-ai/fullsend/issues/10785
+2026-12-29,fullsend,issue,opened,10784,"forgejo-behaviour: the job fails when codeberg.org is slow or returns 503 during the image pull",https://github.com/fullsend-ai/fullsend/issues/10784
+2026-12-29,fullsend,issue,opened,10783,"Harness dispatch: an agent whose harness fails to load is dropped from a green run, with no notice on the issue or PR",https://github.com/fullsend-ai/fullsend/issues/10783
+2026-12-29,fullsend,issue,opened,10772,"behaviour-github-emulator: ""Install validation dependencies"" intermittently fails when two jobs install jsonschema at once",https://github.com/fullsend-ai/fullsend/issues/10772
+2026-12-29,fullsend,issue,closed,10772,"behaviour-github-emulator: ""Install validation dependencies"" intermittently fails when two jobs install jsonschema at once",https://github.com/fullsend-ai/fullsend/issues/10772
+2026-12-29,fullsend,issue,closed,10751,"Harness dispatch fails after exhausting retries on transient raw GitHub 503s",https://github.com/fullsend-ai/fullsend/issues/10751
+2026-12-29,fullsend,issue,closed,10743,"issues --from-url: accept GitLab /-/work_items/ URLs",https://github.com/fullsend-ai/fullsend/issues/10743
+2026-12-29,fullsend,issue,closed,10741,"issues post-comment: enforce allowed_targets across GitHub, GitLab, and Jira",https://github.com/fullsend-ai/fullsend/issues/10741
+2026-12-29,fullsend,issue,closed,10740,"issues transition: enforce allowed_targets on GitHub/GitLab and verify canonical Jira project",https://github.com/fullsend-ai/fullsend/issues/10740
+2026-12-29,fullsend,issue,closed,10737,"repos: recognize shared GitHub organization secrets for Vertex WIF and inference gateway",https://github.com/fullsend-ai/fullsend/issues/10737
+2026-12-29,fullsend,issue,closed,10534,"agent update: accept a tag, and update every agent in one run",https://github.com/fullsend-ai/fullsend/issues/10534
+2026-12-29,fullsend,issue,closed,10507,"Redact Claude, pi and OpenCode transcripts when they are downloaded",https://github.com/fullsend-ai/fullsend/issues/10507
+2026-12-29,fullsend,issue,closed,10445,"Enable automatic PROD promotion after the manual cutover",https://github.com/fullsend-ai/fullsend/issues/10445
+2026-12-29,fullsend,issue,closed,7203,"Deploy PROD mint to pre-prod after STAGE E2E; allow manual production dispatch",https://github.com/fullsend-ai/fullsend/issues/7203
+2026-12-29,fullsend,issue,closed,7202,"Perform the first PROD mint cutover through manual GitHub Actions dispatch",https://github.com/fullsend-ai/fullsend/issues/7202
+2026-12-29,github-emulator,pr,merged,181,"fix(#180): look up the real raw host via the usable resolvers",https://github.com/fullsend-ai/github-emulator/pull/181
+2026-12-29,github-emulator,issue,opened,182,"CI: smoke jobs that bind `0.0.0.0:443` fail at random on runners with GitHub's egress proxy",https://github.com/fullsend-ai/github-emulator/issues/182
+2026-12-29,github-emulator,issue,closed,180,"ci-stack.sh: the real raw.githubusercontent.com address is still looked up through GitHub's egress-proxy resolver",https://github.com/fullsend-ai/github-emulator/issues/180
+2026-12-29,epic-creator,pr,merged,194,"Fetch Jira attachments with redirect=false",https://github.com/fullsend-ai/epic-creator/pull/194
+2026-12-29,agents,pr,merged,2566,"fix(#2564): accept GitLab /-/work_items/ issue URLs",https://github.com/fullsend-ai/agents/pull/2566
+2026-12-29,agents,pr,closed,1342,"feat(#1341): check existing practice before proposing governance rules",https://github.com/fullsend-ai/agents/pull/1342
+2026-12-29,org,pr,opened,172,"chore(#144): grant mfrancisc write access",https://github.com/fullsend-ai/org/pull/172
+2026-12-29,org,pr,merged,172,"chore(#144): grant mfrancisc write access",https://github.com/fullsend-ai/org/pull/172
+2026-12-29,org,issue,opened,171,"Write request: nellyc",https://github.com/fullsend-ai/org/issues/171
+2026-12-29,org,issue,closed,144,"Write request: mfrancisc",https://github.com/fullsend-ai/org/issues/144

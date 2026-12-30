@@ -8880,3 +8880,65 @@ date,repo,type,event,number,actor,title,url
 2026-12-28,agents,pr,reviewed_external,2567,Aliciapet11,"fix(#2565): match retro repo paths case-insensitively",https://github.com/fullsend-ai/agents/pull/2567
 2026-12-28,agents,pr,reviewed_external,2566,Aliciapet11,"fix(#2564): accept GitLab /-/work_items/ issue URLs",https://github.com/fullsend-ai/agents/pull/2566
 2026-12-28,agents,pr,reviewed_external,2566,Benkapner,"fix(#2564): accept GitLab /-/work_items/ issue URLs",https://github.com/fullsend-ai/agents/pull/2566
+2026-12-29,fullsend,issue,opened_external,10795,AshwinUgale,"telemetry: a Claude session cancelled after it resumes still reads as reported",https://github.com/fullsend-ai/fullsend/issues/10795
+2026-12-29,fullsend,issue,opened_external,10794,AshwinUgale,"telemetry: a $0-priced model on pi or OpenCode reads as not_reported",https://github.com/fullsend-ai/fullsend/issues/10794
+2026-12-29,fullsend,issue,opened_external,10788,gklein,"behaviour: the Vault trace scenario fails when the trace collector's quick-tunnel hostname does not resolve",https://github.com/fullsend-ai/fullsend/issues/10788
+2026-12-29,fullsend,issue,opened_external,10787,gklein,"playback: an extra review run uses up a playlist entry, and the final review fails with ""tracking comment returned invalid position""",https://github.com/fullsend-ai/fullsend/issues/10787
+2026-12-29,fullsend,issue,opened_external,10786,gklein,"behaviour: the empty-matrix wait times out when GitHub lists a finished dispatch job as in_progress",https://github.com/fullsend-ai/fullsend/issues/10786
+2026-12-29,fullsend,issue,opened_external,10785,gklein,"TestOpenCodeNativeHooks: scenarios sometimes exceed their 6-second deadline on CI runners",https://github.com/fullsend-ai/fullsend/issues/10785
+2026-12-29,fullsend,issue,opened_external,10784,gklein,"forgejo-behaviour: the job fails when codeberg.org is slow or returns 503 during the image pull",https://github.com/fullsend-ai/fullsend/issues/10784
+2026-12-29,fullsend,issue,opened_external,10783,gklein,"Harness dispatch: an agent whose harness fails to load is dropped from a green run, with no notice on the issue or PR",https://github.com/fullsend-ai/fullsend/issues/10783
+2026-12-29,fullsend,issue,opened_external,10772,gklein,"behaviour-github-emulator: ""Install validation dependencies"" intermittently fails when two jobs install jsonschema at once",https://github.com/fullsend-ai/fullsend/issues/10772
+2026-12-29,fullsend,issue,closed_via_pr_external,10772,gklein,"behaviour-github-emulator: ""Install validation dependencies"" intermittently fails when two jobs install jsonschema at once",https://github.com/fullsend-ai/fullsend/issues/10772
+2026-12-29,fullsend,issue,closed_via_pr_external,10751,csoceanu,"Harness dispatch fails after exhausting retries on transient raw GitHub 503s",https://github.com/fullsend-ai/fullsend/issues/10751
+2026-12-29,fullsend,issue,closed_via_pr_external,10743,Benkapner,"issues --from-url: accept GitLab /-/work_items/ URLs",https://github.com/fullsend-ai/fullsend/issues/10743
+2026-12-29,fullsend,issue,closed_via_pr_external,10741,Benkapner,"issues post-comment: enforce allowed_targets across GitHub, GitLab, and Jira",https://github.com/fullsend-ai/fullsend/issues/10741
+2026-12-29,fullsend,issue,closed_via_pr_external,10740,Benkapner,"issues transition: enforce allowed_targets on GitHub/GitLab and verify canonical Jira project",https://github.com/fullsend-ai/fullsend/issues/10740
+2026-12-29,fullsend,issue,closed_via_pr_external,10737,Benkapner,"repos: recognize shared GitHub organization secrets for Vertex WIF and inference gateway",https://github.com/fullsend-ai/fullsend/issues/10737
+2026-12-29,fullsend,issue,closed_via_pr_external,10534,Benkapner,"agent update: accept a tag, and update every agent in one run",https://github.com/fullsend-ai/fullsend/issues/10534
+2026-12-29,fullsend,pr,opened_core,10797,ifireball,"ci(#10445): promote STAGE-tested mint to production",https://github.com/fullsend-ai/fullsend/pull/10797
+2026-12-29,fullsend,pr,reviewed_external,10797,csoceanu,"ci(#10445): promote STAGE-tested mint to production",https://github.com/fullsend-ai/fullsend/pull/10797
+2026-12-29,fullsend,pr,reviewed_external,10780,Benkapner,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-29,fullsend,pr,reviewed_external,10780,csoceanu,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-29,fullsend,pr,reviewed_external,10779,Benkapner,"ci(emulator): move the emulator pin to 2026.12.29",https://github.com/fullsend-ai/fullsend/pull/10779
+2026-12-29,fullsend,pr,reviewed_external,10773,gklein,"fix(#10772): serialize jsonschema installs between jobs on one machine",https://github.com/fullsend-ai/fullsend/pull/10773
+2026-12-29,fullsend,pr,reviewed_external,10771,gklein,"test(e2e): label GitHub timeouts during setup as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10771
+2026-12-29,fullsend,pr,reviewed_external,10771,gklein,"test(e2e): label GitHub timeouts during setup as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10771
+2026-12-29,fullsend,pr,reviewed_external,10770,fege,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-29,fullsend,pr,reviewed_external,10770,fege,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-29,fullsend,pr,reviewed_external,10770,fege,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-29,fullsend,pr,reviewed_external,10770,fege,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-29,fullsend,pr,reviewed_external,10770,fege,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-29,fullsend,pr,reviewed_external,10770,fege,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-29,fullsend,pr,reviewed_external,10766,Benkapner,"docs(#10380): add ADR 0115 to ignore repo-level foreign grants with installer",https://github.com/fullsend-ai/fullsend/pull/10766
+2026-12-29,fullsend,pr,reviewed_external,10761,csoceanu,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-29,fullsend,pr,reviewed_external,10761,csoceanu,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-29,fullsend,pr,reviewed_external,10761,csoceanu,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-29,fullsend,pr,reviewed_external,10761,csoceanu,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-29,fullsend,pr,reviewed_external,10760,gklein,"fix(harness): fetch only the overlay files a run uses",https://github.com/fullsend-ai/fullsend/pull/10760
+2026-12-29,fullsend,pr,reviewed_external,10760,gklein,"fix(harness): fetch only the overlay files a run uses",https://github.com/fullsend-ai/fullsend/pull/10760
+2026-12-29,fullsend,pr,reviewed_external,10758,csoceanu,"feat(repos): check managed apply pushes before requesting write access",https://github.com/fullsend-ai/fullsend/pull/10758
+2026-12-29,fullsend,pr,reviewed_external,10758,csoceanu,"feat(repos): check managed apply pushes before requesting write access",https://github.com/fullsend-ai/fullsend/pull/10758
+2026-12-29,fullsend,pr,reviewed_external,10758,csoceanu,"feat(repos): check managed apply pushes before requesting write access",https://github.com/fullsend-ai/fullsend/pull/10758
+2026-12-29,fullsend,pr,reviewed_external,10758,csoceanu,"feat(repos): check managed apply pushes before requesting write access",https://github.com/fullsend-ai/fullsend/pull/10758
+2026-12-29,fullsend,pr,reviewed_external,10758,csoceanu,"feat(repos): check managed apply pushes before requesting write access",https://github.com/fullsend-ai/fullsend/pull/10758
+2026-12-29,fullsend,pr,reviewed_external,10752,gklein,"fix(#10751): widen default fetch retry window for transient errors",https://github.com/fullsend-ai/fullsend/pull/10752
+2026-12-29,fullsend,pr,reviewed_external,10752,gklein,"fix(#10751): widen default fetch retry window for transient errors",https://github.com/fullsend-ai/fullsend/pull/10752
+2026-12-29,fullsend,pr,reviewed_external,10752,gklein,"fix(#10751): widen default fetch retry window for transient errors",https://github.com/fullsend-ai/fullsend/pull/10752
+2026-12-29,fullsend,pr,reviewed_external,10749,Benkapner,"fix(#10741)!: enforce allowed_targets for issues post-comment",https://github.com/fullsend-ai/fullsend/pull/10749
+2026-12-29,fullsend,pr,reviewed_external,10749,Benkapner,"fix(#10741)!: enforce allowed_targets for issues post-comment",https://github.com/fullsend-ai/fullsend/pull/10749
+2026-12-29,fullsend,pr,reviewed_external,10746,Aliciapet11,"fix(#10740)!: enforce allowed_targets in issues transition",https://github.com/fullsend-ai/fullsend/pull/10746
+2026-12-29,fullsend,pr,reviewed_external,10726,gklein,"ci(e2e): start slow features first and batch harness commits",https://github.com/fullsend-ai/fullsend/pull/10726
+2026-12-29,fullsend,pr,reviewed_external,10726,gklein,"ci(e2e): start slow features first and batch harness commits",https://github.com/fullsend-ai/fullsend/pull/10726
+2026-12-29,fullsend,pr,reviewed_external,10666,gklein,"ci(e2e): rebalance the emulator behaviour shards on measured time",https://github.com/fullsend-ai/fullsend/pull/10666
+2026-12-29,fullsend,pr,reviewed_external,9567,jflowers,"feat(#7414): pass codex tool call ids, arguments and results through",https://github.com/fullsend-ai/fullsend/pull/9567
+2026-12-29,fullsend,pr,reviewed_external,9567,jflowers,"feat(#7414): pass codex tool call ids, arguments and results through",https://github.com/fullsend-ai/fullsend/pull/9567
+2026-12-29,fullsend,pr,reviewed_external,9567,jflowers,"feat(#7414): pass codex tool call ids, arguments and results through",https://github.com/fullsend-ai/fullsend/pull/9567
+2026-12-29,github-emulator,issue,opened_external,182,gklein,"CI: smoke jobs that bind `0.0.0.0:443` fail at random on runners with GitHub's egress proxy",https://github.com/fullsend-ai/github-emulator/issues/182
+2026-12-29,github-emulator,issue,closed_via_pr_external,180,gklein,"ci-stack.sh: the real raw.githubusercontent.com address is still looked up through GitHub's egress-proxy resolver",https://github.com/fullsend-ai/github-emulator/issues/180
+2026-12-29,agents,pr,reviewed_external,2569,gklein,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-29,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-29,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-29,org,issue,opened_external,171,nellyc,"Write request: nellyc",https://github.com/fullsend-ai/org/issues/171
+2026-12-29,org,issue,closed_via_pr_external,144,mfrancisc,"Write request: mfrancisc",https://github.com/fullsend-ai/org/issues/144
+2026-12-29,org,pr,reviewed_external,172,csoceanu,"chore(#144): grant mfrancisc write access",https://github.com/fullsend-ai/org/pull/172
