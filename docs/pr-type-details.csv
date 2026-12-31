@@ -3207,3 +3207,15 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-29,fullsend,10666,ci(e2e): rebalance the emulator behaviour shards on measured time,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10666
 2026-12-29,fullsend,10522,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",fix,core,10507,waynesun09,https://github.com/fullsend-ai/fullsend/pull/10522
 2026-12-29,agents,2566,fix(#2564): accept GitLab /-/work_items/ issue URLs,fix,external,2564,Benkapner,https://github.com/fullsend-ai/agents/pull/2566
+2026-12-30,fullsend,10803,feat(#10798): add --waf/--no-waf Free-plan WAF controls to CF mint deploy,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10803
+2026-12-30,fullsend,10793,ci(#10788): wait for the trace tunnel hostname to resolve,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10793
+2026-12-30,fullsend,10780,refactor(#10708): prepare the GitHub bootstrap manifest and caller,other,,,,https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-30,fullsend,10770,feat(#10769): add opt-in forge-qualified identity to inference provision,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-30,fullsend,10762,refactor(repos): prepare managed apply and manifest write-back,other,,,,https://github.com/fullsend-ai/fullsend/pull/10762
+2026-12-30,fullsend,10761,feat(dispatch): honor per-agent trigger modes on GitHub,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-30,fullsend,10750,chore(deps): update actions/create-github-app-token digest to acaece7,chore,,,,https://github.com/fullsend-ai/fullsend/pull/10750
+2026-12-30,fullsend,10727,fix(actions): stop retrying the expected 404 when resolving a commit,fix,external,10729,guyoron1,https://github.com/fullsend-ai/fullsend/pull/10727
+2026-12-30,fullsend,10694,docs(adr): let labels set at issue creation start agents on Jira,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10694
+2026-12-30,fullsend,10657,fix(#9368): name read:jira-user when the OAuth preflight is refused,fix,bot,9368,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10657
+2026-12-30,fullsend,10576,feat(repos): write code owners entries and check the ruleset for privileged apply,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-30,fullsend,9912,chore(deps): update dependency ty to v0.0.115,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9912

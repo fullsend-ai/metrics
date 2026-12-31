@@ -24265,3 +24265,56 @@ date,repo,type,event,number,title,url
 2026-12-29,org,pr,merged,172,"chore(#144): grant mfrancisc write access",https://github.com/fullsend-ai/org/pull/172
 2026-12-29,org,issue,opened,171,"Write request: nellyc",https://github.com/fullsend-ai/org/issues/171
 2026-12-29,org,issue,closed,144,"Write request: mfrancisc",https://github.com/fullsend-ai/org/issues/144
+2026-12-30,fullsend,pr,opened,10830,"ci(#10799): add a WAF toggle to manual mint deployments",https://github.com/fullsend-ai/fullsend/pull/10830
+2026-12-30,fullsend,pr,opened,10829,"fix(#8402): keep /fs-triage on issues only",https://github.com/fullsend-ai/fullsend/pull/10829
+2026-12-30,fullsend,pr,opened,10828,"fix(#9667): fetch the full fix instruction",https://github.com/fullsend-ai/fullsend/pull/10828
+2026-12-30,fullsend,pr,opened,10827,"ci(#10825): retry the emulator supervisor image pull with backoff",https://github.com/fullsend-ai/fullsend/pull/10827
+2026-12-30,fullsend,pr,opened,10826,"fix(#10815): give each GitHub LiveClient its own http.Transport",https://github.com/fullsend-ai/fullsend/pull/10826
+2026-12-30,fullsend,pr,opened,10823,"ci(#10817): wait out GitHub visibility delay for a just-opened PR",https://github.com/fullsend-ai/fullsend/pull/10823
+2026-12-30,fullsend,pr,opened,10822,"fix(#10813): classify unverifiable lease ownership by its cause",https://github.com/fullsend-ai/fullsend/pull/10822
+2026-12-30,fullsend,pr,opened,10821,"fix(#10818): resolve 422 sha-not-supplied after own earlier write",https://github.com/fullsend-ai/fullsend/pull/10821
+2026-12-30,fullsend,pr,opened,10820,"ci(#10814): label a refused cloudflared image pull as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10820
+2026-12-30,fullsend,pr,opened,10812,"fix(#8983): trim fs-fix-stop command whitespace",https://github.com/fullsend-ai/fullsend/pull/10812
+2026-12-30,fullsend,pr,opened,10810,"fix(fix)!: require signed Jira origin for fix access",https://github.com/fullsend-ai/fullsend/pull/10810
+2026-12-30,fullsend,pr,opened,10809,"refactor(repos): require manifest protection for managed apply",https://github.com/fullsend-ai/fullsend/pull/10809
+2026-12-30,fullsend,pr,opened,10807,"fix(#10705): mask sensitive-key values on oversize transcript lines",https://github.com/fullsend-ai/fullsend/pull/10807
+2026-12-30,fullsend,pr,opened,10806,"fix(#10725): close :: marker gap in transcript report lines",https://github.com/fullsend-ai/fullsend/pull/10806
+2026-12-30,fullsend,pr,opened,10805,"ci(#10334): limit the DNS retry to the run that failed",https://github.com/fullsend-ai/fullsend/pull/10805
+2026-12-30,fullsend,pr,opened,10804,"docs: add ADR 0186 to assign shared Jira work through labels",https://github.com/fullsend-ai/fullsend/pull/10804
+2026-12-30,fullsend,pr,merged,10803,"feat(#10798): add --waf/--no-waf Free-plan WAF controls to CF mint deploy",https://github.com/fullsend-ai/fullsend/pull/10803
+2026-12-30,fullsend,pr,merged,10793,"ci(#10788): wait for the trace tunnel hostname to resolve",https://github.com/fullsend-ai/fullsend/pull/10793
+2026-12-30,fullsend,pr,merged,10780,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-30,fullsend,pr,merged,10770,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-30,fullsend,pr,merged,10762,"refactor(repos): prepare managed apply and manifest write-back",https://github.com/fullsend-ai/fullsend/pull/10762
+2026-12-30,fullsend,pr,merged,10761,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-30,fullsend,pr,merged,10750,"chore(deps): update actions/create-github-app-token digest to acaece7",https://github.com/fullsend-ai/fullsend/pull/10750
+2026-12-30,fullsend,pr,merged,10727,"fix(actions): stop retrying the expected 404 when resolving a commit",https://github.com/fullsend-ai/fullsend/pull/10727
+2026-12-30,fullsend,pr,merged,10694,"docs(adr): let labels set at issue creation start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10694
+2026-12-30,fullsend,pr,merged,10657,"fix(#9368): name read:jira-user when the OAuth preflight is refused",https://github.com/fullsend-ai/fullsend/pull/10657
+2026-12-30,fullsend,pr,merged,10576,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-30,fullsend,pr,merged,9912,"chore(deps): update dependency ty to v0.0.115",https://github.com/fullsend-ai/fullsend/pull/9912
+2026-12-30,fullsend,issue,opened,10825,"behaviour-github-emulator: a brief DNS failure pulling the supervisor image from ghcr.io fails the whole shard",https://github.com/fullsend-ai/fullsend/issues/10825
+2026-12-30,fullsend,issue,opened,10824,"behaviour: the named Vault tunnel waits the full 2 minutes after cloudflared has already exited",https://github.com/fullsend-ai/fullsend/issues/10824
+2026-12-30,fullsend,issue,opened,10819,"behaviour: harness-failure errors don't name the failed downstream step, and debug artifacts expire after 5 days",https://github.com/fullsend-ai/fullsend/issues/10819
+2026-12-30,fullsend,issue,opened,10818,"forge/github: CreateOrUpdateFileOnBranch can fail with 422 ""sha wasn't supplied"" after its own earlier write landed",https://github.com/fullsend-ai/fullsend/issues/10818
+2026-12-30,fullsend,issue,opened,10817,"behaviour: steps on a just-opened PR fail on GitHub visibility delay (label 422, head-SHA 404)",https://github.com/fullsend-ai/fullsend/issues/10817
+2026-12-30,fullsend,issue,opened,10816,"reusable-dispatch: first-line comment parsing can exit 141 (SIGPIPE) on multiline comments",https://github.com/fullsend-ai/fullsend/issues/10816
+2026-12-30,fullsend,issue,opened,10815,"jiradispatch: TestGitHubDispatcher_RateLimit flakes because parallel subtests share http.DefaultTransport",https://github.com/fullsend-ai/fullsend/issues/10815
+2026-12-30,fullsend,issue,opened,10814,"behaviour: a failed cloudflared image pull for the OpenBao tunnel is labelled scenario",https://github.com/fullsend-ai/fullsend/issues/10814
+2026-12-30,fullsend,issue,opened,10813,"behaviour: a GitHub 5xx during the lease ownership check is labelled scenario and skips the infrastructure retry",https://github.com/fullsend-ai/fullsend/issues/10813
+2026-12-30,fullsend,issue,opened,10811,"Sonnet model version mismatch on Vertex causes cascading review timeout and double cost",https://github.com/fullsend-ai/fullsend/issues/10811
+2026-12-30,fullsend,issue,opened,10808,"jirapoll: coordinate repositories that share one Jira project",https://github.com/fullsend-ai/fullsend/issues/10808
+2026-12-30,fullsend,issue,closed,10798,"Add idempotent Free-plan WAF controls to CF mint deploy",https://github.com/fullsend-ai/fullsend/issues/10798
+2026-12-30,fullsend,issue,closed,10788,"behaviour: the Vault trace scenario fails when the trace collector's quick-tunnel hostname does not resolve",https://github.com/fullsend-ai/fullsend/issues/10788
+2026-12-30,fullsend,issue,closed,10769,"Add opt-in forge-qualified GitHub identities to fullsend inference provision",https://github.com/fullsend-ai/fullsend/issues/10769
+2026-12-30,fullsend,issue,closed,10729,"CLI install actions wait 20 seconds on an expected 404 for every commit SHA",https://github.com/fullsend-ai/fullsend/issues/10729
+2026-12-30,fullsend,issue,closed,10372,"repos install: add code owners entries for repos.yaml and check the ruleset before privileged apply",https://github.com/fullsend-ai/fullsend/issues/10372
+2026-12-30,github-emulator,pr,opened,185,"chore(deps): Bump the python-minor-patch group across 1 directory with 5 updates",https://github.com/fullsend-ai/github-emulator/pull/185
+2026-12-30,github-emulator,pr,opened,184,"chore(deps): Bump the frontend-minor-patch group across 1 directory with 10 updates",https://github.com/fullsend-ai/github-emulator/pull/184
+2026-12-30,github-emulator,pr,opened,183,"chore(deps-dev): Bump minimatch from 11.0.10 to 11.0.31 in /src/frontend",https://github.com/fullsend-ai/github-emulator/pull/183
+2026-12-30,github-emulator,pr,closed,177,"chore(deps): Bump the python-minor-patch group across 1 directory with 4 updates",https://github.com/fullsend-ai/github-emulator/pull/177
+2026-12-30,github-emulator,pr,closed,176,"chore(deps): Bump the frontend-minor-patch group across 1 directory with 8 updates",https://github.com/fullsend-ai/github-emulator/pull/176
+2026-12-30,strat-creator,pr,opened,176,"fix(#175): insert strategy text literally in re.sub splices",https://github.com/fullsend-ai/strat-creator/pull/176
+2026-12-30,strat-creator,issue,opened,175,"pull_strategy.py / push_strategy.py use Jira- and file-derived text as re.sub replacement templates: backslash sequences in strategy content crash batch runs (re.PatternError: bad escape; RHAIRFE-3158 / RHAISTRAT-2603, 3 red runs Dec 16-17)",https://github.com/fullsend-ai/strat-creator/issues/175
+2026-12-30,agents,pr,opened,2570,"fix(code): sign Jira origin records after PR creation",https://github.com/fullsend-ai/agents/pull/2570
+2026-12-30,org,issue,opened,173,"Write request: guyoron1",https://github.com/fullsend-ai/org/issues/173

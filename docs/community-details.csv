@@ -8942,3 +8942,108 @@ date,repo,type,event,number,actor,title,url
 2026-12-29,org,issue,opened_external,171,nellyc,"Write request: nellyc",https://github.com/fullsend-ai/org/issues/171
 2026-12-29,org,issue,closed_via_pr_external,144,mfrancisc,"Write request: mfrancisc",https://github.com/fullsend-ai/org/issues/144
 2026-12-29,org,pr,reviewed_external,172,csoceanu,"chore(#144): grant mfrancisc write access",https://github.com/fullsend-ai/org/pull/172
+2026-12-30,fullsend,issue,opened_external,10825,gklein,"behaviour-github-emulator: a brief DNS failure pulling the supervisor image from ghcr.io fails the whole shard",https://github.com/fullsend-ai/fullsend/issues/10825
+2026-12-30,fullsend,issue,opened_external,10824,gklein,"behaviour: the named Vault tunnel waits the full 2 minutes after cloudflared has already exited",https://github.com/fullsend-ai/fullsend/issues/10824
+2026-12-30,fullsend,issue,opened_external,10819,gklein,"behaviour: harness-failure errors don't name the failed downstream step, and debug artifacts expire after 5 days",https://github.com/fullsend-ai/fullsend/issues/10819
+2026-12-30,fullsend,issue,opened_external,10818,gklein,"forge/github: CreateOrUpdateFileOnBranch can fail with 422 ""sha wasn't supplied"" after its own earlier write landed",https://github.com/fullsend-ai/fullsend/issues/10818
+2026-12-30,fullsend,issue,opened_external,10817,gklein,"behaviour: steps on a just-opened PR fail on GitHub visibility delay (label 422, head-SHA 404)",https://github.com/fullsend-ai/fullsend/issues/10817
+2026-12-30,fullsend,issue,opened_external,10816,gklein,"reusable-dispatch: first-line comment parsing can exit 141 (SIGPIPE) on multiline comments",https://github.com/fullsend-ai/fullsend/issues/10816
+2026-12-30,fullsend,issue,opened_external,10815,gklein,"jiradispatch: TestGitHubDispatcher_RateLimit flakes because parallel subtests share http.DefaultTransport",https://github.com/fullsend-ai/fullsend/issues/10815
+2026-12-30,fullsend,issue,opened_external,10814,gklein,"behaviour: a failed cloudflared image pull for the OpenBao tunnel is labelled scenario",https://github.com/fullsend-ai/fullsend/issues/10814
+2026-12-30,fullsend,issue,opened_external,10813,gklein,"behaviour: a GitHub 5xx during the lease ownership check is labelled scenario and skips the infrastructure retry",https://github.com/fullsend-ai/fullsend/issues/10813
+2026-12-30,fullsend,issue,opened_external,10808,gklein,"jirapoll: coordinate repositories that share one Jira project",https://github.com/fullsend-ai/fullsend/issues/10808
+2026-12-30,fullsend,issue,closed_via_pr_external,10788,gklein,"behaviour: the Vault trace scenario fails when the trace collector's quick-tunnel hostname does not resolve",https://github.com/fullsend-ai/fullsend/issues/10788
+2026-12-30,fullsend,issue,closed_via_pr_external,10769,fege,"Add opt-in forge-qualified GitHub identities to fullsend inference provision",https://github.com/fullsend-ai/fullsend/issues/10769
+2026-12-30,fullsend,issue,closed_via_pr_external,10729,guyoron1,"CLI install actions wait 20 seconds on an expected 404 for every commit SHA",https://github.com/fullsend-ai/fullsend/issues/10729
+2026-12-30,fullsend,issue,closed_via_pr_external,10372,jflowers,"repos install: add code owners entries for repos.yaml and check the ruleset before privileged apply",https://github.com/fullsend-ai/fullsend/issues/10372
+2026-12-30,fullsend,pr,opened_core,10830,ifireball,"ci(#10799): add a WAF toggle to manual mint deployments",https://github.com/fullsend-ai/fullsend/pull/10830
+2026-12-30,fullsend,pr,reviewed_external,10807,Aliciapet11,"fix(#10705): mask sensitive-key values on oversize transcript lines",https://github.com/fullsend-ai/fullsend/pull/10807
+2026-12-30,fullsend,pr,reviewed_external,10807,Aliciapet11,"fix(#10705): mask sensitive-key values on oversize transcript lines",https://github.com/fullsend-ai/fullsend/pull/10807
+2026-12-30,fullsend,pr,reviewed_external,10806,Aliciapet11,"fix(#10725): close :: marker gap in transcript report lines",https://github.com/fullsend-ai/fullsend/pull/10806
+2026-12-30,fullsend,pr,reviewed_external,10796,AshwinUgale,"fix(#10795): mark a Claude stream with model work after its last result partial",https://github.com/fullsend-ai/fullsend/pull/10796
+2026-12-30,fullsend,pr,reviewed_external,10793,Aliciapet11,"ci(#10788): wait for the trace tunnel hostname to resolve",https://github.com/fullsend-ai/fullsend/pull/10793
+2026-12-30,fullsend,pr,reviewed_external,10793,gklein,"ci(#10788): wait for the trace tunnel hostname to resolve",https://github.com/fullsend-ai/fullsend/pull/10793
+2026-12-30,fullsend,pr,reviewed_external,10793,gklein,"ci(#10788): wait for the trace tunnel hostname to resolve",https://github.com/fullsend-ai/fullsend/pull/10793
+2026-12-30,fullsend,pr,reviewed_external,10793,gklein,"ci(#10788): wait for the trace tunnel hostname to resolve",https://github.com/fullsend-ai/fullsend/pull/10793
+2026-12-30,fullsend,pr,reviewed_external,10793,gklein,"ci(#10788): wait for the trace tunnel hostname to resolve",https://github.com/fullsend-ai/fullsend/pull/10793
+2026-12-30,fullsend,pr,reviewed_external,10793,gklein,"ci(#10788): wait for the trace tunnel hostname to resolve",https://github.com/fullsend-ai/fullsend/pull/10793
+2026-12-30,fullsend,pr,reviewed_external,10792,Aliciapet11,"ci(#10784): retry transient Forgejo image pulls",https://github.com/fullsend-ai/fullsend/pull/10792
+2026-12-30,fullsend,pr,reviewed_external,10789,guyoron1,"fix(#10786): settle empty-matrix wait on stale in_progress job status",https://github.com/fullsend-ai/fullsend/pull/10789
+2026-12-30,fullsend,pr,reviewed_external,10782,gklein,"ci(e2e): keep each feature file on one emulator shard",https://github.com/fullsend-ai/fullsend/pull/10782
+2026-12-30,fullsend,pr,reviewed_external,10782,gklein,"ci(e2e): keep each feature file on one emulator shard",https://github.com/fullsend-ai/fullsend/pull/10782
+2026-12-30,fullsend,pr,reviewed_external,10782,gklein,"ci(e2e): keep each feature file on one emulator shard",https://github.com/fullsend-ai/fullsend/pull/10782
+2026-12-30,fullsend,pr,reviewed_external,10782,gklein,"ci(e2e): keep each feature file on one emulator shard",https://github.com/fullsend-ai/fullsend/pull/10782
+2026-12-30,fullsend,pr,reviewed_external,10781,gklein,"ci(e2e): build the vendored runner once before the live suite",https://github.com/fullsend-ai/fullsend/pull/10781
+2026-12-30,fullsend,pr,reviewed_external,10781,gklein,"ci(e2e): build the vendored runner once before the live suite",https://github.com/fullsend-ai/fullsend/pull/10781
+2026-12-30,fullsend,pr,reviewed_external,10781,gklein,"ci(e2e): build the vendored runner once before the live suite",https://github.com/fullsend-ai/fullsend/pull/10781
+2026-12-30,fullsend,pr,reviewed_external,10781,gklein,"ci(e2e): build the vendored runner once before the live suite",https://github.com/fullsend-ai/fullsend/pull/10781
+2026-12-30,fullsend,pr,reviewed_external,10781,gklein,"ci(e2e): build the vendored runner once before the live suite",https://github.com/fullsend-ai/fullsend/pull/10781
+2026-12-30,fullsend,pr,reviewed_external,10781,gklein,"ci(e2e): build the vendored runner once before the live suite",https://github.com/fullsend-ai/fullsend/pull/10781
+2026-12-30,fullsend,pr,reviewed_external,10780,Benkapner,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-30,fullsend,pr,reviewed_external,10780,Benkapner,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-30,fullsend,pr,reviewed_external,10780,Benkapner,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-30,fullsend,pr,reviewed_external,10780,csoceanu,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-30,fullsend,pr,reviewed_external,10780,csoceanu,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-30,fullsend,pr,reviewed_external,10780,csoceanu,"refactor(#10708): prepare the GitHub bootstrap manifest and caller",https://github.com/fullsend-ai/fullsend/pull/10780
+2026-12-30,fullsend,pr,reviewed_external,10778,gklein,"ci: list the script tests outside the Makefile",https://github.com/fullsend-ai/fullsend/pull/10778
+2026-12-30,fullsend,pr,reviewed_external,10778,gklein,"ci: list the script tests outside the Makefile",https://github.com/fullsend-ai/fullsend/pull/10778
+2026-12-30,fullsend,pr,reviewed_external,10778,gklein,"ci: list the script tests outside the Makefile",https://github.com/fullsend-ai/fullsend/pull/10778
+2026-12-30,fullsend,pr,reviewed_external,10778,gklein,"ci: list the script tests outside the Makefile",https://github.com/fullsend-ai/fullsend/pull/10778
+2026-12-30,fullsend,pr,reviewed_external,10778,gklein,"ci: list the script tests outside the Makefile",https://github.com/fullsend-ai/fullsend/pull/10778
+2026-12-30,fullsend,pr,reviewed_external,10776,gklein,"test(e2e): restart an exited Vault tunnel and log fork refusals",https://github.com/fullsend-ai/fullsend/pull/10776
+2026-12-30,fullsend,pr,reviewed_external,10774,guyoron1,"ci(#10765): redact Go-quoted secrets with control characters",https://github.com/fullsend-ai/fullsend/pull/10774
+2026-12-30,fullsend,pr,reviewed_external,10774,HofniGartner,"ci(#10765): redact Go-quoted secrets with control characters",https://github.com/fullsend-ai/fullsend/pull/10774
+2026-12-30,fullsend,pr,reviewed_external,10771,gklein,"test(e2e): label GitHub timeouts during setup as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10771
+2026-12-30,fullsend,pr,reviewed_external,10771,gklein,"test(e2e): label GitHub timeouts during setup as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10771
+2026-12-30,fullsend,pr,reviewed_external,10771,gklein,"test(e2e): label GitHub timeouts during setup as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10771
+2026-12-30,fullsend,pr,reviewed_external,10771,gklein,"test(e2e): label GitHub timeouts during setup as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10771
+2026-12-30,fullsend,pr,reviewed_external,10771,gklein,"test(e2e): label GitHub timeouts during setup as infrastructure",https://github.com/fullsend-ai/fullsend/pull/10771
+2026-12-30,fullsend,pr,reviewed_external,10770,fege,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-30,fullsend,pr,reviewed_external,10770,Benkapner,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-30,fullsend,pr,reviewed_external,10770,fege,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-30,fullsend,pr,reviewed_external,10770,fege,"feat(#10769): add opt-in forge-qualified identity to inference provision",https://github.com/fullsend-ai/fullsend/pull/10770
+2026-12-30,fullsend,pr,reviewed_external,10762,csoceanu,"refactor(repos): prepare managed apply and manifest write-back",https://github.com/fullsend-ai/fullsend/pull/10762
+2026-12-30,fullsend,pr,reviewed_external,10761,gklein,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-30,fullsend,pr,reviewed_external,10761,csoceanu,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-30,fullsend,pr,reviewed_external,10761,gklein,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-30,fullsend,pr,reviewed_external,10761,gklein,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-30,fullsend,pr,reviewed_external,10761,gklein,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-30,fullsend,pr,reviewed_external,10761,gklein,"feat(dispatch): honor per-agent trigger modes on GitHub",https://github.com/fullsend-ai/fullsend/pull/10761
+2026-12-30,fullsend,pr,reviewed_external,10730,gklein,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-30,fullsend,pr,reviewed_external,10730,gklein,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-30,fullsend,pr,reviewed_external,10730,gklein,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-30,fullsend,pr,reviewed_external,10730,gklein,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-30,fullsend,pr,reviewed_external,10730,gklein,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-30,fullsend,pr,reviewed_external,10730,gklein,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-30,fullsend,pr,reviewed_external,10730,gklein,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-30,fullsend,pr,reviewed_external,10730,gklein,"test(behaviour): let runs settle before asserting an agent did not run",https://github.com/fullsend-ai/fullsend/pull/10730
+2026-12-30,fullsend,pr,reviewed_external,10726,gklein,"ci(e2e): start slow features first and batch harness commits",https://github.com/fullsend-ai/fullsend/pull/10726
+2026-12-30,fullsend,pr,reviewed_external,10726,gklein,"ci(e2e): start slow features first and batch harness commits",https://github.com/fullsend-ai/fullsend/pull/10726
+2026-12-30,fullsend,pr,reviewed_external,10726,gklein,"ci(e2e): start slow features first and batch harness commits",https://github.com/fullsend-ai/fullsend/pull/10726
+2026-12-30,fullsend,pr,reviewed_external,10726,gklein,"ci(e2e): start slow features first and batch harness commits",https://github.com/fullsend-ai/fullsend/pull/10726
+2026-12-30,fullsend,pr,reviewed_external,10726,gklein,"ci(e2e): start slow features first and batch harness commits",https://github.com/fullsend-ai/fullsend/pull/10726
+2026-12-30,fullsend,pr,reviewed_external,10726,gklein,"ci(e2e): start slow features first and batch harness commits",https://github.com/fullsend-ai/fullsend/pull/10726
+2026-12-30,fullsend,pr,reviewed_external,10576,csoceanu,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-30,fullsend,pr,reviewed_external,10576,csoceanu,"feat(repos): write code owners entries and check the ruleset for privileged apply",https://github.com/fullsend-ai/fullsend/pull/10576
+2026-12-30,strat-creator,issue,opened_external,175,jctanner,"pull_strategy.py / push_strategy.py use Jira- and file-derived text as re.sub replacement templates: backslash sequences in strategy content crash batch runs (re.PatternError: bad escape; RHAIRFE-3158 / RHAISTRAT-2603, 3 red runs Dec 16-17)",https://github.com/fullsend-ai/strat-creator/issues/175
+2026-12-30,agents,pr,reviewed_external,2569,Aliciapet11,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,Aliciapet11,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,gklein,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,Aliciapet11,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,gklein,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,gklein,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,gklein,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,gklein,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,gklein,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,gklein,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,gklein,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-30,agents,pr,reviewed_external,2538,HofniGartner,"fix(#2440): qualify the fix-eligibility claim in the review log line and GitLab docs",https://github.com/fullsend-ai/agents/pull/2538
+2026-12-30,agents,pr,reviewed_external,2519,HofniGartner,"test(#2315): add tracker matrix for triage and retro post-scripts",https://github.com/fullsend-ai/agents/pull/2519
+2026-12-30,org,issue,opened_external,173,guyoron1,"Write request: guyoron1",https://github.com/fullsend-ai/org/issues/173
