@@ -3219,3 +3219,7 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-30,fullsend,10657,fix(#9368): name read:jira-user when the OAuth preflight is refused,fix,bot,9368,fullsend-ai-retro[bot],https://github.com/fullsend-ai/fullsend/pull/10657
 2026-12-30,fullsend,10576,feat(repos): write code owners entries and check the ruleset for privileged apply,feat,,,,https://github.com/fullsend-ai/fullsend/pull/10576
 2026-12-30,fullsend,9912,chore(deps): update dependency ty to v0.0.115,chore,,,,https://github.com/fullsend-ai/fullsend/pull/9912
+2026-12-31,fullsend,10838,docs(#10732): document repository review skills,docs,,,,https://github.com/fullsend-ai/fullsend/pull/10838
+2026-12-31,fullsend,10837,fix(#10800): handle nested Cloudflare 404 for WAF entrypoint,fix,core,10800,ifireball,https://github.com/fullsend-ai/fullsend/pull/10837
+2026-12-31,fullsend,10830,ci(#10799): add a WAF toggle to manual mint deployments,ci,,,,https://github.com/fullsend-ai/fullsend/pull/10830
+2026-12-31,agents,2569,feat(#2568): invoke relevant repository review skills in pr-review,feat,,,,https://github.com/fullsend-ai/agents/pull/2569

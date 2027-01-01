@@ -9047,3 +9047,47 @@ date,repo,type,event,number,actor,title,url
 2026-12-30,agents,pr,reviewed_external,2538,HofniGartner,"fix(#2440): qualify the fix-eligibility claim in the review log line and GitLab docs",https://github.com/fullsend-ai/agents/pull/2538
 2026-12-30,agents,pr,reviewed_external,2519,HofniGartner,"test(#2315): add tracker matrix for triage and retro post-scripts",https://github.com/fullsend-ai/agents/pull/2519
 2026-12-30,org,issue,opened_external,173,guyoron1,"Write request: guyoron1",https://github.com/fullsend-ai/org/issues/173
+2026-12-31,fullsend,issue,opened_external,10833,Benkapner,"dispatch: enforce per-agent trigger modes in GitLab polling and webhook dispatch",https://github.com/fullsend-ai/fullsend/issues/10833
+2026-12-31,fullsend,issue,opened_external,10832,Benkapner,"repos: report when a repository running scheduled drift checks is no longer declared in repos.yaml",https://github.com/fullsend-ai/fullsend/issues/10832
+2026-12-31,fullsend,issue,closed_via_pr_external,10732,gbenhaim,"Review agent never loads a uniquely named repo skill",https://github.com/fullsend-ai/fullsend/issues/10732
+2026-12-31,fullsend,pr,opened_core,10851,ifireball,"ci(#10802)!: enable WAF by default in mint workflow deploys",https://github.com/fullsend-ai/fullsend/pull/10851
+2026-12-31,fullsend,pr,opened_core,10837,ifireball,"fix(#10800): handle nested Cloudflare 404 for WAF entrypoint",https://github.com/fullsend-ai/fullsend/pull/10837
+2026-12-31,fullsend,pr,reviewed_external,10838,csoceanu,"docs(#10732): document repository review skills",https://github.com/fullsend-ai/fullsend/pull/10838
+2026-12-31,fullsend,pr,reviewed_external,10837,csoceanu,"fix(#10800): handle nested Cloudflare 404 for WAF entrypoint",https://github.com/fullsend-ai/fullsend/pull/10837
+2026-12-31,fullsend,pr,reviewed_external,10834,Benkapner,"fix(#10833): enforce trigger modes in GitLab poll and webhook routing",https://github.com/fullsend-ai/fullsend/pull/10834
+2026-12-31,fullsend,pr,reviewed_external,10830,csoceanu,"ci(#10799): add a WAF toggle to manual mint deployments",https://github.com/fullsend-ai/fullsend/pull/10830
+2026-12-31,fullsend,pr,reviewed_external,10829,guyoron1,"fix(#8402): keep /fs-triage on issues only",https://github.com/fullsend-ai/fullsend/pull/10829
+2026-12-31,fullsend,pr,reviewed_external,10828,csoceanu,"fix(#9667): fetch the full fix instruction",https://github.com/fullsend-ai/fullsend/pull/10828
+2026-12-31,fullsend,pr,reviewed_external,10812,fege,"fix(#8983): trim fs-fix-stop command whitespace",https://github.com/fullsend-ai/fullsend/pull/10812
+2026-12-31,fullsend,pr,reviewed_external,10812,fege,"fix(#8983): trim fs-fix-stop command whitespace",https://github.com/fullsend-ai/fullsend/pull/10812
+2026-12-31,fullsend,pr,reviewed_external,10812,fege,"fix(#8983): trim fs-fix-stop command whitespace",https://github.com/fullsend-ai/fullsend/pull/10812
+2026-12-31,fullsend,pr,reviewed_external,10812,fege,"fix(#8983): trim fs-fix-stop command whitespace",https://github.com/fullsend-ai/fullsend/pull/10812
+2026-12-31,fullsend,pr,reviewed_external,10812,fege,"fix(#8983): trim fs-fix-stop command whitespace",https://github.com/fullsend-ai/fullsend/pull/10812
+2026-12-31,fullsend,pr,reviewed_external,10812,fege,"fix(#8983): trim fs-fix-stop command whitespace",https://github.com/fullsend-ai/fullsend/pull/10812
+2026-12-31,fullsend,pr,reviewed_external,10812,csoceanu,"fix(#8983): trim fs-fix-stop command whitespace",https://github.com/fullsend-ai/fullsend/pull/10812
+2026-12-31,fullsend,pr,reviewed_external,10656,Benkapner,"fix(#9989): keep an intentional fix skip from failing the check",https://github.com/fullsend-ai/fullsend/pull/10656
+2026-12-31,strat-creator,issue,closed_via_pr_external,175,jctanner,"pull_strategy.py / push_strategy.py use Jira- and file-derived text as re.sub replacement templates: backslash sequences in strategy content crash batch runs (re.PatternError: bad escape; RHAIRFE-3158 / RHAISTRAT-2603, 3 red runs Dec 16-17)",https://github.com/fullsend-ai/strat-creator/issues/175
+2026-12-31,strat-creator,pr,reviewed_external,176,jctanner,"fix(#175): insert strategy text literally in re.sub splices",https://github.com/fullsend-ai/strat-creator/pull/176
+2026-12-31,strat-creator,pr,reviewed_external,176,jctanner,"fix(#175): insert strategy text literally in re.sub splices",https://github.com/fullsend-ai/strat-creator/pull/176
+2026-12-31,strat-creator,pr,reviewed_external,176,jctanner,"fix(#175): insert strategy text literally in re.sub splices",https://github.com/fullsend-ai/strat-creator/pull/176
+2026-12-31,strat-creator,pr,reviewed_external,173,guyoron1,"ci: harden the manual strat-creator eval trigger",https://github.com/fullsend-ai/strat-creator/pull/173
+2026-12-31,epic-creator,pr,reviewed_external,198,guyoron1,"[RHAIFIRST-706] Match Jira approval labels case-insensitively",https://github.com/fullsend-ai/epic-creator/pull/198
+2026-12-31,agents,issue,opened_external,2571,csoceanu,"Avoid repository-skill directory checks when no skills are staged",https://github.com/fullsend-ai/agents/issues/2571
+2026-12-31,agents,issue,closed_via_pr_external,2568,csoceanu,"pr-review: invoke relevant repository review skills",https://github.com/fullsend-ai/agents/issues/2568
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,pr,reviewed_external,2569,csoceanu,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,org,issue,closed_via_pr_external,171,nellyc,"Write request: nellyc",https://github.com/fullsend-ai/org/issues/171
+2026-12-31,org,pr,reviewed_external,174,gklein,"chore(#171): grant nellyc write access",https://github.com/fullsend-ai/org/pull/174
+2026-12-31,strat-creator-evals,pr,reviewed_external,5,Benkapner,"Add GitHub Actions workflows for the public eval lane",https://github.com/fullsend-ai/strat-creator-evals/pull/5

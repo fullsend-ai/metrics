@@ -24318,3 +24318,48 @@ date,repo,type,event,number,title,url
 2026-12-30,strat-creator,issue,opened,175,"pull_strategy.py / push_strategy.py use Jira- and file-derived text as re.sub replacement templates: backslash sequences in strategy content crash batch runs (re.PatternError: bad escape; RHAIRFE-3158 / RHAISTRAT-2603, 3 red runs Dec 16-17)",https://github.com/fullsend-ai/strat-creator/issues/175
 2026-12-30,agents,pr,opened,2570,"fix(code): sign Jira origin records after PR creation",https://github.com/fullsend-ai/agents/pull/2570
 2026-12-30,org,issue,opened,173,"Write request: guyoron1",https://github.com/fullsend-ai/org/issues/173
+2026-12-31,fullsend,pr,opened,10851,"ci(#10802)!: enable WAF by default in mint workflow deploys",https://github.com/fullsend-ai/fullsend/pull/10851
+2026-12-31,fullsend,pr,opened,10850,"feat(jira): add shared_jira so repositories that share a Jira project coordinate (9/9)",https://github.com/fullsend-ai/fullsend/pull/10850
+2026-12-31,fullsend,pr,opened,10849,"refactor(repofinder): read candidates and register repo-finder on the host (8/9)",https://github.com/fullsend-ai/fullsend/pull/10849
+2026-12-31,fullsend,pr,opened,10848,"refactor(jirapoll): keep private repository names out of shared Jira dispatch (7/9)",https://github.com/fullsend-ai/fullsend/pull/10848
+2026-12-31,fullsend,pr,opened,10847,"refactor(jirapoll): elect and lease one shared Jira lead for triage (6/9)",https://github.com/fullsend-ai/fullsend/pull/10847
+2026-12-31,fullsend,pr,opened,10846,"refactor(jirapoll): run code only in shared Jira targets (5/9)",https://github.com/fullsend-ai/fullsend/pull/10846
+2026-12-31,fullsend,pr,opened,10845,"refactor(jirapoll): read the ADR 0176 repository field (4/9)",https://github.com/fullsend-ai/fullsend/pull/10845
+2026-12-31,fullsend,pr,opened,10844,"refactor(jirapoll): register shared Jira candidates and find their steps (3/9)",https://github.com/fullsend-ai/fullsend/pull/10844
+2026-12-31,fullsend,pr,opened,10843,"refactor(jirapoll): let the poller add labels and post comments (2/9)",https://github.com/fullsend-ai/fullsend/pull/10843
+2026-12-31,fullsend,pr,opened,10842,"refactor(jirapoll): reserve shared Jira coordination labels (1/9)",https://github.com/fullsend-ai/fullsend/pull/10842
+2026-12-31,fullsend,pr,opened,10841,"chore(deps): update dependency sigstore/cosign to v3.1.7",https://github.com/fullsend-ai/fullsend/pull/10841
+2026-12-31,fullsend,pr,opened,10840,"fix(#10362): finalize lost agent status comments",https://github.com/fullsend-ai/fullsend/pull/10840
+2026-12-31,fullsend,pr,opened,10839,"docs(adr): clarify whose activity trigger modes check on fork PRs",https://github.com/fullsend-ai/fullsend/pull/10839
+2026-12-31,fullsend,pr,opened,10838,"docs(#10732): document repository review skills",https://github.com/fullsend-ai/fullsend/pull/10838
+2026-12-31,fullsend,pr,opened,10837,"fix(#10800): handle nested Cloudflare 404 for WAF entrypoint",https://github.com/fullsend-ai/fullsend/pull/10837
+2026-12-31,fullsend,pr,opened,10836,"test(e2e): cover GitHub trigger modes for Review and Fix",https://github.com/fullsend-ai/fullsend/pull/10836
+2026-12-31,fullsend,pr,opened,10835,"ci(#10788): bound trace tunnel DNS waits",https://github.com/fullsend-ai/fullsend/pull/10835
+2026-12-31,fullsend,pr,opened,10834,"fix(#10833): enforce trigger modes in GitLab poll and webhook routing",https://github.com/fullsend-ai/fullsend/pull/10834
+2026-12-31,fullsend,pr,opened,10831,"chore(deps): update dependency sheeki03/tirith to v0.5.5",https://github.com/fullsend-ai/fullsend/pull/10831
+2026-12-31,fullsend,pr,merged,10838,"docs(#10732): document repository review skills",https://github.com/fullsend-ai/fullsend/pull/10838
+2026-12-31,fullsend,pr,merged,10837,"fix(#10800): handle nested Cloudflare 404 for WAF entrypoint",https://github.com/fullsend-ai/fullsend/pull/10837
+2026-12-31,fullsend,pr,merged,10830,"ci(#10799): add a WAF toggle to manual mint deployments",https://github.com/fullsend-ai/fullsend/pull/10830
+2026-12-31,fullsend,issue,opened,10833,"dispatch: enforce per-agent trigger modes in GitLab polling and webhook dispatch",https://github.com/fullsend-ai/fullsend/issues/10833
+2026-12-31,fullsend,issue,opened,10832,"repos: report when a repository running scheduled drift checks is no longer declared in repos.yaml",https://github.com/fullsend-ai/fullsend/issues/10832
+2026-12-31,fullsend,issue,closed,10801,"Manually deploy the PROD mint with WAF after pre-prod validation",https://github.com/fullsend-ai/fullsend/issues/10801
+2026-12-31,fullsend,issue,closed,10800,"Validate the WAF-enabled pre-prod mint deployment",https://github.com/fullsend-ai/fullsend/issues/10800
+2026-12-31,fullsend,issue,closed,10799,"Add an explicit WAF toggle to the mint deployment workflow",https://github.com/fullsend-ai/fullsend/issues/10799
+2026-12-31,fullsend,issue,closed,10732,"Review agent never loads a uniquely named repo skill",https://github.com/fullsend-ai/fullsend/issues/10732
+2026-12-31,.fullsend,pr,opened,240,"chore(repos): register strat-creator's eval agent",https://github.com/fullsend-ai/.fullsend/pull/240
+2026-12-31,.fullsend,pr,opened,239,"chore(repos): register strat-creator's eval agent",https://github.com/fullsend-ai/.fullsend/pull/239
+2026-12-31,.fullsend,pr,closed,239,"chore(repos): register strat-creator's eval agent",https://github.com/fullsend-ai/.fullsend/pull/239
+2026-12-31,strat-creator,pr,opened,178,"feat(eval): add the strat-creator-eval Fullsend agent",https://github.com/fullsend-ai/strat-creator/pull/178
+2026-12-31,strat-creator,pr,opened,177,"feat(eval): add the strat-creator-eval Fullsend agent",https://github.com/fullsend-ai/strat-creator/pull/177
+2026-12-31,strat-creator,pr,merged,176,"fix(#175): insert strategy text literally in re.sub splices",https://github.com/fullsend-ai/strat-creator/pull/176
+2026-12-31,strat-creator,pr,closed,177,"feat(eval): add the strat-creator-eval Fullsend agent",https://github.com/fullsend-ai/strat-creator/pull/177
+2026-12-31,strat-creator,issue,closed,175,"pull_strategy.py / push_strategy.py use Jira- and file-derived text as re.sub replacement templates: backslash sequences in strategy content crash batch runs (re.PatternError: bad escape; RHAIRFE-3158 / RHAISTRAT-2603, 3 red runs Dec 16-17)",https://github.com/fullsend-ai/strat-creator/issues/175
+2026-12-31,agents,pr,opened,2573,"feat(repo-finder): add the repo-finder agent for shared Jira projects",https://github.com/fullsend-ai/agents/pull/2573
+2026-12-31,agents,pr,opened,2572,"feat(labels): refuse shared Jira coordination labels from agent output",https://github.com/fullsend-ai/agents/pull/2572
+2026-12-31,agents,pr,merged,2569,"feat(#2568): invoke relevant repository review skills in pr-review",https://github.com/fullsend-ai/agents/pull/2569
+2026-12-31,agents,issue,opened,2571,"Avoid repository-skill directory checks when no skills are staged",https://github.com/fullsend-ai/agents/issues/2571
+2026-12-31,agents,issue,closed,2568,"pr-review: invoke relevant repository review skills",https://github.com/fullsend-ai/agents/issues/2568
+2026-12-31,org,pr,opened,174,"chore(#171): grant nellyc write access",https://github.com/fullsend-ai/org/pull/174
+2026-12-31,org,pr,merged,174,"chore(#171): grant nellyc write access",https://github.com/fullsend-ai/org/pull/174
+2026-12-31,org,issue,closed,171,"Write request: nellyc",https://github.com/fullsend-ai/org/issues/171
+2026-12-31,architecture-context-agent,pr,opened,10,"Bump golang.org/x/text from 0.24.0 to 0.39.0 in /src/arch-query",https://github.com/fullsend-ai/architecture-context-agent/pull/10
