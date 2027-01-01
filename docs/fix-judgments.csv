@@ -2284,4 +2284,4 @@ fullsend#10761,fullsend#10658,later_change,,ai (fix-judge agent),2026-12-31,Impl
 fullsend#10793,fullsend#10501,not_related,,ai (fix-judge agent),2026-12-31,"Fixes trace tunnel hostname waiting in behaviourtest, unrelated to GitLab hasWriteAccess.",
 fullsend#10793,fullsend#10728,not_related,,ai (fix-judge agent),2026-12-31,Behaviour-suite tunnel readiness has no relation to the managed repos caller.,
 fullsend#10694,fullsend#10658,not_related,,ai (fix-judge agent),2026-12-31,ADR 0182 on Jira creation labels is unrelated to per-agent trigger modes in ADR 0110.,
-fullsend#10838,agents#2569,unjudged,,,,,
+fullsend#10838,agents#2569,later_change,,ai (fix-judge agent),2027-01-01,Docs-only PR adding a 'Repository review skills' section to docs/agents/review.md documenting the repo-skills.sh feature from agents#2569; it fixes no defect.,
