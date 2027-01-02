@@ -24363,3 +24363,12 @@ date,repo,type,event,number,title,url
 2026-12-31,org,pr,merged,174,"chore(#171): grant nellyc write access",https://github.com/fullsend-ai/org/pull/174
 2026-12-31,org,issue,closed,171,"Write request: nellyc",https://github.com/fullsend-ai/org/issues/171
 2026-12-31,architecture-context-agent,pr,opened,10,"Bump golang.org/x/text from 0.24.0 to 0.39.0 in /src/arch-query",https://github.com/fullsend-ai/architecture-context-agent/pull/10
+2027-01-01,fullsend,pr,opened,10853,"perf(#10852): read agents-repo host directories concurrently",https://github.com/fullsend-ai/fullsend/pull/10853
+2027-01-01,fullsend,issue,opened,10852,"run: loading an agents-repo harness on a non-github.com host fetches the whole scripts/ directory one file at a time",https://github.com/fullsend-ai/fullsend/issues/10852
+2027-01-01,.fullsend,pr,opened,241,"chore(repos): keep issues from mlflow-assessments in that repository",https://github.com/fullsend-ai/.fullsend/pull/241
+2027-01-01,.fullsend,pr,merged,241,"chore(repos): keep issues from mlflow-assessments in that repository",https://github.com/fullsend-ai/.fullsend/pull/241
+2027-01-01,react-shopping-cart,pr,opened,161,"chore(deps-dev): bump firebase-tools from 15.37.0 to 16.0.1",https://github.com/fullsend-ai/react-shopping-cart/pull/161
+2027-01-01,react-shopping-cart,pr,opened,160,"chore(deps-dev): bump the dev-minor-patch group with 4 updates",https://github.com/fullsend-ai/react-shopping-cart/pull/160
+2027-01-01,react-shopping-cart,pr,opened,159,"chore(deps): bump fullsend-ai/fullsend/.github/workflows/reusable-prioritize.yml from 0.59.0 to 0.60.0",https://github.com/fullsend-ai/react-shopping-cart/pull/159
+2027-01-01,react-shopping-cart,pr,opened,158,"chore(deps): bump fullsend-ai/fullsend/.github/workflows/reusable-poll-jira.yml from 0.59.0 to 0.60.0",https://github.com/fullsend-ai/react-shopping-cart/pull/158
+2027-01-01,react-shopping-cart,pr,opened,157,"chore(deps): bump fullsend-ai/fullsend/.github/workflows/reusable-dispatch.yml from 0.59.0 to 0.60.0",https://github.com/fullsend-ai/react-shopping-cart/pull/157

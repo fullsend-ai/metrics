@@ -9091,3 +9091,6 @@ date,repo,type,event,number,actor,title,url
 2026-12-31,org,issue,closed_via_pr_external,171,nellyc,"Write request: nellyc",https://github.com/fullsend-ai/org/issues/171
 2026-12-31,org,pr,reviewed_external,174,gklein,"chore(#171): grant nellyc write access",https://github.com/fullsend-ai/org/pull/174
 2026-12-31,strat-creator-evals,pr,reviewed_external,5,Benkapner,"Add GitHub Actions workflows for the public eval lane",https://github.com/fullsend-ai/strat-creator-evals/pull/5
+2027-01-01,fullsend,issue,opened_external,10852,gklein,"run: loading an agents-repo harness on a non-github.com host fetches the whole scripts/ directory one file at a time",https://github.com/fullsend-ai/fullsend/issues/10852
+2027-01-01,fullsend,pr,reviewed_external,10851,csoceanu,"ci(#10802)!: enable WAF by default in mint workflow deploys",https://github.com/fullsend-ai/fullsend/pull/10851
+2027-01-01,.fullsend,pr,opened_core,241,ascerra,"chore(repos): keep issues from mlflow-assessments in that repository",https://github.com/fullsend-ai/.fullsend/pull/241
